@@ -1,59 +1,164 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Opportunity Finder (prototype)</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23102a23'/><circle cx='8' cy='8' r='3' fill='%23c9f25b'/></svg>">
 <style>
-body{font:16px/1.5 system-ui,sans-serif;max-width:960px;margin:0 auto;padding:24px;color:#111}
-input,textarea,button{font:inherit;padding:9px;border:1px solid #bbb;border-radius:6px}
-button{cursor:pointer;background:#111;color:#fff}textarea{width:100%;box-sizing:border-box;min-height:90px}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px;text-align:left;vertical-align:top}select{font:inherit;padding:6px}
-article{border:1px solid #ddd;border-radius:10px;padding:16px;margin:16px 0}small{color:#666}
+:root{--ink:#102a23;--deep:#0c211b;--lime:#c9f25b;--paper:#f5f2ea;--card:#fffdf8;--line:#d9d3c4;--mute:#5b6660;--rust:#a63d16;--green:#1d6b4a;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans)}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--rust);outline-offset:2px}.hero :focus-visible{outline-color:#fff}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hero{background:var(--deep);color:#f3f6ea;padding:28px 0 44px;background-image:radial-gradient(#ffffff14 1px,transparent 1px);background-size:22px 22px}
+.bar{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:13px/1.4 var(--mono);color:#b9c8bd}
+.bar b{color:var(--lime);font-weight:600}
+h1{font:500 clamp(38px,7vw,74px)/1.02 var(--serif);letter-spacing:-.02em;margin:40px 0 14px;max-width:20ch}
+h1 em{color:var(--lime)}.lede{max-width:56ch;color:#cfdad0;margin:0 0 28px;font-size:18px}
+#f{display:flex;gap:10px;flex-wrap:wrap;max-width:820px}
+#f label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:#b9c8bd}#f .co{flex:3 1 280px}#f .cd{flex:1 1 150px}
+#f input{background:#ffffff12;border:1px solid #6f8579;border-radius:4px;padding:14px;color:#fff;font-size:17px;width:100%}#f input::placeholder{color:#a9b9ae}
+.go{align-self:flex-end;background:var(--lime);color:var(--deep);border:0;border-radius:4px;padding:15px 26px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.go:hover{background:#dcff79}.go:disabled{opacity:.55;cursor:default}
+#status{min-height:1.5em;margin:14px 0 0;font:14px/1.5 var(--mono);color:var(--lime)}#status.err{color:#ffb79c}
+.pipe{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.pipe li{border:1px solid #3c564a;border-radius:6px;padding:14px;min-height:112px;color:#9fb1a5;transition:background .4s,color .4s,border-color .4s}
+.pipe b{display:block;font:500 19px/1.2 var(--serif);margin:4px 0}.pipe small{font-size:13px;line-height:1.35;display:block}.pipe .st{font:12px var(--mono)}
+.pipe .now{border-color:var(--lime);color:#fff;background:#ffffff0f}.pipe .ok{color:#e4eee2;border-color:#6d8f55}.pipe .ok .st{color:var(--lime)}.pipe .bad{border-color:#ffb79c;color:#ffb79c}
+.lanes{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px}.lanes span{font:12px var(--mono);border:1px solid currentColor;border-radius:3px;padding:1px 6px}
+.now .st::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--lime);margin-right:7px;animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.25;transform:scale(.7)}}
+.log{margin:14px 0 0;padding:0;list-style:none;font:13px/1.7 var(--mono);color:#b9c8bd}
+h2{font:500 36px/1.1 var(--serif);letter-spacing:-.01em;margin:0}
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:48px 0 18px}
+.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px}
+select,.btn{background:var(--card);border:1px solid #8d948c;border-radius:4px;padding:9px 13px;cursor:pointer;text-decoration:none;font-size:14px}.btn:hover{background:var(--ink);color:#fff}
+#feed{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+#feed button{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 8px;cursor:pointer;transition:background .2s,padding .2s}
+#feed button:hover{background:var(--card);padding-left:16px}
+#feed .t{font:500 20px/1.25 var(--serif);display:block;margin:2px 0 6px}#feed .n{display:block;font-size:14px;color:var(--mute)}
+.acct{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:250px}
+.chip{font-size:12.5px;border:1px solid #a9ad9f;border-radius:99px;padding:2px 10px;background:var(--card);white-space:nowrap}
+.chip.cust{background:var(--green);color:#fff;border-color:var(--green)}.chip.new{background:var(--lime);border-color:#8fb52a}.chip.warn{color:var(--rust);border-color:var(--rust)}
+.ring{width:60px;height:60px;flex:none}.ring circle{fill:none;stroke-width:5}.ring .bg{stroke:var(--line)}.ring .fg{stroke:var(--green);stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;transition:stroke-dashoffset .9s cubic-bezier(.2,.7,.2,1)}
+.ring text{font:600 18px var(--mono);fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+#saved{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:26px 0;font-size:14px}
+#out{padding-bottom:70px}#out>h2{margin:36px 0 8px;scroll-margin-top:16px}.sum{max-width:75ch}
+.facts{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--ink);border-radius:6px;margin:18px 0 26px;overflow:hidden}
+.facts div{padding:12px 14px;border-right:1px solid var(--line);background:var(--card)}.facts b{display:block;font:600 22px var(--mono)}.facts span{font-size:13px;color:var(--mute)}
+article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:26px;margin:18px 0;animation:in .45s both;scroll-margin-top:16px}
+article.hit{border-color:var(--ink);box-shadow:6px 6px 0 var(--lime)}@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.top{display:flex;gap:18px;align-items:flex-start}.top h3{font:500 26px/1.2 var(--serif);margin:0 0 8px}.top .chips{justify-content:flex-start;max-width:none}
+.cols{display:grid;grid-template-columns:1.7fr 1fr;gap:32px;margin-top:18px}.cols h4,.sec{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:16px 0 3px}.cols p{margin:0}
+.skep{border-left:4px solid var(--rust);padding:4px 0 4px 14px;margin-top:18px!important}.skep h4{margin-top:0;color:var(--rust)}
+.bd{display:grid;grid-template-columns:76px 1fr 52px;gap:6px 10px;align-items:center;font-size:13.5px}.bd i{height:8px;background:#e6e1d4;border-radius:4px;overflow:hidden}.bd i i{display:block;height:100%;background:var(--green)}.bd span:nth-child(3n){font:12px var(--mono);text-align:right}
+.src{list-style:none;padding:0;margin:4px 0;font-size:14px}.src li{padding:6px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.src small{display:block;color:var(--mute)}.src .y{color:var(--green);font-weight:600}.src .q{color:var(--rust);font-weight:600}
+.drafts{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.tabs button{border:1px solid #8d948c;background:none;border-radius:4px;padding:7px 14px;cursor:pointer;font-size:14px}.tabs [aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+textarea{width:100%;min-height:190px;border:1px solid #8d948c;border-radius:4px;padding:12px;background:#fff;font-size:15px;resize:vertical}.send{margin-top:8px;background:var(--ink);color:#fff;border:0;border-radius:4px;padding:11px 18px;cursor:pointer}.send:hover{background:var(--green)}
+details.rej{border:1px dashed #8d948c;border-radius:8px;padding:16px 22px}details.rej summary{cursor:pointer;font:500 20px var(--serif)}details.rej p{max-width:80ch}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color:var(--mute)}
+@media(max-width:760px){.wrap{padding:0 16px}h1{margin-top:34px}.pipe{grid-template-columns:1fr}.pipe li{min-height:0}.go{width:100%;text-align:center}#feed button{grid-template-columns:54px 1fr;gap:12px;align-items:start}#feed .chips{grid-column:2;justify-content:flex-start}.cols{grid-template-columns:1fr;gap:10px}.facts{grid-template-columns:repeat(2,1fr)}article{padding:18px}.ring{width:52px;height:52px}.top h3{font-size:22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-<h1>Opportunity Finder</h1>
-<p>Where Flowcode could help, with sources. Saved results; run the app locally to research a new company. <small>Candidate prototype, not a Flowcode product.</small></p>
-<form id="f" hidden><input id="company" placeholder="Company name or website" required> <input id="code" type="password" placeholder="Access code"> <button>Research</button></form>
-<p id="status" role="status"></p><h2>Work these first</h2><p><label>Pod <select id="pod"><option value="">All</option></select></label> <a href="feed.csv" download="work-these-first.csv">Download CSV</a></p>
-<div class="scroll"><table><thead><tr><th>Score<th>Account<th>Opportunity<th>Pod<th>Relationship<th>Window ends<th>Next step</thead><tbody id="feed"></tbody></table></div>
-<p id="saved"></p><main id="out"></main>
+<header class="hero"><div class="wrap">
+<div class="bar"><span><b>Opportunity Finder</b></span><span>Candidate prototype, not a Flowcode product.</span></div>
+<h1>Know who to pitch, and <em>why now.</em></h1>
+<p class="lede">Where Flowcode could help, with sources. Saved results from real runs. Log in to research a new company.</p>
+<form id="f" hidden><label class="co">Company<input id="company" placeholder="Company name or website" required maxlength="100" autocomplete="off"></label><label class="cd">Access code<input id="code" type="password" autocomplete="current-password"></label><button class="go" id="go">Research</button></form>
+<a id="login" class="go" href="https://flowcode.mihiragarwal.com/">Log in to run research</a>
+<p id="status" role="status"></p><ol class="pipe" id="pipe" hidden></ol><ul class="log" id="log"></ul>
+</div></header>
+<div class="wrap">
+<div class="head"><h2>Work these first</h2><div class="tools"><label>Pod <select id="pod"><option value="">All</option></select></label><a class="btn" href="feed.csv" download="work-these-first.csv">Download CSV</a></div></div>
+<ol id="feed"></ol><div id="saved"></div><main id="out"></main>
+<footer>Nothing is sent automatically. Drafts open in your own apps. A verified quote means the text is on the page, so check sources before acting.</footer></div>
 <script>
-const $=id=>document.getElementById(id);
+const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';
+const MAX={timing:20,fit:25,impact:20,evidence:15,recency:10,window:10};
 function el(tag,text,props){const e=document.createElement(tag);if(text)e.textContent=text;Object.assign(e,props||{});return e}
 const web=u=>/^https?:\/\//i.test(u)?u:'#';
-function draft(box,label,value,action,go){
-  const d=el('details'),t=el('textarea','',{value}),b=el('button',action,{type:'button',onclick:()=>go(t.value)});
-  d.append(el('summary',label),t,b);box.append(d)}
-async function show(slug){
-  const r=await (await fetch('reports/'+slug+'.json')).json(),out=$('out');out.replaceChildren(el('h2',r.company),el('p',r.summary),
-    el('small',`${r.stats.verified} of ${r.stats.signals} sources verified, ${r.stats.rejected} rejected. Generated ${r.generated}`));
+function svg(tag,attrs){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);return e}
+function ring(score){const s=svg('svg',{class:'ring',viewBox:'0 0 60 60',role:'img','aria-label':'Score '+score+' out of 100'}),c=2*Math.PI*26,
+  f=svg('circle',{class:'fg',cx:30,cy:30,r:26,'stroke-dasharray':c,'stroke-dashoffset':c}),t=svg('text',{x:30,y:30});t.textContent=score;
+  s.append(svg('circle',{class:'bg',cx:30,cy:30,r:26}),f,t);requestAnimationFrame(()=>requestAnimationFrame(()=>f.setAttribute('stroke-dashoffset',c*(1-score/100))));return s}
+function left(d){const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(d||'');if(!m)return 'End date unknown';
+  const now=new Date(),n=Math.round((Date.UTC(m[1],m[2]-1,m[3])-Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
+  return n<0?'Ended '+m[0]:n===0?'Ends today':n+(n===1?' day':' days')+' left ('+m[0]+')'}
+const isCust=r=>/customer/.test(r||'');
+function chips(pod,rel,win,extra){const c=el('span','',{className:'chips'});if(pod)c.append(el('span',pod,{className:'chip'}));
+  if(rel)c.append(el('span',rel,{className:'chip'+(isCust(rel)?' cust':'')}));if(win)c.append(el('span',left(win),{className:'chip'}));
+  for(const [t,k] of extra||[])c.append(el('span',t,{className:'chip '+k}));return c}
+
+/* Pipeline: every state comes from the job's own step text. */
+const STAGES=[['Research','Three agents search the web',/^Researching/],['Verify','Open each page, find the quote',/^Checking/],['Ideas','Only from surviving sources',/^Writing ideas/],['Skeptic','Tries to disprove every idea',/^Trying/],['Draft','Written only for survivors',/^Writing drafts/]];
+let at=-1,lastStep='';
+function pipe(cur,state){const p=$('pipe');p.hidden=false;p.replaceChildren();STAGES.forEach(([n,d],i)=>{
+  const c=state==='done'||i<cur?'ok':i===cur?(state==='error'?'bad':'now'):'',li=el('li','',{className:c});
+  if(c==='now')li.setAttribute('aria-current','step');
+  li.append(el('span',c==='ok'?'done':c==='now'?'working':c==='bad'?'stopped':state==='idle'?'step '+(i+1):'waiting',{className:'st'}),el('b',n),el('small',d));
+  if(!i){const l=el('span','',{className:'lanes'});for(const x of ['campaigns','products','events'])l.append(el('span',x));li.append(l)}p.append(li)})}
+function step(s,t0){if(s===lastStep)return;lastStep=s;const i=STAGES.findIndex(x=>x[2].test(s));if(i>=0)at=i;pipe(at,'run');
+  $('log').append(el('li',clock(t0)+'  '+s))}
+const clock=t0=>{const s=Math.round((Date.now()-t0)/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+function say(t,bad){$('status').textContent=t;$('status').className=bad?'err':''}
+
+function drafts(o,company){const box=el('div','',{className:'drafts'}),tabs=el('div','',{className:'tabs'}),uid='d'+Math.random().toString(36).slice(2);tabs.setAttribute('role','tablist');
+  tabs.setAttribute('aria-label','Outreach drafts');box.append(el('div','Outreach drafts',{className:'sec'}),tabs);
+  const defs=[['Email',o.email_subject+'\n\n'+o.email_body,'Open in email app',v=>{const [s,...b]=v.split('\n');
+      location.href=`mailto:?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b.join('\n').trim())}`}],
+    ['Text message',o.sms,'Open in messages app',v=>location.href='sms:?&body='+encodeURIComponent(v)],
+    ['LinkedIn',o.linkedin,'Copy and open LinkedIn',v=>{navigator.clipboard?.writeText(v);
+      window.open('https://www.linkedin.com/search/results/people/?keywords='+encodeURIComponent(company+' marketing'),'_blank','noopener')}]];
+  const bs=[],ps=[];const pick=(i,focus)=>bs.forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1;ps[j].hidden=j!==i;if(j===i&&focus)b.focus()});
+  defs.forEach(([n,v,act,go],i)=>{const b=el('button',n,{type:'button',id:uid+i,onclick:()=>pick(i)}),p=el('div'),t=el('textarea','',{value:v||''});
+    b.setAttribute('role','tab');b.setAttribute('aria-controls',uid+'p'+i);p.id=uid+'p'+i;p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',uid+i);t.setAttribute('aria-label',n+' draft');
+    b.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();pick((i+k+3)%3,true)}};
+    p.append(t,el('button',act,{type:'button',className:'send',onclick:()=>go(t.value)}));bs.push(b);ps.push(p);tabs.append(b);box.append(p)});pick(0);return box}
+
+async function show(slug,title){
+  const r=await (await fetch('reports/'+slug+'.json')).json(),out=$('out'),st=r.stats,head=el('h2',r.company,{tabIndex:-1}),facts=el('div','',{className:'facts'});
+  const rej=r.rejected||[];
+  for(const [n,l] of [[st.signals,'signals found'],[st.verified,'quotes verified'],[r.opportunities.length,'ideas kept'],[rej.length,'ideas rejected'],
+    [st.cost_usd_estimate==null?'n/a':'$'+st.cost_usd_estimate.toFixed(2),'estimated cost'],[st.seconds?st.seconds+'s':'n/a','run time']]){const d=el('div');d.append(el('b',String(n)),el('span',l));facts.append(d)}
+  out.replaceChildren(head,el('p',r.summary,{className:'sum'}),facts,el('small',`${st.rejected} sources dropped because the quote was missing. Generated ${r.generated}`));
+  let target=head;
   for(const o of r.opportunities){
-    const a=el('article');a.append(el('h3',`${o.title} (score ${o.score})`));
-    for(const [k,v] of [["What's happening",o.happening],['Why Flowcode fits',o.why_flowcode],['Idea',o.idea],['Who to talk to',o.team],['Pod',o.pod],['Relationship',o.relationship],['Window ends',o.window_end],['Next step',o.next_step],['Skeptic',o.skeptic_reason],['Score parts',o.breakdown&&Object.entries(o.breakdown).map(e=>e.join(' ')).join(', ')]].filter(x=>x[1])){
-      const p=el('p');p.append(el('b',k+': '),v);a.append(p)}
-    const ul=el('ul');for(const s of o.sources){const li=el('li');li.append(el('a',s.title,{href:web(s.url),target:'_blank',rel:'noopener'}),
-      ` (${s.date}, ${s.status==='verified'?'quote verified':'check manually'})`);ul.append(li)}
-    a.append(el('b','Where we found it'),ul);
-    draft(a,'Email draft',o.email_subject+'\n\n'+o.email_body,'Open in email app',v=>{const [s,...b]=v.split('\n');
-      location.href=`mailto:?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b.join('\n').trim())}`});
-    draft(a,'Text message draft',o.sms,'Open in messages app',v=>location.href='sms:?&body='+encodeURIComponent(v));
-    draft(a,'LinkedIn note',o.linkedin,'Copy and open LinkedIn',v=>{navigator.clipboard?.writeText(v);
-      window.open('https://www.linkedin.com/search/results/people/?keywords='+encodeURIComponent(r.company+' marketing'),'_blank','noopener')});
-    out.append(a)}
-  if((r.rejected||[]).length){const a=el('article');a.append(el('h3','Rejected by the skeptic'));
-    for(const o of r.rejected){const p=el('p');p.append(el('b',o.title+': '),o.skeptic_reason);a.append(p)}out.append(a)}}
+    const a=el('article'),top=el('div','',{className:'top'}),tt=el('div'),cols=el('div','',{className:'cols'}),L=el('div'),R=el('div');
+    tt.append(el('h3',o.title),chips(o.pod,o.relationship,o.window_end));top.append(ring(o.score),tt);
+    for(const [k,v] of [["What's happening",o.happening],['Why Flowcode fits',o.why_flowcode],['Idea',o.idea],['Next step',o.next_step],['Who to talk to',o.team]].filter(x=>x[1]))L.append(el('h4',k),el('p',v));
+    if(o.skeptic_reason){const s=el('div','',{className:'skep'});s.append(el('h4','Skeptic: kept'),el('p',o.skeptic_reason));L.append(s)}
+    if(o.breakdown){const b=el('div','',{className:'bd'});for(const [k,v] of Object.entries(o.breakdown)){const bar=el('i'),fill=el('i');fill.style.width=Math.min(100,v/(MAX[k]||20)*100)+'%';bar.append(fill);
+      b.append(el('span',k),bar,el('span',v+'/'+(MAX[k]||20)))}R.append(el('h4','Score parts'),b)}
+    const ul=el('ul','',{className:'src'});for(const s of o.sources){const li=el('li'),sm=el('small',s.date+' '),ok=s.status==='verified';
+      sm.append(el('span',ok?'✓ quote verified':'? check manually',{className:ok?'y':'q'}));li.append(el('a',s.title,{href:web(s.url),target:'_blank',rel:'noopener'}),sm);ul.append(li)}
+    R.append(el('h4','Where we found it'),ul);cols.append(L,R);a.append(top,cols,drafts(o,r.company));
+    if(title&&o.title===title){a.classList.add('hit');target=a}out.append(a)}
+  if(rej.length){const d=el('details','',{className:'rej'});d.append(el('summary',`Rejected by the skeptic (${rej.length})`));
+    for(const o of rej){const p=el('p');p.append(el('b',o.title+': '),o.skeptic_reason);d.append(p)}out.append(d)}
+  if(target===head)head.focus({preventScroll:true});target.scrollIntoView({block:'start'})}
+
 let rows=[];
 function drawFeed(){const f=$('feed');f.replaceChildren();
-  for(const r of rows.filter(r=>!$('pod').value||r.pod===$('pod').value)){const tr=el('tr'),t=el('td');
-    t.append(el('a',r.title,{href:'#',onclick:e=>{e.preventDefault();show(r.slug)}}),r.new?' (new)':'',r.verified?'':' (check sources)');
-    tr.append(el('td',String(r.score)),el('td',r.account),t,el('td',r.pod),el('td',r.relationship),el('td',r.window_ends),el('td',r.next_step));f.append(tr)}
-  if(!f.children.length)f.append(el('tr','No reviewed opportunities yet.'))}
+  for(const r of rows.filter(r=>!$('pod').value||r.pod===$('pod').value)){const li=el('li'),b=el('button','',{type:'button',onclick:()=>show(r.slug,r.title)}),m=el('span');
+    m.append(el('span',r.account,{className:'acct'}),el('span',r.title,{className:'t'}),el('span','Next: '+r.next_step,{className:'n'}));
+    b.append(ring(r.score),m,chips(r.pod,isCust(r.relationship)?r.relationship:'',r.window_ends,[...(r.new?[['new','new']]:[]),...(r.verified?[]:[['check sources','warn']])]));li.append(b);f.append(li)}
+  if(!f.children.length)f.append(el('li','No reviewed opportunities yet.'))}
 async function loadFeed(){rows=await (await fetch('feed.json')).json();const s=$('pod'),v=s.value;
   s.replaceChildren(el('option','All',{value:''}),...[...new Set(rows.map(r=>r.pod))].sort().map(p=>el('option',p,{value:p})));s.value=v;drawFeed()}
 $('pod').onchange=drawFeed;
 async function list(){const s=$('saved');s.replaceChildren('Saved reports: ');
-  for(const n of await (await fetch('reports.json')).json())s.append(el('button',n,{onclick:()=>show(n)}),' ')}
-$('f').onsubmit=async e=>{e.preventDefault();
-  const res=await fetch('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:$('company').value,code:$('code').value})});
-  const d=await res.json();if(d.error)return $('status').textContent=d.error;
-  const poll=setInterval(async()=>{const j=await (await fetch('/api/jobs/'+d.job)).json();
-    $('status').textContent=j.error||(j.done?'Done':j.step+'… this takes a few minutes');
-    if(j.done){clearInterval(poll);if(j.slug){list();loadFeed();show(j.slug)}}},3000)};
-list();loadFeed();
-</script>
+  for(const n of await (await fetch('reports.json')).json())s.append(el('button',n.replace(/-/g,' '),{type:'button',className:'btn',onclick:()=>show(n)}))}
+$('f').onsubmit=async e=>{e.preventDefault();const go=$('go');go.disabled=true;say('');
+  const stop=(m,bad)=>{go.disabled=false;say(m,bad)};let d;
+  try{const res=await fetch('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:$('company').value,code:$('code').value})});d=await res.json()}
+  catch{return stop('Could not reach the server.',true)}
+  if(d.error)return stop(d.error,true);
+  at=-1;lastStep='';$('log').replaceChildren();pipe(-1,'run');const t0=Date.now();let fails=0;
+  const poll=setInterval(async()=>{let j;try{j=await (await fetch('/api/jobs/'+d.job)).json();if(j.done===undefined)throw 0;fails=0}
+    catch{if(++fails>4){clearInterval(poll);pipe(at,'error');stop('Lost contact with the server.',true)}return}
+    if(!j.done){step(j.step,t0);return say(`${clock(t0)} elapsed. This takes a few minutes.`)}
+    clearInterval(poll);
+    if(j.error){pipe(at,'error');return stop(j.error,true)}
+    step(j.step,t0);pipe(at,'done');stop('Done in '+clock(t0));list();loadFeed();show(j.slug)},1500)};
+pipe(-1,'idle');list();loadFeed();
+</script></html>

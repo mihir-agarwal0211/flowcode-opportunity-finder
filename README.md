@@ -6,11 +6,13 @@ Flowcode fits and where it was found. The web page combines every account into o
 I assumed the user is a go-to-market rep or account manager, probably non-technical. The brief does not name one.
 
 Sample outputs: [Delta Air Lines](samples/delta-air-lines.md), [Liquid Death](samples/liquid-death.md),
-[US Open Tennis](samples/us-open-tennis.md), [e.l.f. Cosmetics](samples/e-l-f-cosmetics.md)
+[US Open Tennis](samples/us-open-tennis.md), [e.l.f. Cosmetics](samples/e-l-f-cosmetics.md), [Sephora](samples/sephora.md)
 
 Saved results as a website (read-only): https://mihir-agarwal0211.github.io/flowcode-opportunity-finder/
 
-Liquid Death is one uninterrupted run of the final code. For the other three, drafts were regenerated afterwards when
+Live app (new research needs an access code): https://flowcode.mihiragarwal.com/
+
+Liquid Death and Sephora are uninterrupted runs of the final pipeline. Sephora was started from the live app. For the other three, drafts were regenerated afterwards when
 drafting moved behind the skeptic; that step cost $0.05 to $0.09 per company and is not in their cost figures.
 
 ## Run it
@@ -36,7 +38,7 @@ After new research, `python3 build_site.py` refreshes the website files in `docs
 6. **Draft:** outreach is written only for survivors, and existing customers get a partner message, not a cold pitch.
 
 In the Delta run the skeptic found Flowcode pages showing Delta already works with Flowcode, so those ideas were
-relabelled as expansion. It rejected 9 of 20 ideas across the four samples.
+relabelled as expansion. It rejected 9 of 25 ideas across the five samples.
 
 ## Ranking
 Out of 100: timing 20, fit 25, impact 20, evidence 15, recency 10, window 10. The breakdown is shown per idea.
@@ -55,10 +57,10 @@ top 5, and compare against simple baselines such as newest-first. Then refit wei
 - I tried Tavily as another search source. It returned nothing in my headless setup, so that test is inconclusive.
 
 ## Running it for thousands of companies
-- **Cost:** the four samples were estimated at $1.17 to $1.56 each (average about $1.44, four runs), so roughly $1,400
+- **Cost:** the five samples were estimated at $1.17 to $1.56 each (average about $1.45, five runs), so roughly $1,500
   per 1,000 companies per full pass. Reduce it with a smaller model for research, batch pricing for non-urgent
   refreshes, and re-researching only what changed.
-- **Speed:** about 2.5 to 3 minutes per company. Use a queue, workers, per-site rate limits and retries.
+- **Speed:** 163 to 186 seconds per company in these samples. Use a queue, workers, per-site rate limits and retries.
 - **Freshness:** a database of signals with first-seen, last-seen and expiry. Poll cheap sources (newsroom RSS, press
   wires) and compare page hashes before calling a model.
 - **Quality:** keep the quote check and skeptic, score prompt and model changes against a hand-labelled set, and track

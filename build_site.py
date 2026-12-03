@@ -15,8 +15,9 @@ page = (agent.ROOT / "static/index.html").read_text()
 for old, new in [("fetch('/api/reports/'+slug)", "fetch('reports/'+slug+'.json')"),
                  ("fetch('/api/reports')", "fetch('reports.json')"), ("fetch('/api/feed')", "fetch('feed.json')"),
                  ('href="/feed.csv"', 'href="feed.csv"'), ('<form id="f">', '<form id="f" hidden>'),
+                 ('flowcode.mihiragarwal.com/" hidden>', 'flowcode.mihiragarwal.com/">'),
                  ("Enter a company to see where Flowcode could help, with sources.",
-                  "Where Flowcode could help, with sources. Saved results; run the app locally to research a new company.")]:
+                  "Where Flowcode could help, with sources. Saved results from real runs. Log in to research a new company.")]:
     if old not in page:
         raise SystemExit(f"index.html changed, cannot find: {old}")
     page = page.replace(old, new)

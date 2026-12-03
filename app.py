@@ -1,11 +1,13 @@
 """Small web app. Saved reports are viewable by anyone; new research needs RUN_CODE if set."""
-import csv, hmac, io, json, os, re, threading, uuid
+import csv, datetime, hmac, io, json, os, re, threading, time, uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import agent
 
 CODE = os.getenv("RUN_CODE", "")
 HOST, PORT = os.getenv("HOST", "127.0.0.1"), int(os.getenv("PORT", "8931"))
 JOBS, BUSY = {}, threading.Lock()
+DAILY_CAP = int(os.getenv("DAILY_CAP", "10"))  # runs per day, so a leaked code cannot drain the plan
+RUNS, LOGIN = {}, threading.Lock()
 
 def feed():
     """Every surviving opportunity across saved reports, best first."""
@@ -43,6 +45,8 @@ def work(job, company):
         BUSY.release()
 
 class Handler(BaseHTTPRequestHandler):
+    timeout = 30
+
     def send(self, body, status=200, kind="application/json"):
         data = body if isinstance(body, bytes) else json.dumps(body).encode()
         self.send_response(status)
@@ -76,11 +80,18 @@ class Handler(BaseHTTPRequestHandler):
         except (ValueError, KeyError, TypeError):
             return self.send({"error": "Bad request"}, 400)
         if CODE and not hmac.compare_digest(str(body.get("code", "")).encode(), CODE.encode()):
+            with LOGIN:  # one wrong guess per second, across all visitors
+                time.sleep(1)
             return self.send({"error": "Wrong access code"}, 403)
         if not company:
             return self.send({"error": "Enter a company"}, 400)
         if not BUSY.acquire(blocking=False):
             return self.send({"error": "Another research run is in progress"}, 429)
+        today = datetime.date.today().isoformat()
+        if RUNS.get(today, 0) >= DAILY_CAP:
+            BUSY.release()
+            return self.send({"error": "Daily research limit reached"}, 429)
+        RUNS[today] = RUNS.get(today, 0) + 1
         job = uuid.uuid4().hex[:12]
         JOBS[job] = {"step": "Starting", "done": False}
         threading.Thread(target=work, args=(job, company), daemon=True).start()
