@@ -1,0 +1,357 @@
+{
+  "company": "Liquid Death",
+  "slug": "liquid-death",
+  "summary": "The best near-term openings are live: goodwipes at Walmart (through January 2027), SIXT (while supplies last) and Pop-Tarts (retail from November 2026). The Country Club closure and the ended Xbox offer point to loyalty capture and repeatable purchase promotions. Brand-side teams named are suggested targets, not confirmed owners. The signals do not show whether any of these programs already use QR codes, so reps should check first. S6 is unchecked.",
+  "opportunities": [
+    {
+      "title": "Pop-Tarts orange: cross-sell from box to can",
+      "happening": "The limited-time Squeezed to Death Frosted Orange Pop-Tarts were set to reach participating retailers from November 2026 in 12- and 16-count boxes. The flavor is based on Liquid Death's Squeezed to Death Orange sparkling water and is the second Pop-Tarts collaboration.",
+      "why_flowcode": "The pastry carries Liquid Death's flavor, but the buyer is holding a Pop-Tarts box. A code can route that shopper to the matching sparkling water and capture consented first-party data.",
+      "idea": "Run separate Flowcodes on retailer displays, social and the orange sparkling water, all opening a 'try the other half' page with a retailer finder for both products and an opt-in for the next collaboration. Source-level scans show which placement drives cross-sell interest.",
+      "team": "Brand partnerships and shopper marketing at Liquid Death, with the Pop-Tarts brand team at Kellanova",
+      "pod": "Retail & CPG",
+      "next_step": "Send Liquid Death partnerships a mock of the paired-product page. Ask which participating retailers still accept displays and whether Kellanova would approve a shared capture form.",
+      "id": "I3",
+      "sources": [
+        {
+          "title": "Pop-Tarts second collaboration",
+          "what": "Liquid Death and Kellanova's Pop-Tarts launch a limited-run orange Pop-Tarts flavor based on Squeezed to Death Orange sparkling water, reaching participating retailers from November 2026.",
+          "date": "2026-11-09",
+          "url": "https://bleedingcool.com/pop-culture/nerd-food/liquid-death-launches-second-collaboration-with-pop-tarts/",
+          "quote": "Liquid Death has once again teamed with Kellanova to make a new Pop-Tarts flavor",
+          "status": "verified",
+          "id": "S13"
+        },
+        {
+          "title": "Pop-Tarts x Liquid Death frosted orange pastry",
+          "what": "Limited-time Squeezed to Death Frosted Orange Pop-Tarts, the brands' second product collaboration, set to reach participating retailers from November 2026 in 12-count ($4.69) and 16-count ($4.97) boxes.",
+          "date": "2026-10-30",
+          "url": "https://massmarketretailers.com/liquid-death-frosted-squeezed-to-death-orange-pop-tarts/",
+          "quote": "Fans can find Pop-Tarts Liquid Death Squeezed to Death Frosted Orange at participating retailers beginning in November 2026.",
+          "status": "verified",
+          "id": "S7"
+        }
+      ],
+      "skeptic_reason": "Retail sales began only in November 2026 and the pastry is built on an existing Liquid Death orange flavor, so the box-to-can cross-sell is specific and current. The social giveaway closed October 30, no end date is given, and display codes need Pop-Tarts' owner and retailer approval, which limits impact.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "Retail availability began in November 2026.",
+          "url": "https://massmarketretailers.com/liquid-death-frosted-squeezed-to-death-orange-pop-tarts/",
+          "quote": "Fans can find Pop-Tarts Liquid Death Squeezed to Death Frosted Orange at participating retailers beginning in November 2026.",
+          "status": "verified"
+        },
+        {
+          "kind": "campaign_over",
+          "claim": "The associated social giveaway (not the product) ended October 30, 2026.",
+          "url": "https://massmarketretailers.com/liquid-death-frosted-squeezed-to-death-orange-pop-tarts/",
+          "quote": "Beginning October 28, 2026 at 10 a.m. ET through October 30, 2026 at 5 p.m. ET.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "keep",
+      "timing": 4,
+      "fit": 3,
+      "impact": 3,
+      "window_end": "unknown",
+      "relationship": "no Flowcode relationship confirmed",
+      "breakdown": {
+        "timing": 16.0,
+        "fit": 15.0,
+        "impact": 12.0,
+        "evidence": 15.0,
+        "recency": 10.0,
+        "window": 5.0
+      },
+      "score": 73,
+      "verified": true,
+      "email_subject": "Pop-Tarts box to orange can",
+      "email_body": "Hi [Name],\n\nFrosted Orange Pop-Tarts carry your Squeezed to Death Orange flavor, but the shopper is holding a Pop-Tarts box. A code could send them to the matching sparkling water.\n\nI'm with Flowcode. The idea: separate Flowcodes for social, the orange sparkling water and, if approved, retailer displays. All open one \"try the other half\" page with a retailer finder for both products and an opt-in for the next collaboration. Scans by source show which placement drives cross-sell interest.\n\nDisplays would need approval from Pop-Tarts' owner and retailers, so I'd start with social, which you control, and add others as they clear. I also haven't seen an end date for the run, so timing is worth checking first.\n\nCould we take 15 minutes next week to see if a social-first version fits?\n\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. Idea for Frosted Orange Pop-Tarts: a code on social that leads shoppers to your matching orange sparkling water, with an opt-in for the next collab. Displays could follow if approved. Open to 15 min next week?",
+      "linkedin": "Hi [Name], I'm with Flowcode. Frosted Orange Pop-Tarts carry your flavor, but shoppers hold a Pop-Tarts box. A code could lead them to the matching can, starting on social since displays need partner approval. Open to 15 minutes next week? [Your name]"
+    },
+    {
+      "title": "SIXT: turn the free can into a known contact",
+      "happening": "SIXT renters get a free can of Liquid Death Energy while supplies last. It was reported on October 15, 2026 at more than 20 participating US branches and paired with a comedic video campaign. Liquid Death's site still promotes the offer, with no end date given.",
+      "why_flowcode": "The free can is handed over at a physical branch, so a code there can tie the sample to an opted-in contact and show which branches generate engagement.",
+      "idea": "Put a branch-specific co-branded Flowcode on a can hanger or key-tag card. It opens a mobile page with the campaign video, an email opt-in and a link to buy Liquid Death Energy. Scan analytics compare branches, and the dynamic destination can change when supplies run out.",
+      "team": "Partnerships at Liquid Death, with SIXT marketing as co-buyer",
+      "pod": "Strategic Markets",
+      "next_step": "Ask Liquid Death partnerships whether the offer is still stocked and how the can is handed over, then propose a pilot at five of the participating branches with a mock key-tag card and a per-branch scan dashboard.",
+      "id": "I1",
+      "sources": [
+        {
+          "title": "SIXT 'My First Time' video campaign",
+          "what": "Comedic video campaign with car rental company SIXT, paired with free Liquid Death Energy for renters at more than 20 participating US branches.",
+          "date": "2026-10-15",
+          "url": "https://bleedingcool.com/pop-culture/liquid-death-launches-my-first-time-was-in-a-sixt-campaign/",
+          "quote": "customers who rent a SIXT at more than 20 participating branches nationwide will receive a complimentary Liquid Death Energy",
+          "status": "verified",
+          "id": "S3"
+        },
+        {
+          "title": "SIXT rental partnership",
+          "what": "SIXT renters get a free can of Liquid Death Energy while supplies last. Bleeding Cool reported on October 15, 2026 that it covered more than 20 participating branches; the offer is still promoted on Liquid Death's site, with no end date given.",
+          "date": "undated",
+          "url": "https://liquiddeath.com/pages/sixt",
+          "quote": "Experience your first can of Liquid Death Energy when you rent a car at SIXT.",
+          "status": "verified",
+          "id": "S15"
+        }
+      ],
+      "skeptic_reason": "Liquid Death's SIXT page is still live and the October report confirms free cans at 20+ staffed branches, a handoff specific to this deal. No end date or current branch stock is confirmed, sixt.com/partners/liquiddeath returned 403, and printing for a supplies-limited sample is risky, so check that cans remain.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "The SIXT offer was still promoted on Liquid Death's site when opened; no terms or end date were shown.",
+          "url": "https://liquiddeath.com/pages/sixt",
+          "quote": "Experience your first can of Liquid Death Energy when you rent a car at SIXT.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "The free can covers 20+ participating branches.",
+          "url": "https://bleedingcool.com/pop-culture/liquid-death-launches-my-first-time-was-in-a-sixt-campaign/",
+          "quote": "customers who rent a SIXT at more than 20 participating branches nationwide will receive a complimentary Liquid Death Energy",
+          "status": "verified"
+        }
+      ],
+      "verdict": "keep",
+      "timing": 3,
+      "fit": 4,
+      "impact": 3,
+      "window_end": "unknown",
+      "relationship": "no Flowcode relationship confirmed",
+      "breakdown": {
+        "timing": 12.0,
+        "fit": 20.0,
+        "impact": 12.0,
+        "evidence": 15.0,
+        "recency": 7.0,
+        "window": 5.0
+      },
+      "score": 71,
+      "verified": true,
+      "email_subject": "The free can at SIXT branches",
+      "email_body": "Hi [Name],\n\nYour site still promotes the free can of Liquid Death Energy for SIXT renters, reported in October at more than 20 participating US branches. Since the can is handed over in person, a code there could turn a sample into an opted-in contact.\n\nI'm with Flowcode. The idea is a branch-specific, co-branded Flowcode on a can hanger or key-tag card. It opens a page with the campaign video, an email opt-in and a link to buy Liquid Death Energy. Scan analytics compare branches, and the destination can change when supplies run out.\n\nI don't know how much stock is left, and it wouldn't make sense to print for a sample that's nearly gone. SIXT would also need to be on board.\n\nCould you tell me whether the branches still have enough cans to make a small test worthwhile?\n\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. Idea for the SIXT free can: a branch-specific code on a can hanger that opens your video, an email opt-in and a buy link. Only worth printing if stock remains. Do branches still have enough cans for a small test?",
+      "linkedin": "Hi [Name], I'm with Flowcode. A branch-specific code with the SIXT free can could open your video, an email opt-in and a buy link, and show which branches engage. Only worth it if stock remains. Do branches still have enough cans for a test? [Your name]"
+    },
+    {
+      "title": "goodwipes at Walmart: a switchable code for the rest of the run",
+      "happening": "The limited-edition sCREAM Soda wipes launched exclusively at more than 4,000 Walmart stores in August 2026 and are on sale through January 2027. A sweepstakes and a brand film launched on both brands' social channels on August 11.",
+      "why_flowcode": "The product sits in stores while the film and sweepstakes launched on social. A dynamic code links the two, and its destination can change when the run ends in January without reprinting.",
+      "idea": "Place a Flowcode on shelf signage, or a sticker if packaging is locked, opening the 'Buttler' film and a capture form where each brand has its own consent box. After January, redirect the same code to Liquid Death's next collaboration.",
+      "team": "Shopper marketing and brand partnerships at Liquid Death, with goodwipes marketing",
+      "pod": "Retail & CPG",
+      "next_step": "Reach out to Meredith Diehn at goodwipes, featured in the BuzzFeed piece, and Liquid Death's partnerships lead this week. Ask whether signage or stickers can still be added before January, and bring a mock of the pre- and post-January pages.",
+      "id": "I2",
+      "sources": [
+        {
+          "title": "goodwipes 'The Buttler' sweepstakes and social film",
+          "what": "Liquid Death and goodwipes launched limited-edition flushable wipes exclusively at Walmart, with a sweepstakes and a brand film on both brands' social channels.",
+          "date": "2026-08-11",
+          "url": "https://www.adsoftheworld.com/campaigns/the-buttler",
+          "quote": "The Sweepstakes launches alongside a brand film going live across Liquid Death and goodwipes' social channels on August 11.",
+          "status": "unchecked",
+          "id": "S6"
+        },
+        {
+          "title": "Walmart-exclusive goodwipes sCREAM Soda wipes",
+          "what": "Limited-edition flushable wipes collaboration with goodwipes, launched exclusively in Walmart stores in August 2026.",
+          "date": "2026-08-12",
+          "url": "https://adsofbrands.net/en/news/liquid-death-and-goodwipes-launch-limited-edition-flushable-wipes-at-walmart/10568",
+          "quote": "The limited-edition sCREAM Soda wipes launched exclusively at more than 4,000 Walmart stores nationwide in August",
+          "status": "verified",
+          "id": "S10"
+        },
+        {
+          "title": "goodwipes sCREAM Soda wipes at Walmart",
+          "what": "Limited-edition co-branded goodwipes wipes are sold in about 4,000 Walmart stores through January 2027; the goodwipes executive explains the collaboration.",
+          "date": "2026-11-10 (article); on sale through January 2027",
+          "url": "https://www.buzzfeed.com/business-news/goodwipes-meredith-diehn-liquid-death-scream-soda-wipes-launch",
+          "quote": "Our enemy is toilet paper so we thought, 'Who else has this idea that dry equals bad?' Well, obviously Liquid Death",
+          "status": "verified",
+          "id": "S14"
+        }
+      ],
+      "skeptic_reason": "The wipes are still stated as on sale through January 2027, but this is a marginal keep: the sweepstakes cited in the rationale ended August 31 and must be dropped from the pitch. About eight weeks is little time to get signage or stickers into 4,000 Walmart stores, so the same-code handoff to the next collaboration is the real value.",
+      "findings": [
+        {
+          "kind": "campaign_over",
+          "claim": "The Buttler sweepstakes ended August 31, 2026; only the product run continues.",
+          "url": "https://www.adsoftheworld.com/campaigns/the-buttler",
+          "quote": "The competition will run through August 31 (goodwipes.com/buttler).",
+          "status": "unchecked"
+        },
+        {
+          "kind": "other",
+          "claim": "The collaboration is described as finite, limiting time for new in-store material.",
+          "url": "https://www.buzzfeed.com/business-news/goodwipes-meredith-diehn-liquid-death-scream-soda-wipes-launch",
+          "quote": "We saw it as an opportunity to get people something exclusive and cool, that once it's gone, it's gone.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "keep",
+      "timing": 2,
+      "fit": 3,
+      "impact": 2,
+      "window_end": "2027-01-31",
+      "relationship": "no Flowcode relationship confirmed",
+      "breakdown": {
+        "timing": 8.0,
+        "fit": 15.0,
+        "impact": 8.0,
+        "evidence": 15.0,
+        "recency": 10.0,
+        "window": 10.0
+      },
+      "score": 66,
+      "verified": true,
+      "email_subject": "After sCREAM Soda wipes end in January",
+      "email_body": "Hi [Name],\n\nThe sCREAM Soda wipes with goodwipes are on sale at Walmart through January 2027. A code tied to them wouldn't have to stop being useful when the run does.\n\nI'm with Flowcode. The idea: one dynamic Flowcode opens the \"Buttler\" film and a sign-up form with a separate consent box for each brand. After January, the same code redirects to your next collaboration without reprinting.\n\nAbout eight weeks is little time to get signage or stickers into 4,000-plus Walmart stores, and goodwipes and Walmart would need to agree. So I'd treat the handoff as the main point: a limited placement now if one is feasible, or a switchable code planned into the next collaboration from the start.\n\nCould we take 15 minutes next week to talk through which route makes sense?\n\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. The goodwipes run at Walmart ends in January. One switchable code could open the Buttler film and opt-ins now, then point to your next collab with no reprint. Walmart timing is tight, so start small. 15 min next week?",
+      "linkedin": "Hi [Name], I'm with Flowcode. With sCREAM Soda wipes on sale through January, one code could open the Buttler film now, then redirect to your next collab with no reprint. A full Walmart rollout is tight, so I'd start small. 15 min next week? [Your name]"
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Country Club: keep fans while loyalty is closed",
+      "happening": "The Country Club loyalty page says it is temporarily closed, with no reopening date, but still carries an email sign-up form. A separate Skulls rewards page still invites account creation, with Skulls earned for orders, reviews, referrals, birthdays and social follows.",
+      "why_flowcode": "Dynamic destinations suit a program with no reopening date: one printed code can go to Skulls or a waitlist now and to Country Club later, with scan data by placement.",
+      "idea": "Place a 'Closed for greens maintenance' Flowcode on event signage and order inserts, opening a branded waitlist page that points to Skulls account creation. Repoint it when Country Club reopens, and use placement-level scans to decide where to recruit members.",
+      "team": "CRM, loyalty and ecommerce at Liquid Death",
+      "pod": "Retail & CPG",
+      "next_step": "Ask the loyalty lead how Country Club and Skulls relate and whether a reopening is planned, then offer a demo using the 'greens maintenance' copy with one code switching between waitlist and reopening pages.",
+      "id": "I4",
+      "sources": [
+        {
+          "title": "Country Club temporarily closed, email sign-up live",
+          "what": "The Country Club loyalty page says it is temporarily closed, with no reopening date; the page still carries an email sign-up form.",
+          "date": "undated",
+          "url": "https://liquiddeath.com/pages/country-club",
+          "quote": "Liquid Death Country Club is temporarily closed for greens maintenance. Come back soon.",
+          "status": "verified",
+          "id": "S17"
+        },
+        {
+          "title": "Skulls rewards program still promoted",
+          "what": "The Skulls rewards page still invites people to create an account, earning Skulls for orders, reviews, referrals, birthdays and social follows, redeemable for free merch.",
+          "date": "undated",
+          "url": "https://liquiddeath.com/pages/earn-rewards",
+          "quote": "Create your Liquid Death Skulls account and start stacking Skulls every time you murder your thirst.",
+          "status": "verified",
+          "id": "S18"
+        }
+      ],
+      "skeptic_reason": "The brand's own pages already meet the stated need: the closed page has an email sign-up, the FAQ points people there for the return, and Skulls remains documented. The sources show no upcoming event for the signage, and order inserts reach buyers whose contact details are already known.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "Closure is confirmed but undated, with no event or insert programme shown.",
+          "url": "https://liquiddeath.com/pages/country-club",
+          "quote": "Liquid Death Country Club is temporarily closed for greens maintenance. Come back soon.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "The FAQ explains the closure as a 2026 overhaul and directs people to the email list for news of its return.",
+          "url": "https://liquiddeath.com/pages/faq",
+          "quote": "going through an overhaul for 2026 and is currently offline.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "reject"
+    },
+    {
+      "title": "The next Xbox-style unlock: retailer-level purchase entry",
+      "happening": "From September 25 to November 30, 2026, US buyers of Liquid Death Energy at Amazon, Target, Walmart, Instacart or Kroger could connect a retailer account and receive Gears of War: E-Day codes. Entry collected email and phone with optional SMS consent. The window has closed.",
+      "why_flowcode": "The promotion already asked buyers for email, phone and optional SMS consent. Retailer-specific codes would add scan analytics before entry and offer an in-store way in, feeding the existing account-connection step rather than replacing it.",
+      "idea": "For the next gaming tie-in, use separate Flowcodes for Target, Walmart and Kroger displays plus digital versions for Amazon and Instacart. Each opens a retailer-specific entry page. When the window closes, the codes switch to a 'next drop' opt-in instead of an expired offer.",
+      "team": "Shopper marketing and gaming partnerships at Liquid Death",
+      "pod": "Retail & CPG",
+      "next_step": "Request a post-promotion debrief this month. Ask where buyers dropped out between purchase and code delivery, and whether entries can be compared by retailer, then return with a five-retailer code plan for the next tie-in.",
+      "id": "I5",
+      "sources": [
+        {
+          "title": "Gears of War: E-Day multi-retailer purchase offer",
+          "what": "US promotion, September 25 to November 30, 2026: buying Liquid Death Energy at major retailers unlocks a Gears of War: E-Day content pack with a pose, banner, emblem and icon.",
+          "date": "2026-09-25",
+          "url": "https://news.xbox.com/en-us/2026/09/25/gears-of-war-e-day-liquid-death/",
+          "quote": "Pick up Liquid Death Energy at Amazon, Target, Walmart, Instacart, or Kroger and you can unlock an in-game content pack",
+          "status": "verified",
+          "id": "S9"
+        },
+        {
+          "title": "Gears of War: E-Day code giveaway (ended)",
+          "what": "Buyers of Liquid Death Energy at Amazon, Target, Walmart, Instacart or Kroger could connect a retailer account and receive Gears of War: E-Day codes. Entry collected email and phone, with optional SMS marketing consent. The stated window has closed.",
+          "date": "2026-09-25 to 2026-11-30",
+          "url": "https://liquiddeath.com/pages/freechainsaws",
+          "quote": "Valid from: 12:01 AM PT on September 25, 2026 to 11:59 PM PT November 30, 2026.",
+          "status": "verified",
+          "id": "S16"
+        }
+      ],
+      "skeptic_reason": "The Gears of War offer ended November 30, 2026, and no source shows a next gaming tie-in, so the pitch attaches to a hypothetical campaign. Separate QR codes per retailer for a future purchase promotion would also fit almost any packaged goods brand unchanged.",
+      "findings": [
+        {
+          "kind": "campaign_over",
+          "claim": "The stated offer window closed November 30, 2026.",
+          "url": "https://liquiddeath.com/pages/freechainsaws",
+          "quote": "Valid from: 12:01 AM PT on September 25, 2026 to 11:59 PM PT November 30, 2026.",
+          "status": "verified"
+        },
+        {
+          "kind": "already_uses_qr",
+          "claim": "Third-party copy of the July-August 2026 Liquid Death Summer Sweepstakes rules lists QR entry on advertising materials. This is a different promotion and does not show QR use for Gears of War or identify the QR vendor.",
+          "url": "https://www.sweepstakesbible.com/giveaways/liquid-death-summer-sweepstakes",
+          "quote": "Scan the QR code found on Sponsor-branded advertising materials",
+          "status": "verified"
+        }
+      ],
+      "verdict": "reject"
+    }
+  ],
+  "generated": "2026-12-03T23:38+00:00",
+  "stats": {
+    "signals": 18,
+    "verified": 15,
+    "rejected": 0,
+    "cost_usd_estimate": 1.48,
+    "seconds": 163
+  },
+  "new_since_last_run": [
+    "https://adsofbrands.net/en/news/liquid-death-and-goodwipes-launch-limited-edition-flushable-wipes-at-walmart/10568",
+    "https://liquiddeath.com/pages/country-club",
+    "https://liquiddeath.com/pages/earn-rewards",
+    "https://massmarketretailers.com/liquid-death-frosted-squeezed-to-death-orange-pop-tarts/",
+    "https://www.adsoftheworld.com/campaigns/the-buttler",
+    "https://www.adsoftheworld.com/campaigns/we-want-your-pee",
+    "https://www.prnewswire.com/news-releases/the-op-games-unleashes-flip-7-liquid-death-302836056.html"
+  ],
+  "seen_urls": [
+    "https://adsofbrands.net/en/news/liquid-death-and-goodwipes-launch-limited-edition-flushable-wipes-at-walmart/10568",
+    "https://bleedingcool.com/pop-culture/liquid-death-launches-limited-edition-halloween-energy-flavor/",
+    "https://bleedingcool.com/pop-culture/liquid-death-launches-my-first-time-was-in-a-sixt-campaign/",
+    "https://bleedingcool.com/pop-culture/liquid-death-partners-with-swig-for-a-halloween-dirty-soda-collab/",
+    "https://bleedingcool.com/pop-culture/nerd-food/liquid-death-launches-second-collaboration-with-pop-tarts/",
+    "https://costco97.com/liquid-death-energy-variety-pack/",
+    "https://finance.yahoo.com/media-advertising/articles/pop-tarts-liquid-death-want-130000127.html",
+    "https://liquiddeath.com/pages/country-club",
+    "https://liquiddeath.com/pages/earn-rewards",
+    "https://liquiddeath.com/pages/faq",
+    "https://liquiddeath.com/pages/freechainsaws",
+    "https://liquiddeath.com/pages/sixt",
+    "https://marketingdive.com/news/how-liquid-death-is-building-an-ai-native-marketing-organization/832345",
+    "https://massmarketretailers.com/liquid-death-frosted-squeezed-to-death-orange-pop-tarts/",
+    "https://news.designrush.com/liquid-death-mrbeast-feastables-peanut-butter-cup-sparkling-water",
+    "https://news.xbox.com/en-us/2026/09/25/gears-of-war-e-day-liquid-death/",
+    "https://www.adsoftheworld.com/campaigns/the-buttler",
+    "https://www.adsoftheworld.com/campaigns/we-want-your-pee",
+    "https://www.buzzfeed.com/business-news/goodwipes-meredith-diehn-liquid-death-scream-soda-wipes-launch",
+    "https://www.marketingdive.com/news/liquid-death-and-garage-beer-take-on-ai-data-centers-with-pee/827879/",
+    "https://www.prnewswire.com/news-releases/the-op-games-unleashes-flip-7-liquid-death-302836056.html",
+    "https://www.saltshedchicago.com/liquiddeathgiveawaytermsupdated",
+    "https://www.stack3d.com/2026/09/subliminal-lime-liquid-death-energy/"
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "company": "Delta Air Lines",
+  "slug": "delta-air-lines",
+  "summary": "Five opportunities for Delta, ordered by urgency and fit. The Hyatt account-linking push is the clearest near-term play (bonus window Jan 4\u2013Feb 15, 2027). Delta One spans LAX now and network-wide in 2027. The media network is the largest strategic play but has no launch date or advertisers found. Sports and the reported SkyMiles financial products follow; the latter is unconfirmed, so it is discovery only. Dropped: Cyber Monday (ended Dec 2), the Fluz promotion (over, third-party), the Delta Shop and other holiday offers ending Dec 15 (too little lead time), and basic fares, flat Medallion thresholds and the A350-1000 (no strong Flowcode activation in the signals). Teams named are suggested targets to confirm, not facts from the signals.",
+  "opportunities": [
+    {
+      "title": "Drive Delta\u2013Hyatt account linking for the Jan 4\u2013Feb 15 bonus window",
+      "happening": "Delta and Hyatt launched their loyalty benefits on Nov 16, 2026. Members link SkyMiles and World of Hyatt accounts to earn across stays and flights. Linked members can earn limited-time bonuses on a first qualifying stay or flight Jan 4\u2013Feb 15, 2027, and cross-program reward choices start in 2027.",
+      "why_flowcode": "Account linking is an explicit action members must take, and the bonus has a fixed window. Dynamic codes can send members to a short mobile page leading into linking, show which placements drive scans, and change destination when the offer ends and the 2027 reward choices arrive.",
+      "idea": "Offer a co-branded Delta\u2013Hyatt code set, with a distinct code for each proposed placement: hotel front desk, room key sleeve, airport lounge and email. Each opens a mobile page that explains the bonus and hands off to the official linking flow. After Feb 15, redirect the same codes to the cross-program reward choices.",
+      "team": "Delta SkyMiles loyalty partnerships, with the World of Hyatt marketing counterpart",
+      "pod": "Strategic Markets",
+      "next_step": "This week, identify the Delta lead for the Hyatt partnership and request a 20-minute call before the holidays. Bring a one-page mockup of the co-branded code and linking page, and agree on two placements that can be live by Jan 4.",
+      "email_subject": "Delta\u2013Hyatt linking before the Jan 4 bonus window",
+      "email_body": "Hi [Name],\n\nAs your current Flowcode partner, we have an idea for the Delta\u2013Hyatt launch. Members need to link SkyMiles and World of Hyatt before their stay or flight to earn the Jan 4\u2013Feb 15 bonus, so the prompt has to reach them early.\n\nWe could set up a co-branded code set with a distinct code per placement: hotel front desk, room key sleeve, airport lounge and email. Each opens a short mobile page that explains the bonus and hands off to the official linking flow. You could see which placements drive scans. You may already have something like this in place; if so, we can look at where this adds to it.\n\nWe'd stage the page updates to match the program: Hyatt's Delta awards from Jan 1, Delta Choice Benefits from Feb 1, then the bonus message comes off after Feb 15. The codes stay the same.\n\nCould we take 20 minutes next week to choose the first placements?\n\nBest,\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] from Flowcode, your current partner. Delta\u2013Hyatt members must link before a stay or flight to earn the Jan 4\u2013Feb 15 bonus. We have an idea for a code per placement leading to linking. 20 min next week to choose placements?",
+      "linkedin": "Hi [Name], [Your name] from Flowcode, your current partner. For the Delta\u2013Hyatt bonus (Jan 4\u2013Feb 15), we could set up distinct codes for lounges, key sleeves and front desks that lead to linking before travel. Open to 20 minutes next week to choose placements?",
+      "id": "I1",
+      "sources": [
+        {
+          "title": "Delta\u2013Hyatt loyalty partnership goes live",
+          "what": "Members link SkyMiles and World of Hyatt accounts to earn across stays and flights. Linked members can earn limited-time bonuses on a first qualifying stay or flight Jan 4\u2013Feb 15, 2027, with cross-program reward choices also starting in 2027.",
+          "date": "2026-11-16",
+          "url": "https://news.delta.com/delta-and-hyatt-launch-new-benefits-and-experiences-skymilesr-and-world-hyatt-members",
+          "quote": "The relationship expands further in 2027, with new ways for qualifying members to choose rewards across both programs.",
+          "status": "verified",
+          "id": "S13"
+        }
+      ],
+      "skeptic_reason": "Delta's newsroom confirms the linking requirement, the Jan 4\u2013Feb 15, 2027 bonus window and the 2027 reward choices, and linking must happen before the stay or flight. The redirect should be staged, because Hyatt's Delta awards start Jan 1 and Delta Choice Benefits start Feb 1, both before the bonus ends; no QR use for this offer was found, which does not prove there is none.",
+      "findings": [
+        {
+          "kind": "flowcode_customer",
+          "claim": "Delta has a Delta-branded Flowpage of Flowcode resources, so this is an expansion pitch to an existing customer.",
+          "url": "https://link.delta.com/flowcode",
+          "quote": "Welcome to your one-stop shop for all things QR codes at Delta.",
+          "status": "verified"
+        },
+        {
+          "kind": "flowcode_customer",
+          "claim": "Flowcode's Delta page describes Delta moving its QR code generation to this platform.",
+          "url": "https://www.flowcode.com/partner/delta",
+          "quote": "Delta will transition to use a new platform for all QR Code generation.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "Delta's offer page requires linking before the stay is completed, which supports a timely linking prompt.",
+          "url": "https://www.delta.com/WorldOfHyatt",
+          "quote": "Accounts must be linked prior to completion of the stay.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "keep",
+      "timing": 4,
+      "fit": 4,
+      "impact": 4,
+      "window_end": "2027-02-15",
+      "relationship": "existing customer (expansion)",
+      "breakdown": {
+        "timing": 16.0,
+        "fit": 20.0,
+        "impact": 16.0,
+        "evidence": 7.5,
+        "recency": 10.0,
+        "window": 10.0
+      },
+      "score": 80,
+      "verified": true
+    },
+    {
+      "title": "Turn the new Delta One kit and menus into a premium mobile experience",
+      "happening": "Delta's reimagined Delta One service starts on transoceanic LAX departures this fall and expands network-wide in 2027. The Missoni Winter Elsewhere amenity kit launched Nov 3, with a wrist strap for use after landing and Grown Alchemist and Marvis products. A cocktail and mocktail program arrives on international routes in March 2027 and domestic routes in April 2027.",
+      "why_flowcode": "The kit is a physical item that can be used after landing, and the rollout comes in stages. A branded code on a kit insert or menu can open a mobile page whose content changes with each stage without reprinting.",
+      "idea": "Place a discreet branded code on a kit insert and a separate one on the menu card. The kit code opens the Missoni, Grown Alchemist and Marvis story with optional sign-up. The menu code opens drink stories, updated for March and April 2027. Pilot on transoceanic LAX departures.",
+      "team": "Delta One onboard product and brand experience",
+      "pod": "Strategic Markets",
+      "next_step": "Request a call with the Delta One onboard product lead to learn print deadlines for the March 2027 beverage menus. Bring a mocked-up insert and menu card, and propose an LAX pilot.",
+      "email_subject": "A code for the Delta One kit insert, starting at LAX",
+      "email_body": "Hi [Name],\n\nAs your current Flowcode partner, we have a pilot idea for Delta One. The Missoni Winter Elsewhere kit has a wrist strap that customers can use after landing, so a kit insert could keep the story going after the flight.\n\nWe'd put a discreet branded code on the insert. It opens a mobile page with the Missoni, Grown Alchemist and Marvis story and an optional sign-up. The page can change as the service rolls out network-wide in 2027, without reprinting.\n\nA separate code could tell the stories behind the new cocktails and mocktails, timed to March (international) and April (domestic). We'd keep it to the drinks launch, since seatback QR access to food and drink offerings was reported back in 2022. The kit insert would come first, on transoceanic LAX departures.\n\nCould we take 20 minutes next week to scope the LAX insert pilot?\n\nBest,\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] from Flowcode, your current partner. Idea for Delta One: a discreet code on a Missoni kit insert, piloted on transoceanic LAX departures, with content that updates without reprinting. 20 min next week to scope it?",
+      "linkedin": "Hi [Name], [Your name] from Flowcode, your current partner. Pilot idea for Delta One: a discreet code on the kit insert for LAX transoceanic departures, then drink stories for the March and April launches. Open to 20 minutes next week to scope the insert?",
+      "id": "I3",
+      "sources": [
+        {
+          "title": "Reimagined Delta One service starts at LAX",
+          "what": "Delta announced an overhaul of Delta One dining, beverage and hospitality, starting on transoceanic LAX departures this fall and expanding network-wide in 2027.",
+          "date": "2026-10-14 (announced)",
+          "url": "https://news.delta.com/feel-only-one-next-era-delta-one-here",
+          "quote": "The overhaul is available first on transoceanic Delta One routes departing Los Angeles International Airport",
+          "status": "verified",
+          "id": "S9"
+        }
+      ],
+      "skeptic_reason": "Delta's page confirms the LAX-first rollout, the Nov 3 Missoni Winter Elsewhere kit and the March/April 2027 drinks dates, and the staged content is specific to Delta One. The menu half is weaker because a 2022 report shows a seatback QR code leading to onboard food and drink offerings, so lead with the kit insert and the drinks launch.",
+      "findings": [
+        {
+          "kind": "already_uses_qr",
+          "claim": "A 2022 traveler report describes a QR code in Delta's seatback food and drink menu, not a printed Delta One menu or kit insert; current use is unconfirmed.",
+          "url": "https://eyeoftheflyer.com/2022/09/26/pre-order-delta-first-class-meal/",
+          "quote": "and a QR code will be displayed that will take you to what is being offered on your flight.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "The drinks program dates are stated by Delta.",
+          "url": "https://news.delta.com/feel-only-one-next-era-delta-one-here",
+          "quote": "The beverages will be available on international routes in March 2027 and domestic routes in April 2027.",
+          "status": "verified"
+        },
+        {
+          "kind": "flowcode_customer",
+          "claim": "Delta has a Delta-branded Flowpage of Flowcode resources.",
+          "url": "https://link.delta.com/flowcode",
+          "quote": "Welcome to your one-stop shop for all things QR codes at Delta.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "keep",
+      "timing": 3,
+      "fit": 3,
+      "impact": 2,
+      "window_end": "unknown",
+      "relationship": "existing customer (expansion)",
+      "breakdown": {
+        "timing": 12.0,
+        "fit": 15.0,
+        "impact": 8.0,
+        "evidence": 7.5,
+        "recency": 7.0,
+        "window": 5.0
+      },
+      "score": 54,
+      "verified": true
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Make Delta's emerging media network scannable and measurable",
+      "happening": "Delta confirmed on Oct 5, 2026 that it is building a media network and opening an ads business. It is hiring for several roles. No launch date or advertisers were found.",
+      "why_flowcode": "A new ads business is still being shaped, so a response format could be considered early. Branded codes, mobile landing pages, first-party data capture and scan analytics could give advertisers a direct response path and reporting.",
+      "idea": "Propose a scannable ad format for the network: each advertiser gets a unique code and mobile landing page with opt-in data capture, plus a scan report by placement. Pilot with one advertiser of Delta's choosing.",
+      "team": "Delta media network / ads business leadership",
+      "pod": "Strategic Markets",
+      "next_step": "Review Delta's open media network roles to identify the hiring leader, then request a discovery call on ad formats and measurement. Bring a sample advertiser scan report template.",
+      "id": "I2",
+      "sources": [
+        {
+          "title": "Delta building its own advertising/media network",
+          "what": "Delta confirmed it is building a media network, opening an ads business. A spokesperson said it is hiring; no launch date or advertisers were found.",
+          "date": "2026-10-05",
+          "url": "https://skift.com/2026/10/05/delta-air-lines-building-out-its-own-media-network/",
+          "quote": "We're currently hiring for several roles and look forward to sharing more in the future as plans evolve.",
+          "status": "verified",
+          "id": "S1"
+        }
+      ],
+      "skeptic_reason": "The media network and hiring are real, but Delta has not said what the product looks like and the proposal (a code per advertiser, an opt-in page and a scan report) could go unchanged to any airline or retail media network. It names no Delta placement, advertiser or Delta Sync data use.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "The spokesperson confirms hiring but says plans are still evolving.",
+          "url": "https://skift.com/2026/10/05/delta-air-lines-building-out-its-own-media-network/",
+          "quote": "We're currently hiring for several roles and look forward to sharing more in the future as plans evolve.",
+          "status": "verified"
+        },
+        {
+          "kind": "already_uses_qr",
+          "claim": "As of 2024, Delta Sync seatback already carried a QR code for surveys, not advertising.",
+          "url": "https://runwaygirlnetwork.com/2024/09/delta-brings-delta-sync-seatback-ife-experience-to-more-aircraft/",
+          "quote": "customers can now use their mobile device to provide flight-specific feedback via a new survey QR code",
+          "status": "unchecked"
+        }
+      ],
+      "verdict": "reject"
+    },
+    {
+      "title": "Connect Sport 24 and SkyPicks fans from seatback and airport to mobile",
+      "happening": "Delta announced Sport 24 live sports on Aug 31, 2026, accessed on personal devices through the Delta Sync Wi-Fi portal. In July, Delta and DraftKings launched SkyPicks, a free-to-play sports prediction contest in inflight entertainment with prizes for top performers in contests and monthly leaderboards. No wagering, deposits, miles or real money is involved.",
+      "why_flowcode": "Sport 24 is viewed on personal devices, so a code can prompt customers toward it. SkyPicks is recurring, so a code could take fans to contest or leaderboard pages and invite an opt-in for follow-up.",
+      "idea": "Test gate signage or seatback promo codes that explain how to reach Sport 24 in Delta Sync Wi-Fi, plus a SkyPicks code opening a leaderboard and opt-in reminder page. Use separate codes by placement to compare scans, and confirm onboard connectivity and contest rules first.",
+      "team": "Delta inflight entertainment, Delta Sync and partnerships",
+      "pod": "Strategic Markets",
+      "next_step": "Book a discovery call with the Delta Sync or inflight entertainment partnerships lead to confirm how customers find Sport 24 and SkyPicks today and what pages work onboard. Propose one gate test and one seatback test.",
+      "id": "I4",
+      "sources": [
+        {
+          "title": "Sport 24 live sports partnership",
+          "what": "Delta partners with Sport 24 to bring live sports channels to customers' personal devices through the Delta Sync Wi-Fi portal.",
+          "date": "2026-08-31",
+          "url": "https://news.delta.com/game-delta-takes-sports-fandom-global-new-sport-24-partnership",
+          "quote": "Customers will access Sport 24 from Delta Sync Wi-Fi portal via their personal devices.",
+          "status": "verified",
+          "id": "S17"
+        },
+        {
+          "title": "DraftKings sports-prediction partnership",
+          "what": "Delta partnered with DraftKings on a free-to-play sports prediction feature in its inflight entertainment.",
+          "date": "2026-07-30",
+          "url": "https://www.ajc.com/business/2026/07/delta-adds-sports-prediction-offering-to-in-flight-entertainment/",
+          "quote": "No wagering, deposits, miles or real money is involved, according to a news release announcing the partnership.",
+          "status": "verified",
+          "id": "S5"
+        },
+        {
+          "title": "DraftKings SkyPicks contest",
+          "what": "Delta and DraftKings launch SkyPicks, a free-to-play sports contest with prizes for top performers in contests and monthly leaderboards.",
+          "date": "2026-07-29",
+          "url": "https://news.delta.com/get-game-delta-draftkings-bring-sports-fandom-new-heights",
+          "quote": "Prizes will be awarded to the top performers in individual contests and monthly leaderboards.",
+          "status": "verified",
+          "id": "S18"
+        }
+      ],
+      "skeptic_reason": "Both launches are real, but the sources show no need for a code: customers must be in the Delta Sync Wi-Fi portal to reach either product, and SkyPicks already requires an email opt-in for win notices. It also merges two audiences, since Sport 24 is for international flights while SkyPicks is limited to members 21 and over on U.S. domestic routes.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "SkyPicks already has an email opt-in, which overlaps with the proposed opt-in.",
+          "url": "https://news.delta.com/get-game-delta-draftkings-bring-sports-fandom-new-heights",
+          "quote": "Customers must be opted in to required SkyPicks-related emails to be notified if they win.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "Sport 24 is reached within the Wi-Fi portal on the customer's own device, so a code adds little.",
+          "url": "https://news.delta.com/game-delta-takes-sports-fandom-global-new-sport-24-partnership",
+          "quote": "Customers will access Sport 24 from Delta Sync Wi-Fi portal via their personal devices.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "reject"
+    },
+    {
+      "title": "Prepare an opt-in interest path for planned SkyMiles financial products",
+      "happening": "Delta reportedly plans debit and second-look lending products from 2027, aimed at about 16 million active members without a Delta card. Terms are unconfirmed, and no detailed terms or launch dates were given beyond the planned 2027 start.",
+      "why_flowcode": "If the plans proceed, the target is existing members without a Delta card. Opt-in landing pages could collect interest, and dynamic codes could later be repointed to approved product information once terms exist.",
+      "idea": "Explore a compliance-approved 'learn more' code for airport and member email placements, leading to an opt-in interest page with no product terms or eligibility claims. When Delta confirms details, the same codes point to approved product pages.",
+      "team": "Delta SkyMiles financial products / loyalty marketing",
+      "pod": "Strategic Markets",
+      "next_step": "Find the SkyMiles financial products owner and ask for a discovery call on whether a pre-launch interest list is being considered and what legal review it needs. Do not pitch product terms, since the report is unconfirmed.",
+      "id": "I5",
+      "sources": [
+        {
+          "title": "Financial products planned for SkyMiles members without a Delta card",
+          "what": "Delta reportedly plans debit and second-look lending products from 2027, aimed at about 16 million active members without a Delta card. Terms are unconfirmed.",
+          "date": "2026-12-03",
+          "url": "https://wisevoter.com/world/us/2026/12/03/delta-plans-financial-products-skymiles-members",
+          "quote": "No detailed terms or launch dates were provided beyond the planned start in 2027.",
+          "status": "verified",
+          "id": "S15"
+        }
+      ],
+      "skeptic_reason": "The only source is a secondary article crediting InsideFlyer, and it says terms and launch timing remain unconfirmed; a search found no Delta confirmation. An interest page with no product terms has nothing current to promote and could be used for any planned financial product.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "The source itself says terms and launch timing are unconfirmed.",
+          "url": "https://wisevoter.com/world/us/2026/12/03/delta-plans-financial-products-skymiles-members",
+          "quote": "Terms and launch timing for the planned products remain unconfirmed.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "The article is secondary reporting.",
+          "url": "https://wisevoter.com/world/us/2026/12/03/delta-plans-financial-products-skymiles-members",
+          "quote": "Source note: This article includes information reported by InsideFlyer.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "reject"
+    }
+  ],
+  "generated": "2026-12-03T23:28+00:00",
+  "stats": {
+    "signals": 18,
+    "verified": 18,
+    "rejected": 0,
+    "cost_usd_estimate": 1.54,
+    "seconds": 179
+  },
+  "new_since_last_run": [],
+  "seen_urls": [
+    "https://news.delta.com/delta-and-hyatt-launch-new-benefits-and-experiences-skymilesr-and-world-hyatt-members",
+    "https://news.delta.com/feel-only-one-next-era-delta-one-here",
+    "https://news.delta.com/game-delta-takes-sports-fandom-global-new-sport-24-partnership",
+    "https://news.delta.com/get-game-delta-draftkings-bring-sports-fandom-new-heights",
+    "https://news.delta.com/new-era-delta-one",
+    "https://news.delta.com/your-next-trip-click-away-deltas-cyber-monday-deals-have-landed",
+    "https://skift.com/2026/10/05/delta-air-lines-building-out-its-own-media-network/",
+    "https://test.fluz.app/points-parties-and-a-week-of-holiday-travel-the-delta-air-lines-story/",
+    "https://thepointsguy.com/airline/delta-air-lines-basic-tickets-premium-seats-what-to-know",
+    "https://thepointsguy.com/news/delta-medallion-2027-requirements",
+    "https://wisevoter.com/world/us/2026/12/03/delta-plans-financial-products-skymiles-members",
+    "https://www.ajc.com/business/2026/07/delta-adds-sports-prediction-offering-to-in-flight-entertainment/",
+    "https://www.delta.com/us/en/flight-deals/cyber-monday",
+    "https://www.thetravel.com/delta-air-lines-cyber-week-brings-offers-on-skymiles-and-travel-add-ons/"
+  ]
+}

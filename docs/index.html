@@ -1,0 +1,59 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opportunity Finder (prototype)</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:960px;margin:0 auto;padding:24px;color:#111}
+input,textarea,button{font:inherit;padding:9px;border:1px solid #bbb;border-radius:6px}
+button{cursor:pointer;background:#111;color:#fff}textarea{width:100%;box-sizing:border-box;min-height:90px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px;text-align:left;vertical-align:top}select{font:inherit;padding:6px}
+article{border:1px solid #ddd;border-radius:10px;padding:16px;margin:16px 0}small{color:#666}
+</style>
+<h1>Opportunity Finder</h1>
+<p>Where Flowcode could help, with sources. Saved results; run the app locally to research a new company. <small>Candidate prototype, not a Flowcode product.</small></p>
+<form id="f" hidden><input id="company" placeholder="Company name or website" required> <input id="code" type="password" placeholder="Access code"> <button>Research</button></form>
+<p id="status" role="status"></p><h2>Work these first</h2><p><label>Pod <select id="pod"><option value="">All</option></select></label> <a href="feed.csv" download="work-these-first.csv">Download CSV</a></p>
+<div class="scroll"><table><thead><tr><th>Score<th>Account<th>Opportunity<th>Pod<th>Relationship<th>Window ends<th>Next step</thead><tbody id="feed"></tbody></table></div>
+<p id="saved"></p><main id="out"></main>
+<script>
+const $=id=>document.getElementById(id);
+function el(tag,text,props){const e=document.createElement(tag);if(text)e.textContent=text;Object.assign(e,props||{});return e}
+const web=u=>/^https?:\/\//i.test(u)?u:'#';
+function draft(box,label,value,action,go){
+  const d=el('details'),t=el('textarea','',{value}),b=el('button',action,{type:'button',onclick:()=>go(t.value)});
+  d.append(el('summary',label),t,b);box.append(d)}
+async function show(slug){
+  const r=await (await fetch('reports/'+slug+'.json')).json(),out=$('out');out.replaceChildren(el('h2',r.company),el('p',r.summary),
+    el('small',`${r.stats.verified} of ${r.stats.signals} sources verified, ${r.stats.rejected} rejected. Generated ${r.generated}`));
+  for(const o of r.opportunities){
+    const a=el('article');a.append(el('h3',`${o.title} (score ${o.score})`));
+    for(const [k,v] of [["What's happening",o.happening],['Why Flowcode fits',o.why_flowcode],['Idea',o.idea],['Who to talk to',o.team],['Pod',o.pod],['Relationship',o.relationship],['Window ends',o.window_end],['Next step',o.next_step],['Skeptic',o.skeptic_reason],['Score parts',o.breakdown&&Object.entries(o.breakdown).map(e=>e.join(' ')).join(', ')]].filter(x=>x[1])){
+      const p=el('p');p.append(el('b',k+': '),v);a.append(p)}
+    const ul=el('ul');for(const s of o.sources){const li=el('li');li.append(el('a',s.title,{href:web(s.url),target:'_blank',rel:'noopener'}),
+      ` (${s.date}, ${s.status==='verified'?'quote verified':'check manually'})`);ul.append(li)}
+    a.append(el('b','Where we found it'),ul);
+    draft(a,'Email draft',o.email_subject+'\n\n'+o.email_body,'Open in email app',v=>{const [s,...b]=v.split('\n');
+      location.href=`mailto:?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b.join('\n').trim())}`});
+    draft(a,'Text message draft',o.sms,'Open in messages app',v=>location.href='sms:?&body='+encodeURIComponent(v));
+    draft(a,'LinkedIn note',o.linkedin,'Copy and open LinkedIn',v=>{navigator.clipboard?.writeText(v);
+      window.open('https://www.linkedin.com/search/results/people/?keywords='+encodeURIComponent(r.company+' marketing'),'_blank','noopener')});
+    out.append(a)}
+  if((r.rejected||[]).length){const a=el('article');a.append(el('h3','Rejected by the skeptic'));
+    for(const o of r.rejected){const p=el('p');p.append(el('b',o.title+': '),o.skeptic_reason);a.append(p)}out.append(a)}}
+let rows=[];
+function drawFeed(){const f=$('feed');f.replaceChildren();
+  for(const r of rows.filter(r=>!$('pod').value||r.pod===$('pod').value)){const tr=el('tr'),t=el('td');
+    t.append(el('a',r.title,{href:'#',onclick:e=>{e.preventDefault();show(r.slug)}}),r.new?' (new)':'',r.verified?'':' (check sources)');
+    tr.append(el('td',String(r.score)),el('td',r.account),t,el('td',r.pod),el('td',r.relationship),el('td',r.window_ends),el('td',r.next_step));f.append(tr)}
+  if(!f.children.length)f.append(el('tr','No reviewed opportunities yet.'))}
+async function loadFeed(){rows=await (await fetch('feed.json')).json();const s=$('pod'),v=s.value;
+  s.replaceChildren(el('option','All',{value:''}),...[...new Set(rows.map(r=>r.pod))].sort().map(p=>el('option',p,{value:p})));s.value=v;drawFeed()}
+$('pod').onchange=drawFeed;
+async function list(){const s=$('saved');s.replaceChildren('Saved reports: ');
+  for(const n of await (await fetch('reports.json')).json())s.append(el('button',n,{onclick:()=>show(n)}),' ')}
+$('f').onsubmit=async e=>{e.preventDefault();
+  const res=await fetch('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:$('company').value,code:$('code').value})});
+  const d=await res.json();if(d.error)return $('status').textContent=d.error;
+  const poll=setInterval(async()=>{const j=await (await fetch('/api/jobs/'+d.job)).json();
+    $('status').textContent=j.error||(j.done?'Done':j.step+'… this takes a few minutes');
+    if(j.done){clearInterval(poll);if(j.slug){list();loadFeed();show(j.slug)}}},3000)};
+list();loadFeed();
+</script>

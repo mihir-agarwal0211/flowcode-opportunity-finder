@@ -1,0 +1,74 @@
+# Flowcode Opportunity Finder (candidate prototype)
+
+Give it a company name or website. It returns ranked places Flowcode could help, each with what is happening, why
+Flowcode fits and where it was found. The web page combines every account into one **"Work these first"** list.
+
+I assumed the user is a go-to-market rep or account manager, probably non-technical. The brief does not name one.
+
+Sample outputs: [Delta Air Lines](samples/delta-air-lines.md), [Liquid Death](samples/liquid-death.md),
+[US Open Tennis](samples/us-open-tennis.md), [e.l.f. Cosmetics](samples/e-l-f-cosmetics.md)
+
+Saved results as a website (read-only): https://mihir-agarwal0211.github.io/flowcode-opportunity-finder/
+
+Liquid Death is one uninterrupted run of the final code. For the other three, drafts were regenerated afterwards when
+drafting moved behind the skeptic; that step cost $0.05 to $0.09 per company and is not in their cost figures.
+
+## Run it
+Needs Python 3.10+ and a signed-in [Claude Code](https://claude.com/claude-code) CLI. No pip installs.
+
+    python3 agent.py "Liquid Death"     # command line
+    python3 app.py                      # web app on http://127.0.0.1:8931
+
+Set `RUN_CODE` (and `HOST=0.0.0.0`) to share it; new research then requires the code.
+
+After new research, `python3 build_site.py` refreshes the website files in `docs/`.
+
+## How it works
+1. **Research:** three parallel agents (campaigns; products and retail; events and partnerships) return dated signals,
+   each with a URL and an exact quote.
+2. **Verify:** plain code fetches each page and looks for the quote. Missing from a readable page: dropped.
+   Page blocked: kept, labelled "unchecked".
+3. **Ideas:** a model with no web access may use only those signals, and assigns a sales pod.
+4. **Skeptic:** a separate agent with web access tries to disprove each idea. Is it over? Already using QR there?
+   Generic? Unsupported? "Over" and "already uses QR" rejections only count if the skeptic's own quote passes step 2;
+   otherwise the idea stays, marked CHECK FIRST. Rejected ideas stay visible with the reason.
+5. **Rank:** the skeptic, not the idea writer, scores timing, fit and impact. Code adds evidence, recency and time left.
+6. **Draft:** outreach is written only for survivors, and existing customers get a partner message, not a cold pitch.
+
+In the Delta run the skeptic found Flowcode pages showing Delta already works with Flowcode, so those ideas were
+relabelled as expansion. It rejected 9 of 20 ideas across the four samples.
+
+## Ranking
+Out of 100: timing 20, fit 25, impact 20, evidence 15, recency 10, window 10. The breakdown is shown per idea.
+The weights are judgment and are not fitted to sales outcomes. "Unknown" window dates score in the middle.
+To calibrate: reps label ideas accept / reject / already known, hold out a set of accounts, measure precision in the
+top 5, and compare against simple baselines such as newest-first. Then refit weights on reply and meeting data.
+
+## Tradeoffs
+- A matched quote proves the text is on the page, not that the summary or idea is right.
+- Not finding a QR code or a Flowcode relationship is not proof there is none. A CRM lookup should replace that check.
+- Pods come from a public hiring post; account rules are unknown to me.
+- Bot-blocking sites come back "unchecked" (10 of 18 signals in the e.l.f. run).
+- Outreach is not auto-sent: no verified contacts, consent or opt-out handling yet. Next step is approve-and-send after
+  a rep edits. Automated LinkedIn messages risk account restrictions.
+- One run at a time, JSON files, job status in memory. Uses the Claude CLI for build speed; production would call the API.
+- I tried Tavily as another search source. It returned nothing in my headless setup, so that test is inconclusive.
+
+## Running it for thousands of companies
+- **Cost:** the four samples were estimated at $1.17 to $1.56 each (average about $1.44, four runs), so roughly $1,400
+  per 1,000 companies per full pass. Reduce it with a smaller model for research, batch pricing for non-urgent
+  refreshes, and re-researching only what changed.
+- **Speed:** about 2.5 to 3 minutes per company. Use a queue, workers, per-site rate limits and retries.
+- **Freshness:** a database of signals with first-seen, last-seen and expiry. Poll cheap sources (newsroom RSS, press
+  wires) and compare page hashes before calling a model.
+- **Quality:** keep the quote check and skeptic, score prompt and model changes against a hand-labelled set, and track
+  which ideas reps use.
+
+## Making it an always-on agent
+Each run records URLs seen and flags new ones. Next:
+1. Schedule refreshes by tier (customers daily, prospects weekly).
+2. Re-rank only when a new verified signal appears; expire ideas when their window closes.
+3. Sync to the CRM: the CSV columns (account, pod, relationship, team, next step, window, score, source) are the
+   starting mapping. Customers route to customer success, prospects to the pod's account executive.
+4. Alert the owner in Slack with the reason and draft; a person approves before anything is sent.
+5. Feed accept / reject / reply data back into ranking.
