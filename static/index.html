@@ -119,17 +119,17 @@ function drafts(o,company){const box=el('div','',{className:'drafts'}),tabs=el('
     p.append(t,el('button',act,{type:'button',className:'send',onclick:()=>go(t.value)}));bs.push(b);ps.push(p);tabs.append(b);box.append(p)});pick(0);return box}
 
 /* Named people, on demand: needs the access code and is never saved into a report. */
-function people(slug,title,dr){const box=el('div','',{className:'ppl'}),b=el('button','Find the right person',{type:'button',className:'btn'}),m=el('p');m.setAttribute('role','status');box.append(b,m);
-  b.onclick=async()=>{if(!$('code').value){m.textContent='Enter the access code at the top first.';$('code').focus();return}
-    b.disabled=true;m.textContent='Searching public pages. About a minute.';const end=t=>{b.disabled=false;m.textContent=t};let d;
-    try{d=await (await fetch('/api/people',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:slug,title,code:$('code').value})})).json();if(d.error)return end(d.error);
-      const job=d.job;do{await new Promise(r=>setTimeout(r,1500));d=await json(await fetch('/api/jobs/'+job))}while(!d.done)}catch{return end('Could not reach the server.')}
-    if(d.error)return end(d.error);end(d.people.length?'Check each role is still current before writing.':'No named person found on a public page.');
+function people(slug,title,dr){const box=el('div','',{className:'ppl'}),b=el('button','Find the right person',{type:'button',className:'btn'}),m=el('p');m.setAttribute('role','status');box.append(b,m);const key='ppl|'+slug+'|'+title;let had=false;
+  const go=async resume=>{if(!$('code').value){m.textContent='Enter the access code at the top first.';$('code').focus();return}
+    localStorage.setItem(key,1);b.disabled=true;m.textContent=resume?'Checking for your earlier search.':'Searching public pages. About a minute.';const end=t=>{b.disabled=false;m.textContent=t};let d;
+    try{d=await (await fetch('/api/people',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:slug,title,code:$('code').value,resume,again:had&&!resume})})).json();if(d.error)return end(d.error);sessionStorage.setItem('code',$('code').value);
+      const job=d.job;if(job)m.textContent='Searching public pages. About a minute. You can refresh.';if(job)do{await new Promise(r=>setTimeout(r,1500));d=await json(await fetch('/api/jobs/'+job))}while(!d.done)}catch{return end('Could not reach the server.')}
+    if(d.error)return end(d.error);if(!d.people){localStorage.removeItem(key);return end('')}had=true;b.textContent='Search again';end(d.people.length?'Check each role is still current before writing.':'No named person found on a public page.');
     box.querySelector('ul')?.remove();const ul=el('ul');for(const p of d.people){const li=el('li'),ok=p.status==='verified',use=el('button','Use in drafts',{type:'button',className:'btn'});
       li.append(el('b',p.name),el('span',p.role),el('small',p.why),el('a','Source ('+p.date+')',{href:web(p.url),target:'_blank',rel:'noopener'}),el('span',ok?'✓ name and quote on page':'? check manually',{className:ok?'y':'q'}),
         p.email?el('a',p.email,{href:'mailto:'+p.email}):el('small','No work email published'),use);
       use.onclick=()=>{const who=dr.dataset.person?.split(' ')[0]||'[Name]',first=p.name.split(' ')[0];for(const t of dr.querySelectorAll('textarea'))t.value=t.value.split(who).join(first);
-        dr.dataset.person=p.name;dr.dataset.to=p.email;use.textContent='Added to drafts'};ul.append(li)}box.append(ul)};return box}
+        dr.dataset.person=p.name;dr.dataset.to=p.email;use.textContent='Added to drafts'};ul.append(li)}box.append(ul)};b.onclick=()=>go(false);if(localStorage.getItem(key)){if($('code').value)go(true);else m.textContent='Enter the access code and press the button to see your earlier search.'}return box}
 
 async function show(slug,title,quiet){mark(slug,title);
   const r=await (await fetch('/api/reports/'+slug)).json(),out=$('out'),st=r.stats,head=el('h2',r.company,{tabIndex:-1}),facts=el('div','',{className:'facts'});
@@ -201,13 +201,17 @@ $('f').onsubmit=async e=>{e.preventDefault();const go=$('go');go.disabled=true;s
   try{const res=await fetch('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:$('company').value,code:$('code').value})});d=await res.json()}
   catch{return stop('Could not reach the server.',true)}
   if(d.error)return stop(d.error,true);
-  at=-1;lastStep='';$('log').replaceChildren();pipe(-1,'run');const t0=Date.now();let fails=0;
-  const poll=setInterval(async()=>{let j;try{j=await (await fetch('/api/jobs/'+d.job)).json();if(j.done===undefined)throw 0;fails=0}
+  sessionStorage.setItem('code',$('code').value);sessionStorage.setItem('run',JSON.stringify({job:d.job,t0:Date.now(),company:$('company').value}));watch(d.job,Date.now())};
+/* Follows one run. Called on submit, and again after a page refresh. */
+function watch(job,t0){const go=$('go'),stop=(m,bad)=>{sessionStorage.removeItem('run');go.disabled=false;say(m,bad)};go.disabled=true;
+  at=-1;lastStep='';$('log').replaceChildren();pipe(-1,'run');let fails=0;
+  const poll=setInterval(async()=>{let j;try{j=await (await fetch('/api/jobs/'+job)).json();if(j.done===undefined)throw 0;fails=0}
     catch{if(++fails>4){clearInterval(poll);pipe(at,'error');stop('Lost contact with the server.',true)}return}
     if(!j.done){step(j.step,t0);return say(`${clock(t0)} elapsed. This takes a few minutes.`)}
     clearInterval(poll);
     if(j.error){pipe(at,'error');return stop(j.error,true)}
-    step(j.step,t0);pipe(at,'done');stop('Done in '+clock(t0));open='';await sync();show(j.slug)},1500)};
-pipe(-1,'idle');sync().then(()=>rows[0]&&!open&&show(rows[0].slug,rows[0].title,true));
+    step(j.step,t0);pipe(at,'done');stop('Done in '+clock(t0));open='';await sync();show(j.slug)},1500)}
+pipe(-1,'idle');if(live){$('code').value=sessionStorage.getItem('code')||'';try{const s=JSON.parse(sessionStorage.getItem('run'));if(s){$('company').value=s.company;watch(s.job,s.t0)}}catch{}}
+sync().then(()=>rows[0]&&!open&&show(rows[0].slug,rows[0].title,true));
 if(live){setInterval(()=>{if(!document.hidden)sync()},15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()})}
 </script></html>

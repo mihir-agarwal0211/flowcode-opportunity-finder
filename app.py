@@ -8,6 +8,20 @@ HOST, PORT = os.getenv("HOST", "127.0.0.1"), int(os.getenv("PORT", "8931"))
 JOBS, BUSY = {}, threading.Lock()
 DAILY_CAP = int(os.getenv("DAILY_CAP", "10"))  # runs per day, so a leaked code cannot drain the plan
 RUNS, LOGIN = {}, threading.Lock()
+PRIVATE = agent.ROOT / "private"  # git-ignored: named people found on request, readable only with the access code
+FINDING = {}  # (slug, title) -> job id, so a page refresh can rejoin a search
+
+def people_cache(key=None, people=None):
+    f = PRIVATE / "people.json"
+    data = json.loads(f.read_text()) if f.exists() else {}
+    if key:
+        PRIVATE.mkdir(mode=0o700, exist_ok=True)
+        data[key] = people
+        tmp = f.with_suffix(".tmp")
+        tmp.touch(mode=0o600)
+        tmp.write_text(json.dumps(data))
+        tmp.replace(f)
+    return data
 
 def feed():
     """Every surviving opportunity across saved reports, best first."""
@@ -44,13 +58,16 @@ def work(job, company):
     finally:
         BUSY.release()
 
-def work_people(job, company, o):
+def work_people(job, company, o, key):
     try:
-        JOBS[job].update(done=True, people=agent.find_people(company, o))
+        people = agent.find_people(company, o)
+        people_cache(key, people)
+        JOBS[job].update(done=True, people=people)
     except Exception as e:
         print("people search failed:", type(e).__name__)
         JOBS[job].update(done=True, error="Search failed. Please try again.")
     finally:
+        FINDING.pop(key, None)
         BUSY.release()
 
 class Handler(BaseHTTPRequestHandler):
@@ -92,6 +109,7 @@ class Handler(BaseHTTPRequestHandler):
             idea = None
             if self.path == "/api/people":  # company is the report slug here
                 report = json.loads((agent.OUT / (re.sub(r"[^a-z0-9-]", "", company) + ".json")).read_text())
+                key = report["slug"] + "|" + str(body["title"])
                 company, idea = report["company"], next(o for o in report["opportunities"] if o["title"] == body["title"])
         except (ValueError, KeyError, TypeError, OSError, StopIteration):
             return self.send({"error": "Bad request"}, 400)
@@ -101,6 +119,14 @@ class Handler(BaseHTTPRequestHandler):
             return self.send({"error": "Wrong access code"}, 403)
         if not company:
             return self.send({"error": "Enter a company"}, 400)
+        if idea:
+            if key in FINDING:
+                return self.send({"job": FINDING[key]})
+            saved = people_cache().get(key)
+            if saved is not None and not body.get("again"):
+                return self.send({"people": saved})
+            if body.get("resume"):  # a refreshed page asks what exists; it never starts a paid search
+                return self.send({"people": None})
         if not BUSY.acquire(blocking=False):
             return self.send({"error": "Another research run is in progress"}, 429)
         today = datetime.date.today().isoformat() + (" people" if idea else "")
@@ -111,7 +137,8 @@ class Handler(BaseHTTPRequestHandler):
         job = uuid.uuid4().hex[:12]
         JOBS[job] = {"step": "Starting", "done": False}
         if idea:
-            threading.Thread(target=work_people, args=(job, company, idea), daemon=True).start()
+            FINDING[key] = job
+            threading.Thread(target=work_people, args=(job, company, idea, key), daemon=True).start()
         else:
             threading.Thread(target=work, args=(job, company), daemon=True).start()
         self.send({"job": job})

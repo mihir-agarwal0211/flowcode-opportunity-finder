@@ -1,142 +1,53 @@
 {
   "company": "US Open Tennis",
   "slug": "us-open-tennis",
-  "summary": "Five opportunities for US Open Tennis ahead of 2027, ranked. The strongest is converting broadcast and social reach into US Open Insider sign-ups for 2027 Fan Week. The others cover collectible packaging, five-borough activations, a measurable layer for the AT&T suite level, and off-site retail. Sports owns the USTA relationship in all five; partner brands are brought in with the USTA. The 2027 main draw dates (S18) are unofficial, so confirm them before planning. No contacts appear in the signals, so each rep must identify the buyer.",
+  "summary": "Today is 2026-12-04, so 2026 activations are treated as templates for 2027, not live campaigns. The strongest opening is 2027 Insider sign-up, because no on-sale date has been reported. Fan Week registration, sponsor packaging, broadcast and the new Ashe entrance follow. The signals do not show what QR, CRM or ticketing tools the US Open uses, or whether any 2026 activation will return, so reps should confirm both first.",
   "opportunities": [
     {
-      "title": "Turn TV and social reach into US Open Insiders for 2027 Fan Week",
-      "happening": "Fan Access Pass registrations rose 66% for Fan Week 2026, and the registration page now sends fans to US Open Insider for 2027 Fan Week notifications. The 2026 campaign ran on digital, social and local/national TV. The USTA reports 3.9 billion owned-social interactions, and ESPN coverage averaged 1.2 million viewers.",
-      "why_flowcode": "TV and social audiences can be given a direct route to the Insider sign-up. Dynamic codes on screen, links in social and a mobile landing page can capture first-party data, with scan analytics by placement.",
-      "idea": "Use one Insider sign-up page with a separate code or link for each TV spot, broadcast window and social channel. Change the destination as the season moves: Insider sign-up, then Fan Access Pass registration, then the Fan Week schedule. The USTA compares sign-ups by placement.",
-      "team": "USTA marketing, fan engagement/CRM and broadcast partnerships",
+      "title": "Build the 2027 Insider list before tickets go on sale",
+      "happening": "A secondary news source lists the 2027 US Open for August 29 to September 12, says no on-sale date has been announced, and says fans can register as US Open Insiders for sale alerts. Some sellers list an August 30 start. The USTA reports more than 3.9 billion owned social interactions in 2026.",
+      "why_flowcode": "The pre-sale window is a chance to turn social attention into known ticket prospects. Flowcode combines mobile landing pages, first-party data capture and source-level scan analytics, and a dynamic destination can change when sales open.",
+      "idea": "Create one Insider sign-up page that asks for session preference (day, night, finals). Use separate trackable links for each social channel and codes for video end cards and printed pieces. When sales open, switch the same codes and links from sign-up to ticket purchase.",
+      "team": "USTA ticketing and CRM, with social media",
       "pod": "Sports",
-      "next_step": "Mock up a branded TV end card and Insider sign-up page, then ask the USTA fan-data owner for a 30-minute call on their 2027 Fan Week sign-up plan and which on-air inventory they control.",
-      "email_subject": "US Open Insider sign-ups for Fan Week 2027",
-      "email_body": "Hi [Name],\n\nFan Access Pass registrations rose 66% for Fan Week 2026, and the registration page now points fans to US Open Insider for 2027 notifications. The USTA also reports 3.9 billion owned-social interactions, so there is a large audience to point toward that sign-up.\n\nOne idea from Flowcode: a single mobile Insider sign-up page, with a separate link or code for each social channel. You could compare sign-ups by channel, then change the destination as the season moves, from Insider to Fan Access Pass registration to the Fan Week schedule.\n\nSocial could start now. If TV is part of your 2027 plans, the same page could carry a code for each spot or broadcast window. You may already track some of this, so I'd want to understand your current setup first.\n\nCould we take 20 minutes to walk through a social version?\n\nBest,\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. Fan Access Pass registrations rose 66% for Fan Week 2026. We have an idea for tracking US Open Insider sign-ups by social channel for 2027, with TV as a later option. Open to a 20-minute call?",
-      "linkedin": "Hi [Name], I'm with Flowcode. Saw Fan Access Pass registrations rose 66% and fans are now sent to US Open Insider for 2027. I have an idea for one sign-up page with a tracked link per social channel, and TV as 2027 planning. Open to a 20-minute call?",
+      "next_step": "Ask the USTA ticketing or CRM lead for the planned on-sale timing and the current Insider sign-up path. Bring a mock page showing the sign-up-to-purchase switch and confirm the 2027 start date.",
       "id": "I1",
       "sources": [
         {
-          "title": "'Spectacular Awaits' national campaign with Jon Batiste",
-          "what": "The US Open's 2026 campaign ran across digital, social and local/national TV, alongside a parallel ESPN promo set to 'New York Groove'. It debuted with the Amex presale; the date given is the article's publication date, and the actual debut may be earlier.",
-          "date": "2026-08-01",
-          "url": "https://floridatennis.com/blogs/news/us-open-reveals-spectacular-awaits-campaign-featuring-jon-batiste",
-          "quote": "The content will be used within digital and social campaigns and on local and national television.",
+          "title": "Upcoming: 2027 US Open dates, with Insider sign-up for sale alerts",
+          "what": "The 2027 US Open is listed for August 29 to September 12, 2027. The article says no on-sale date has been announced, and that fans can register as US Open Insiders for sale alerts. This is a secondary news source; some ticket sellers list an August 30 start.",
+          "date": "2026-11-28",
+          "url": "https://gsmglobalnews.com/article/d20261128-bfrd24.html",
+          "quote": "will host the US Open from August 29 to September 12, 2027",
+          "engine": "claude",
           "status": "verified",
-          "id": "S1"
+          "id": "S13"
         },
         {
-          "title": "Social interactions reach 3.9 billion; record global viewer hours",
-          "what": "The USTA's post-event figures report 3.9 billion owned-social interactions (up 26% on 2025), 270 million+ digital engagements (up 16%) and a record 374 million global broadcast viewer hours.",
-          "date": "2026-09-29",
-          "url": "https://worldtennismagazine.com/heres-the-ustas-annual-post-u-s-open-statistics-press-release/",
+          "title": "Social channels pass 3.9 billion interactions",
+          "what": "The USTA's event wrap-up reported that owned social interactions rose 26% over 2025, alongside record attendance above 1.2 million and a record 374 million global broadcast viewer hours. These are the organizer's own figures.",
+          "date": "2026-09-30",
+          "url": "https://tennistourtalk.com/137863/2026-us-open-celebrates-new-champions-and-record-breaking-milestones",
           "quote": "The US Open's owned and operated social media channels had more than 3.9 billion total interactions",
+          "engine": "claude",
           "status": "verified",
-          "id": "S2"
-        },
-        {
-          "title": "ESPN's most-viewed US Open since 2022",
-          "what": "The tournament averaged 1.2 million viewers across ABC, ESPN and ESPN2. The Zverev-Shelton men's final averaged 3.2 million on ABC, the largest since ESPN began televising the event in 2009.",
-          "date": "2026-09-16",
-          "url": "https://www.tvtechnology.com/insights/analysis/espn-reports-record-u-s-open-mens-championship-viewing",
-          "quote": "The two-week long tournament across ESPN networks (ABC, ESPN, ESPN2) averaged 1.2 million viewers, a 4% increase YOY.",
-          "status": "verified",
-          "id": "S3"
-        },
-        {
-          "title": "2027 Fan Week notifications via US Open Insider",
-          "what": "The Fan Access Pass registration page directs fans to become a US Open Insider to be notified about 2027 Fan Week.",
-          "date": "undated",
-          "url": "https://fanpass.usopen.org/register",
-          "quote": "To get notified about 2027 US Open Fan Week, become a US Open Insider.",
-          "status": "verified",
-          "id": "S14"
-        },
-        {
-          "title": "Fan Access Pass registrations up 66% for Fan Week 2026",
-          "what": "The USTA reported record Fan Access Pass registrations, along with strong digital and social engagement, for 2026 Fan Week.",
-          "date": "2026-09-02",
-          "url": "https://worldtennismagazine.com/usta-promotes-unprecedented-interest-in-u-s-open-fan-week/",
-          "quote": "Fan Access Pass registration reached a new high, up 66 percent over 2025.",
-          "status": "verified",
-          "id": "S15"
+          "id": "S4"
         }
       ],
-      "skeptic_reason": "The 2026 TV flight and broadcasts have ended, but the Fan Access Pass page is still live and routes fans to US Open Insider for 2027, so the sign-up need is current. No on-screen code turned up in my searches, which does not prove there is none; the 2027 TV campaign is not evidenced, so pitch social now and TV as 2027 planning.",
+      "skeptic_reason": "The 2027 dates, the unannounced on-sale date and the Insider sign-up are all supported, so the pre-sale window is open. The existing Insider list meets the basic sign-up need, so the pitch must rest on session-preference capture, channel attribution and the sign-up-to-purchase switch.",
       "findings": [
         {
           "kind": "other",
-          "claim": "The 2026 campaign did include TV, but it was tied to the 2026 Amex presale, so it supports TV as a channel rather than a live 2027 flight.",
-          "url": "https://floridatennis.com/blogs/news/us-open-reveals-spectacular-awaits-campaign-featuring-jon-batiste",
-          "quote": "will be used within digital and social campaigns and on local and national television.",
+          "claim": "Insider sign-up for sale alerts already exists, so the idea must improve on it.",
+          "url": "https://gsmglobalnews.com/article/d20261128-bfrd24.html",
+          "quote": "fans can register as a US Open Insider on the official site for sale alerts.",
           "status": "verified"
         },
         {
           "kind": "other",
-          "claim": "The Fan Access Pass growth figure is supported by the cited page.",
-          "url": "https://worldtennismagazine.com/usta-promotes-unprecedented-interest-in-u-s-open-fan-week/",
-          "quote": "Fan Access Pass registration reached a new high, up 66 percent over 2025.",
-          "status": "verified"
-        }
-      ],
-      "verdict": "keep",
-      "timing": 3,
-      "fit": 4,
-      "impact": 4,
-      "window_end": "unknown",
-      "relationship": "no Flowcode relationship confirmed",
-      "breakdown": {
-        "timing": 12.0,
-        "fit": 20.0,
-        "impact": 16.0,
-        "evidence": 15.0,
-        "recency": 7.0,
-        "window": 5.0
-      },
-      "score": 75,
-      "verified": true
-    },
-    {
-      "title": "Digital concierge for AT&T's new Ashe suite level",
-      "happening": "AT&T signed a five-year Official Connectivity agreement and will title one of the new premium suite levels at Arthur Ashe Stadium from 2027. A third-party guide lists the 2027 main draw as Aug 29 to Sep 12, which is not officially confirmed.",
-      "why_flowcode": "A new branded hospitality space can include scannable touchpoints from its first season, giving guests useful mobile content and the sponsor first-party engagement data beyond signage.",
-      "idea": "Launch an AT&T-branded suite concierge. Codes at suite entrances and tables open a mobile page with the day's schedule, hospitality details, an AT&T guest offer and opt-in follow-up. Content changes by session, and the USTA and AT&T receive consented data and scan reporting by suite and day.",
-      "team": "USTA partnerships and premium hospitality, with AT&T sponsorship marketing",
-      "pod": "Sports",
-      "next_step": "Ask USTA partnership activation who owns AT&T's 2027 suite-level fulfillment, confirm official dates and signage deadlines, and bring a table-code and concierge mockup to a joint call.",
-      "email_subject": "AT&T suite level at Ashe: an idea for 2027",
-      "email_body": "Hi [Name],\n\nWith AT&T set to title one of the new premium suite levels at Arthur Ashe Stadium from 2027, there is still time to plan what guests can scan in the first season.\n\nOne idea from Flowcode: an AT&T-branded suite concierge. Codes at suite entrances and tables would open a mobile page with the day's schedule, hospitality details, an AT&T guest offer and an opt-in for follow-up. Content could change by session, with scan reporting by suite and day and guest data shared only with consent.\n\nThe suite audience is small, so this would be about guest service and sponsor engagement rather than reach. It would need AT&T's buy-in and should fit around its app and any hospitality technology you already plan to use.\n\nCould we take 20 minutes to see whether there is a gap worth raising with AT&T?\n\nBest,\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. With AT&T titling a new Ashe suite level from 2027, we have an idea for a scannable guest concierge that fits around existing tech. Open to a 20-minute call to see if it's worth raising with AT&T?",
-      "linkedin": "Hi [Name], I'm with Flowcode. AT&T titles a new Ashe suite level from 2027. I have an idea for a scannable suite concierge: schedule, hospitality details and an AT&T offer, if it fits your existing tech. Open to a 20-minute call?",
-      "id": "I4",
-      "sources": [
-        {
-          "title": "Upcoming 2027: AT&T to title an Ashe suite level",
-          "what": "New partner deals include AT&T's five-year Official Connectivity agreement, with suite-level title rights from 2027, Oura as a founding partner of the Player Performance Center, and virtual on-court logos for Harvey.",
-          "date": "2026-08-26",
-          "url": "https://racketone.com/the-us-open-expands-its-partnership-portfolio-across-technology-wellness-and-sports-nutrition/",
-          "quote": "from 2027, become the title partner of one of the new premium suite levels at Arthur Ashe Stadium.",
-          "status": "verified",
-          "id": "S6"
-        },
-        {
-          "title": "2027 US Open main draw dates listed (unofficial)",
-          "what": "A third-party ticket guide lists the 2027 main draw as Aug 29 to Sep 12, 2027. It says the USTA has not announced on-sale dates and that the Amex presale is not announced either. The dates were not confirmed on an official USTA page.",
-          "date": "2027-08-29 to 2027-09-12",
-          "url": "https://usopentennisinfo.com/tickets/",
-          "quote": "The main draw runs Sunday, August 29 to Sunday, September 12, 2027 at Flushing Meadows",
-          "status": "verified",
-          "id": "S18"
-        }
-      ],
-      "skeptic_reason": "AT&T's suite-level title rights begin in 2027 under a five-year deal, so the space is still ahead and planning is timely. The source supports the rights but no digital concierge need, the main-draw dates are unofficial, and the suite audience is small; AT&T must be co-sold and its app or other hospitality technology may overlap.",
-      "findings": [
-        {
-          "kind": "other",
-          "claim": "The suite-level title rights are forward-looking, starting in 2027.",
-          "url": "https://racketone.com/the-us-open-expands-its-partnership-portfolio-across-technology-wellness-and-sports-nutrition/",
-          "quote": "from 2027, become the title partner of one of the new premium suite levels at Arthur Ashe Stadium.",
+          "claim": "The organizer is already promoting Insider sign-up for 2027 Fan Week updates.",
+          "url": "https://outside.so/planning/us-open-tennis-2027-planning",
+          "quote": "The organizer is inviting fans to sign up as US Open Insiders for 2027 Fan Week updates.",
           "status": "verified"
         }
       ],
@@ -155,176 +66,299 @@
         "window": 5.0
       },
       "score": 73,
-      "verified": true
-    }
-  ],
-  "rejected": [
+      "verified": true,
+      "email_subject": "Session preference on the 2027 Insider sign-up",
+      "email_body": "Hi [Name],\n\nI'm [Your name] with Flowcode. You already have US Open Insiders for sale alerts, and I haven't seen a 2027 on-sale date announced. That may leave time to learn more from each sign-up.\n\nThe idea: one mobile Insider page that also asks for session preference (day, night or finals). Each social channel gets its own trackable link, and video end cards and printed pieces get their own codes, so you can see which source drives sign-ups. When sales open, the same links and codes switch from sign-up to ticket purchase.\n\nThe USTA reported more than 3.9 billion owned social interactions in 2026. This is a way to turn some of that attention into known ticket prospects. It's meant to add to your current Insider list, not replace it. You may already capture some of this, so tell me if so.\n\nCould we take 20 minutes to walk through a sample page?\n\nBest,\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. Idea for US Open Insiders: ask day, night or finals at sign-up, track each social channel, then switch the same links to ticket purchase when 2027 sales open. Open to a 20-minute look at a sample page?",
+      "linkedin": "Hi [Name], I'm with Flowcode. An idea to build on US Open Insiders before 2027 sales: capture session preference, see which channels drive sign-ups, then switch the same links to ticket purchase. Open to a 20-minute call? [Your name]"
+    },
     {
-      "title": "Make collectible drink packaging a fan registration point",
-      "happening": "The 2026 Open brought a Mo\u00ebt Serve in a tennis-ball-style can, planned on-site sales of limited-edition Heineken 0.0 cans with Serena Williams championship artwork, and a two-pack of Honey Deuce cups sold in the official shop for home use.",
-      "why_flowcode": "These items can leave the grounds or get used at home, which makes them a natural place for a branded code that stays useful and updateable after purchase.",
-      "idea": "Start with the Honey Deuce two-pack. A code on the packaging insert opens a champions page with a cocktail recipe, product registration and a US Open Shop offer. Then extend it to sponsor cans: each Heineken 0.0 design could unlock its own championship story, and the Mo\u00ebt can could open a serve guide. Alcohol pages include age gating.",
-      "team": "USTA licensing/merchandise and partnership marketing, with Grey Goose, Mo\u00ebt & Chandon and Heineken brand teams",
-      "pod": "Sports",
-      "next_step": "Pitch USTA licensing a Honey Deuce two-pack insert pilot, confirm the 2027 packaging deadline and approvals, and ask for introductions to the drinks partners. Coordinate with the Retail & CPG pod on those brands.",
-      "id": "I2",
+      "title": "Offer AT&T and Oura a data-capture plan for 2027 assets",
+      "happening": "Five-year AT&T and Oura deals add a suite-level title partnership and Player Performance Center naming rights from 2027. Agency Matte is credited with Oura's first US Open activation, which included thermal checks, guided meditation and a prize locker room.",
+      "why_flowcode": "Physical experiences can end without an owned follow-up. Codes at each station let a sponsor link participation to opt-in and compare stations through scan analytics.",
+      "idea": "Start with Oura: a check-in code at each wellness station, a post-session page with opt-in product follow-up, and prize locker entry after completing the stations. Then offer AT&T a separate suite-level page for guests. Do not collect thermal readings or other health data through the code.",
+      "team": "Matte's Oura account team, Oura partnerships, and AT&T sponsorship marketing",
+      "pod": "Agency Development",
+      "next_step": "Pitch Matte a three-station Oura prototype and ask whether it holds the 2027 brief. Use that conversation to request an Oura introduction, and contact AT&T sponsorship separately.",
+      "id": "I4",
       "sources": [
         {
-          "title": "Mo\u00ebt Serve debuts in tennis-ball-style can",
-          "what": "Mo\u00ebt & Chandon, the official champagne sponsor, introduced a 2026 cocktail in decorative, tennis-ball-can packaging to rival the Honey Deuce. This article says the can is not reusable.",
-          "date": "2026-08-24",
-          "url": "https://www.thebiglead.com/signature-us-open-honey-deuce-cocktail-gets-competition-from-moet-serve/",
-          "quote": "The Moet Serve, packaged in an exquisite can that mimics a tennis ball can, contains Mo\u00ebt Ice Imp\u00e9rial and fresh lime.",
+          "title": "New sponsors buy broadcast branding; AT&T and Oura deals extend into 2027",
+          "what": "Electrolit's multi-year deal includes virtual on-court logos in ESPN's US broadcasts, and Harvey gets virtual logos in the international feed. Five-year AT&T and Oura deals add a suite-level title partnership and Player Performance Center naming rights from 2027.",
+          "date": "2026-08-26",
+          "url": "https://racketone.com/the-us-open-expands-its-partnership-portfolio-across-technology-wellness-and-sports-nutrition/",
+          "quote": "virtual on-court logo placement during main-draw broadcasts on ESPN in the United States",
+          "engine": "claude",
           "status": "verified",
-          "id": "S8"
+          "id": "S6"
         },
         {
-          "title": "2026 Honey Deuce cups sold as take-home retail set",
-          "what": "The official US Open Shop lists a new 2026 two-pack of multi-colored, Grey Goose-branded Honey Deuce cups showing men's and women's champions, positioned for repeat home use.",
-          "date": "undated",
-          "url": "https://usopenshop.org/products/us-open-collection-2026-honey-deuce-collection-cups-set-of-2.html",
-          "quote": "New for 2026, elevate your beverage experience with this official US Open Collection Honey Deuce collection cups!",
+          "title": "Oura's first US Open activation, by agency Matte",
+          "what": "Event trade press credits agency Matte with Oura's first US Open sponsorship activation: thermal checks, guided meditation and a prize locker room.",
+          "date": "2026-08-28",
+          "url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open",
+          "quote": "For its first-ever US Open sponsorship activation, Oura opened up the Blue Zone and invited fans to check their thermal temperature",
+          "engine": "tavily",
           "status": "verified",
-          "id": "S9"
-        },
-        {
-          "title": "Heineken 0.0 Serena Williams collector cans",
-          "what": "Alongside its Second Serve Tickets campaign with Serena Williams, Heineken planned limited-edition 0.0 cans for sale on-site while supplies last, with artwork from Serena's six championship wins.",
-          "date": "2026-08-18",
-          "url": "https://fashionunited.in/news/fashion/us-open-2026-brand-activations-and-fashion-collaborations/2026081855824",
-          "quote": "Limited-edition Heineken 0.0 collector cans featuring artwork from Serena's six championship wins will also be sold onsite",
-          "status": "verified",
-          "id": "S11"
+          "id": "S23"
         }
       ],
-      "skeptic_reason": "All three hooks are 2026 items: the Heineken cans were on-site only while supplies last, the Honey Deuce two-pack page shows out of stock, and the Mo\u00ebt can was a 2026 debut. No source shows a 2027 packaging run, and the sponsor cans would need separate Heineken and Mo\u00ebt approval.",
+      "skeptic_reason": "AT&T's suite title and Oura's facility rights start in 2027, and Oura's 2026 multi-station prize activation gives a specific mechanic to build on. Oura's naming rights cover only a recovery area in a player facility and its 2026 fan registration method is unknown; the AT&T half is thin, so lead with Oura.",
       "findings": [
         {
-          "kind": "campaign_over",
-          "claim": "The Heineken cans were a limited on-site item; the event has since ended.",
-          "url": "https://fashionunited.in/news/fashion/us-open-2026-brand-activations-and-fashion-collaborations/2026081855824",
-          "quote": "Limited-edition Heineken 0.0 collector cans featuring artwork from Serena's six championship wins",
+          "kind": "other",
+          "claim": "Oura's 2027 role is as a founding partner of the player facility, narrower than the idea implies.",
+          "url": "https://racketone.com/the-us-open-expands-its-partnership-portfolio-across-technology-wellness-and-sports-nutrition/",
+          "quote": "From 2027, \u014cura will become a founding partner of the new Player Performance Center",
           "status": "verified"
         },
         {
           "kind": "other",
-          "claim": "The two-pack is specifically a 2026 product; the page's structured data listed it as out of stock when opened.",
-          "url": "https://usopenshop.org/products/us-open-collection-2026-honey-deuce-collection-cups-set-of-2.html",
-          "quote": "New for 2026, elevate your beverage experience with this official US Open Collection Honey Deuce collection cups!",
+          "claim": "Oura's multi-station 2026 fan activation is confirmed.",
+          "url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open",
+          "quote": "and invited fans to check their thermal temperature, and step into a cool-down zone for a guided meditation.",
           "status": "verified"
         }
       ],
-      "verdict": "reject"
+      "verdict": "keep",
+      "timing": 3,
+      "fit": 3,
+      "impact": 3,
+      "window_end": "unknown",
+      "relationship": "no Flowcode relationship confirmed",
+      "breakdown": {
+        "timing": 12.0,
+        "fit": 15.0,
+        "impact": 12.0,
+        "evidence": 15.0,
+        "recency": 3.0,
+        "window": 5.0
+      },
+      "score": 62,
+      "verified": true,
+      "email_subject": "A check-in idea for Oura's 2027 US Open activation",
+      "email_body": "Hi [Name],\n\nI'm [Your name] with Flowcode. Oura's first US Open activation reportedly had thermal checks, guided meditation and a prize locker room. I don't know how fans registered, so this may overlap with what was already in place.\n\nIf Oura plans a similar fan experience for 2027, here's one way to run it: a check-in code at each station, a post-session page with opt-in product follow-up, and prize locker entry after the stations are completed. Scan analytics would let Oura compare stations. The codes would not collect thermal readings or other health data.\n\nThis is for a fan activation, separate from the Player Performance Center naming rights. If it's useful, a suite-level guest page for AT&T could be a later conversation.\n\nCould we set up 20 minutes with whoever leads Oura's partner activation?\n\nBest,\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. Idea for a 2027 Oura fan activation at the US Open: station check-in codes, opt-in follow-up and prize locker entry, with no health data collected. Could we do 20 minutes with whoever leads it?",
+      "linkedin": "Hi [Name], I'm with Flowcode. An idea for a 2027 Oura fan activation: codes at each wellness station, opt-in follow-up and prize locker entry on completion. No health data collected. Could we do 20 minutes with whoever leads it? [Your name]"
     },
     {
-      "title": "Five-borough scan passport for free community activations",
-      "happening": "The USTA took the US Open beyond Queens with free activations, a five-episode 'Rally the Boroughs' YouTube series and a first-ever free ice cream truck at public courts. Its registration page points fans to US Open Insider for 2027 Fan Week news.",
-      "why_flowcode": "Borough-specific codes can connect separate free activations into one opt-in journey and show the USTA scans and sign-ups by stop.",
-      "idea": "Create a 'Rally the Boroughs' passport: scan at each court, activation and ice cream truck stop to collect a borough stamp, watch that borough's content and join US Open Insider. Completing all five enters fans into a USTA-approved reward. Code destinations update as truck stops and activities change.",
-      "team": "USTA community engagement, event marketing and content",
+      "title": "Use Ashe's new entrance as a dynamic arrival touchpoint",
+      "happening": "BizBash reports that the final part of the $800 million Arthur Ashe Stadium renovation, including a new grand entrance, is slated for completion by the 2027 US Open.",
+      "why_flowcode": "A new entrance offers a chance to plan codes into signage rather than add them later. Dynamic destinations let the same permanent sign serve different needs by session, and scan analytics can compare placements.",
+      "idea": "Integrate branded codes into the entrance signage. Before matches they open wayfinding and a guide to the new entrance; after matches the same codes switch to exit information and an opt-in for future ticket alerts. Give each sign its own code.",
+      "team": "USTA venue operations, guest experience and signage design",
       "pod": "Sports",
-      "next_step": "Build a one-page passport flow with a sample truck code, then ask the activation lead whether the borough program returns in 2027 and how attendees were captured in 2026.",
-      "id": "I3",
-      "sources": [
-        {
-          "title": "Five-borough activations, 'Rally the Boroughs' YouTube series and ice cream truck",
-          "what": "The USTA extended US Open marketing beyond Queens with free activations, a five-episode YouTube competition series and a first-ever free ice cream truck at public courts.",
-          "date": "2026-08-20",
-          "url": "https://sports.yahoo.com/articles/us-open-pushes-beyond-queens-to-bring-tennis-to-the-people-110000945.html",
-          "quote": "the USTA has created a slew of immersive, fan-friendly and free activations throughout the five boroughs.",
-          "status": "verified",
-          "id": "S4"
-        },
-        {
-          "title": "2027 Fan Week notifications via US Open Insider",
-          "what": "The Fan Access Pass registration page directs fans to become a US Open Insider to be notified about 2027 Fan Week.",
-          "date": "undated",
-          "url": "https://fanpass.usopen.org/register",
-          "quote": "To get notified about 2027 US Open Fan Week, become a US Open Insider.",
-          "status": "verified",
-          "id": "S14"
-        }
-      ],
-      "skeptic_reason": "The ice cream truck made its five stops August 17-21, 2026, the YouTube series premiered August 15, and the tournament ended in September. The only live source concerns Fan Week alerts, and nothing cited shows the borough activations returning in 2027.",
-      "findings": [
-        {
-          "kind": "campaign_over",
-          "claim": "The tournament these activations promoted has ended; the same page dates the ice cream tour to August 17-21.",
-          "url": "https://www.sportsdestinations.com/destinations/new-york/news/usta-announces-new-activations-around-us-open-38048",
-          "quote": "The 2026 US Open begins August 23, and runs through Sunday, September 13.",
-          "status": "verified"
-        }
-      ],
-      "verdict": "reject"
-    },
-    {
-      "title": "Off-site store drops that connect pop-up shoppers to the US Open",
-      "happening": "The USTA announced a free weeklong Hudson Yards experience with an official store and free match-used balls for select early purchasers each day. Ralph Lauren launched its 2026 collection with a six-week Nordstrom NYC flagship pop-up featuring personalization and vintage pieces.",
-      "why_flowcode": "Off-site shoppers and browsers can be captured through a scan at windows, displays and product tags, with the same code updated for each day's drop and scans reported by location.",
-      "idea": "Run a daily drop page from the Hudson Yards store window: scan to see today's match-used ball offer, join its alert list and shop the official range. Post-purchase tag scans register the item. Propose a linked code at Ralph Lauren's pop-up to reach shoppers there with collection content and a Hudson Yards invitation.",
-      "team": "USTA merchandise/retail and event marketing, with Ralph Lauren partnership marketing",
-      "pod": "Sports",
-      "next_step": "Mock up the window code and daily drop page, then ask USTA retail whether Hudson Yards returns in 2027, how early-purchaser gifts were managed and whether they will introduce Ralph Lauren.",
+      "next_step": "Ask venue operations when entrance signage specifications lock and who designs it. Offer a placement plan and a before/after-match destination demo in time for that review.",
       "id": "I5",
       "sources": [
         {
-          "title": "Off-site official merchandise store at Hudson Yards",
-          "what": "The USTA announced a free, weeklong US Open Experience at Hudson Yards (reported to run Aug 30-Sep 5) with an official store selling items normally sold only on-site, plus free match-used balls for select early purchasers each day.",
-          "date": "2026-08-13",
-          "url": "https://www.sportsdestinations.com/destinations/new-york/news/usta-announces-new-activations-around-us-open-38048",
-          "quote": "Official US Open Merchandise Store, featuring a curated selection of authentic tournament merchandise",
+          "title": "Upcoming: Ashe Stadium overhaul finishes for 2027",
+          "what": "BizBash reports that the final part of the $800 million Arthur Ashe Stadium renovation, including a new grand entrance, is slated for completion by the 2027 US Open.",
+          "date": "2026-09-17",
+          "url": "https://www.bizbash.com/sporting-events/us-open-2026-top-events-and-activations",
+          "quote": "The grand finale of the overhaul, a new grand entrance design and all, is slated for completion by the 2027 US Open.",
+          "engine": "tavily",
           "status": "verified",
-          "id": "S7"
-        },
-        {
-          "title": "Ralph Lauren commemorative collection and Nordstrom pop-up",
-          "what": "Official outfitter Ralph Lauren launched its 2026 US Open collection across Polo stores, on-site retail and online, with a six-week pop-up at Nordstrom's NYC flagship offering Create-Your-Own personalization and vintage pieces.",
-          "date": "2026-08-07",
-          "url": "https://ouispeakfashion.com/ralph-lauren-us-open-2026/",
-          "quote": "The collection will be available at select Polo Ralph Lauren stores, retail locations at the US Open and through",
-          "status": "verified",
-          "id": "S10"
+          "id": "S24"
         }
       ],
-      "skeptic_reason": "The Hudson Yards store was scheduled for August 30-September 5, 2026, and a six-week Ralph Lauren pop-up opening before the tournament has also run its course. No source shows either returning, and the store-window drop page with tag registration would suit almost any retail pop-up.",
+      "skeptic_reason": "The new grand entrance is slated for completion by the 2027 US Open, a concrete placement with a pre-opening deadline. Signage may already be locked, arriving fans may not stop to scan and the US Open app may cover wayfinding, so the post-match ticket opt-in is the stronger half.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "The entrance is planned for completion by the 2027 tournament.",
+          "url": "https://www.bizbash.com/sporting-events/us-open-2026-top-events-and-activations",
+          "quote": "a new grand entrance design and all, is slated for completion by the 2027 US Open.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "IHG used a bar QR code for a post-match ride, showing on-site precedent but not in this placement.",
+          "url": "https://www.bizbash.com/sporting-events/us-open-2026-top-events-and-activations",
+          "quote": "New this year was the IHG Racquet Cruiser, giving fans the chance to scan a QR code at the bar for a seat",
+          "status": "verified"
+        }
+      ],
+      "verdict": "keep",
+      "timing": 3,
+      "fit": 3,
+      "impact": 3,
+      "window_end": "unknown",
+      "relationship": "no Flowcode relationship confirmed",
+      "breakdown": {
+        "timing": 12.0,
+        "fit": 15.0,
+        "impact": 12.0,
+        "evidence": 7.5,
+        "recency": 7.0,
+        "window": 5.0
+      },
+      "score": 58,
+      "verified": true,
+      "email_subject": "Post-match ticket opt-in at Ashe's new entrance",
+      "email_body": "Hi [Name],\n\nI'm [Your name] with Flowcode. BizBash reports that Arthur Ashe Stadium's new grand entrance is slated for completion by the 2027 US Open. If any signage is still open, it could be a good place for a post-match ticket opt-in.\n\nAs fans leave, branded codes on the signs would open exit information and an opt-in for future ticket alerts. Before matches, the same codes could open wayfinding and a guide to the new entrance. Each sign would have its own code, so you could compare placements.\n\nArriving fans may not stop to scan, and the US Open app may already cover wayfinding, so I'd start with the post-match side. If permanent signs are locked, we could look at other placements near the exits.\n\nCould you point me to the person handling the entrance signage?\n\nBest,\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. With Ashe's new entrance slated for completion by the 2027 US Open, codes on signs could offer a ticket-alert opt-in as fans leave. If signage isn't locked, who is the right person to ask?",
+      "linkedin": "Hi [Name], I'm with Flowcode. Idea for Ashe's new entrance: codes on signs that offer exit info and a ticket-alert opt-in after matches, with scans tracked by sign. If signage isn't locked, who is the right person to ask? [Your name]"
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Connect the Fan Access Pass to individual Fan Week activations",
+      "happening": "The free digital Fan Access Pass became mandatory for adult Fan Week entry in 2026, with registration online or in the app and perks such as event registration and giveaways. The USTA also ran a free US Open Experience at Hudson Yards from Aug 30 to Sep 5, with an official store and match-used balls for a limited number of early buyers each day.",
+      "why_flowcode": "Pass registration identifies fans, while activation-level codes could show which locations and offers they engage with. Flowcode could add that layer without replacing the pass.",
+      "idea": "For 2027, propose location-specific codes on pass promotion in the city, each opening registration. If the Hudson Yards store returns, put a code at its entrance for pass registration and a daily match-used ball alert, with store and on-site placements reported separately.",
+      "team": "USTA fan engagement and event marketing, with merchandise",
+      "pod": "Sports",
+      "next_step": "Request a discovery call with the Fan Week owner to map where pass registration is promoted and whether Hudson Yards returns. Propose a pilot covering one off-site store and one Fan Week entrance.",
+      "id": "I2",
+      "sources": [
+        {
+          "title": "Free Fan Access Pass required for Fan Week",
+          "what": "The US Open made its free digital Fan Access Pass mandatory for adult Fan Week entry in 2026. Fans register online or in the app, and the pass unlocks perks such as event registration and giveaways.",
+          "date": "2026-06-15",
+          "url": "https://www.sportsdestinations.com/destinations/new-york/news/2026-us-open-tickets-sale-now-schedule-events-33174",
+          "quote": "The US Open's free Fan Access Pass is now required for entry for all fans ages 18 and older attending Fan Week.",
+          "engine": "claude",
+          "status": "verified",
+          "id": "S17"
+        },
+        {
+          "title": "Official US Open merchandise store off-site at Hudson Yards",
+          "what": "The USTA's free US Open Experience at Hudson Yards (Aug 30-Sep 5, 2026) includes an official merchandise store selling items usually sold only on-site, with match-used balls given to a limited number of early buyers each day.",
+          "date": "2026-08-13",
+          "url": "https://www.sportsdestinations.com/destinations/new-york/news/usta-announces-new-activations-around-us-open-38048",
+          "quote": "featuring a curated selection of authentic tournament merchandise typically only available on-site at the US Open.",
+          "engine": "claude",
+          "status": "verified",
+          "id": "S7"
+        }
+      ],
+      "skeptic_reason": "Fan Pass was already described in 2017 as a registered QR credential scanned around the grounds, and the USTA counted 233,000 on-site engagements in 2024, so tracking identified fans at activations largely exists. What remains is promotional registration codes and an unconfirmed 2027 Hudson Yards return; whether the 2026 pass tracked each activation was not established.",
+      "findings": [
+        {
+          "kind": "already_uses_qr",
+          "claim": "In 2017 Fan Pass registration already issued each fan a QR code, used around the grounds.",
+          "url": "https://www.sportsvideo.org/2017/09/05/live-from-the-u-s-open-single-app-serves-up-everything-the-u-s-open-fan-would-want/",
+          "quote": "A fan registers and is sent a QR code that is available through the app.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "The pass already produced counted on-site engagements in 2024.",
+          "url": "https://tennisnow.com/Blogs/NET-POSTS/August-2024/US-Open-Fan-Week-Welcomes-Record-216,029-Fans.aspx",
+          "quote": "Fan Access Pass reached nearly 205,000 registrations and saw upwards of 233,000 total on-site engagements during Fan Week.",
+          "status": "verified"
+        },
+        {
+          "kind": "campaign_over",
+          "claim": "The Hudson Yards activation ended on September 5, 2026.",
+          "url": "https://www.sportsdestinations.com/destinations/new-york/news/usta-announces-new-activations-around-us-open-38048",
+          "quote": "Sunday, August 30 \u2013 Saturday, September 5; Open 11 a.m. to 8 p.m. Daily",
+          "status": "verified"
+        }
+      ],
+      "verdict": "reject"
+    },
+    {
+      "title": "Make Heineken 0.0 collectible cans a scannable series",
+      "happening": "Heineken 0.0 sold limited-edition cans at the 2026 US Open with packaging based on ticket designs from Serena Williams' six title runs.",
+      "why_flowcode": "Ticket-themed packaging gives a scan a natural reason to exist. Dynamic codes let the content change after the cans are printed, and unique codes by design can show which one drives engagement.",
+      "idea": "For a 2027 collectible series, place a different code on each can design, styled as a ticket stub. Each opens the story of that title run and an age-gated opt-in to collect the set, subject to alcohol-marketing and talent approvals.",
+      "team": "Heineken 0.0 brand and sponsorship marketing",
+      "pod": "Retail & CPG",
+      "next_step": "Contact the Heineken 0.0 sponsorship lead with a one-can mockup. Ask whether a 2027 collectible edition is planned and when packaging artwork locks.",
+      "id": "I3",
+      "sources": [
+        {
+          "title": "Heineken 0.0 x Serena Williams limited-edition cans",
+          "what": "Collectible Heineken 0.0 can packaging based on ticket designs from Williams' six title runs, for purchase at the 2026 US Open.",
+          "date": "2026-08-03",
+          "url": "https://www.prnewswire.com/news-releases/heineken-0-0-brings-serena-williams-old-us-open-tickets-back-into-play-302840738.html",
+          "quote": "Fans at the 2026 US Open can also purchase limited-edition Heineken 0.0 cans inspired by the ticket designs",
+          "engine": "claude",
+          "status": "verified",
+          "id": "S9"
+        }
+      ],
+      "skeptic_reason": "The Serena can run was a 2026 tournament-only, while-supplies-last release and its related contest closed on August 16, 2026. No source reviewed supports a 2027 collectible series, and the buyer would be Heineken rather than the US Open.",
       "findings": [
         {
           "kind": "campaign_over",
-          "claim": "The Hudson Yards experience belonged to the 2026 tournament, which has ended; the same page dates it August 30 to September 5.",
-          "url": "https://www.sportsdestinations.com/destinations/new-york/news/usta-announces-new-activations-around-us-open-38048",
-          "quote": "The 2026 US Open begins August 23, and runs through Sunday, September 13.",
+          "claim": "The related Second Serve Tickets contest closed in August 2026.",
+          "url": "https://www.prnewswire.com/news-releases/heineken-0-0-brings-serena-williams-old-us-open-tickets-back-into-play-302840738.html",
+          "quote": "All entries must be received by 11:59 p.m. ET on 8/16/2026.",
+          "status": "verified"
+        },
+        {
+          "kind": "campaign_over",
+          "claim": "The cans were sold only at the 2026 tournament, in limited supply.",
+          "url": "https://coolhunting.com/culture/second-serve-heineken-0-0-puts-serena-williams-ticket-art-on-a-can/",
+          "quote": "sold exclusively at the tournament beginning Monday, 24 August while supplies last.",
           "status": "verified"
         }
       ],
       "verdict": "reject"
     }
   ],
-  "generated": "2026-12-03T23:30+00:00",
+  "generated": "2026-12-04T00:32+00:00",
   "stats": {
-    "signals": 18,
-    "verified": 17,
-    "rejected": 0,
-    "cost_usd_estimate": 1.17,
-    "seconds": 175
+    "signals": 24,
+    "verified": 23,
+    "rejected": 1,
+    "tavily_signals": 6,
+    "tavily_verified": 6,
+    "cost_usd_estimate": 2.01,
+    "seconds": 244
   },
-  "new_since_last_run": [],
+  "new_since_last_run": [
+    "https://espnpressroom.com/press-release/espn-presents-all-of-the-2026-us-open-all-in-one-place/",
+    "https://fashionunited.com/news/fashion/us-open-2026-brand-activations-and-fashion-collaborations/2026081874115",
+    "https://gsmglobalnews.com/article/d20261128-bfrd24.html",
+    "https://news.kalshi.com/p/kalshi-us-open-official-prediction-market-partner",
+    "https://nyc.gov/mayors-office/news/2026/08/mayor-mamdani--usta-announce-1-000-discounted-tickets-to-us-open",
+    "https://tennistourtalk.com/137863/2026-us-open-celebrates-new-champions-and-record-breaking-milestones",
+    "https://www.bizbash.com/sporting-events/us-open-2026-top-events-and-activations",
+    "https://www.dayandnightmagazine.com/usta-and-tiffany-co-mark-40-years-of-partnership-with-multi-year-renewal-ahead-of-2026-us-open/",
+    "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open",
+    "https://www.mediapost.com/publications/article/417583/sharkninja-kalshi-and-att-head-to-us-open.html",
+    "https://www.prnewswire.com/news-releases/heineken-0-0-brings-serena-williams-old-us-open-tickets-back-into-play-302840738.html",
+    "https://www.sportcal.com/news/espn-delivers-record-viewership-for-us-open-final-overall-audience-up-4/",
+    "https://www.sportcal.com/news/us-open-adds-kalshi-as-new-commercial-partner-amid-ny-lawsuit/",
+    "https://www.sportsdestinations.com/destinations/new-york/news/2026-us-open-tickets-sale-now-schedule-events-33174",
+    "https://www.usta.com/en/home/stay-current/national/usta-and-special-olympics-announce-multi-year-commitment-to-expa.html"
+  ],
   "seen_urls": [
+    "https://espnpressroom.com/press-release/espn-presents-all-of-the-2026-us-open-all-in-one-place/",
     "https://fanpass.usopen.org/register",
+    "https://fashionunited.com/news/fashion/us-open-2026-brand-activations-and-fashion-collaborations/2026081874115",
     "https://fashionunited.in/news/fashion/us-open-2026-brand-activations-and-fashion-collaborations/2026081855824",
     "https://floridatennis.com/blogs/news/us-open-reveals-spectacular-awaits-campaign-featuring-jon-batiste",
     "https://gamblersconnect.com/news/b2b/kalshi-and-us-open-partnership/",
+    "https://gsmglobalnews.com/article/d20261128-bfrd24.html",
+    "https://news.kalshi.com/p/kalshi-us-open-official-prediction-market-partner",
     "https://newsroom.ibm.com/2026-10-28-usta-and-ibm-announce-five-year-renewal-of-longstanding-partnership",
+    "https://nyc.gov/mayors-office/news/2026/08/mayor-mamdani--usta-announce-1-000-discounted-tickets-to-us-open",
     "https://ouispeakfashion.com/ralph-lauren-us-open-2026/",
     "https://racketone.com/the-us-open-expands-its-partnership-portfolio-across-technology-wellness-and-sports-nutrition/",
     "https://sports.yahoo.com/articles/us-open-pushes-beyond-queens-to-bring-tennis-to-the-people-110000945.html",
+    "https://tennistourtalk.com/137863/2026-us-open-celebrates-new-champions-and-record-breaking-milestones",
     "https://usopenshop.org/products/us-open-collection-2026-honey-deuce-collection-cups-set-of-2.html",
     "https://usopentennisinfo.com/tickets/",
     "https://worldtennismagazine.com/heres-the-ustas-annual-post-u-s-open-statistics-press-release/",
     "https://worldtennismagazine.com/usta-promotes-unprecedented-interest-in-u-s-open-fan-week/",
+    "https://www.bizbash.com/sporting-events/us-open-2026-top-events-and-activations",
+    "https://www.dayandnightmagazine.com/usta-and-tiffany-co-mark-40-years-of-partnership-with-multi-year-renewal-ahead-of-2026-us-open/",
+    "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open",
     "https://www.marketingdive.com/news/doves-marketing-mixes-sports-and-style-for-us-open-sponsorship-return/827652/",
+    "https://www.mediapost.com/publications/article/417583/sharkninja-kalshi-and-att-head-to-us-open.html",
+    "https://www.prnewswire.com/news-releases/heineken-0-0-brings-serena-williams-old-us-open-tickets-back-into-play-302840738.html",
+    "https://www.sportcal.com/news/espn-delivers-record-viewership-for-us-open-final-overall-audience-up-4/",
+    "https://www.sportcal.com/news/us-open-adds-kalshi-as-new-commercial-partner-amid-ny-lawsuit/",
     "https://www.sportcal.com/news/usta-adds-electrolit-to-us-open-partnership-slate/",
+    "https://www.sportsdestinations.com/destinations/new-york/news/2026-us-open-tickets-sale-now-schedule-events-33174",
     "https://www.sportsdestinations.com/destinations/new-york/news/usta-announces-new-activations-around-us-open-38048",
     "https://www.thebiglead.com/signature-us-open-honey-deuce-cocktail-gets-competition-from-moet-serve/",
-    "https://www.tvtechnology.com/insights/analysis/espn-reports-record-u-s-open-mens-championship-viewing"
+    "https://www.tvtechnology.com/insights/analysis/espn-reports-record-u-s-open-mens-championship-viewing",
+    "https://www.usta.com/en/home/stay-current/national/usta-and-special-olympics-announce-multi-year-commitment-to-expa.html"
   ]
 }

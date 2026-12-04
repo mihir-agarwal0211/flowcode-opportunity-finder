@@ -12,8 +12,7 @@ Saved results as a website (read-only): https://mihir-agarwal0211.github.io/flow
 
 Live app (new research needs an access code): https://flowcode.mihiragarwal.com/
 
-Liquid Death, Sephora and Pret are uninterrupted runs of the pipeline. Sephora and Pret were started from the live app. For the other three, drafts were regenerated afterwards when
-drafting moved behind the skeptic; that step cost $0.05 to $0.09 per company and is not in their cost figures.
+All six samples are uninterrupted runs of the current pipeline with Tavily on, rerun together the same evening.
 
 ## Run it
 Needs Python 3.10+ and a signed-in [Claude Code](https://claude.com/claude-code) CLI. No pip installs.
@@ -38,7 +37,7 @@ After new research, `python3 build_site.py` refreshes the website files in `docs
 6. **Draft:** outreach is written only for survivors, and existing customers get a partner message, not a cold pitch.
 
 In the Delta run the skeptic found Flowcode pages showing Delta already works with Flowcode, so those ideas were
-relabelled as expansion. It rejected 14 of 30 ideas across the six samples. Verdicts vary between runs: Sephora went from 0 of 5 rejected to 2 of 5 on a rerun.
+relabelled as expansion. It rejected 11 of 30 ideas across the six samples, all run with Tavily on. Verdicts vary between runs: Sephora went from 0 of 5 rejected to 2 of 5 on a rerun.
 
 ## Ranking
 Out of 100: timing 20, fit 25, impact 20, evidence 15, recency 10, window 10. The breakdown is shown per idea.
@@ -58,17 +57,16 @@ top 5, and compare against simple baselines such as newest-first. Then refit wei
   quotes verified, 12 dated, $0.61; Tavily 7 of 11, 8 dated, $1.03, faster. For Delta, 5 of Tavily's 6 signals were new.
 - "Find the right person" (live app, access code) looks for named people on public pages for one idea. A name is shown
   only with a quote containing it; an email only if code finds that exact address on a public page, never guessed.
-  Results are held in memory for that session, not saved into reports or this repo. Roles can be out of date, so check.
+  Results are kept in a git-ignored private file on the server, shown only with the access code, never in this repo. Roles can be out of date, so check.
 - Tavily is now an optional fourth researcher (`USE_TAVILY=1`, needs the Tavily connector and a `DENY_TOOLS` block list
   of your other connectors). If it fails, the run continues without it. One full Delta run with it: 24 sources, 22
-  verified, 4 of 6 Tavily quotes verified, 3 of 4 kept ideas cite a Tavily source, $2.26, 212 seconds. The saved samples
-  and the cost figures above were made without it; expect roughly 50% more per company with it on.
+  verified, 4 of 6 Tavily quotes verified, 3 of 4 kept ideas cite a Tavily source, $2.26, 212 seconds.
 
 ## Running it for thousands of companies
-- **Cost:** the six samples were estimated at $1.17 to $1.78 each (average about $1.50, six runs), so roughly $1,500
+- **Cost:** the six samples were estimated at $2.01 to $2.49 each (average about $2.18, six runs, Tavily on; earlier runs without it averaged about $1.50), so roughly $2,200
   per 1,000 companies per full pass. Reduce it with a smaller model for research, batch pricing for non-urgent
   refreshes, and re-researching only what changed.
-- **Speed:** 159 to 194 seconds per company in these samples. Use a queue, workers, per-site rate limits and retries.
+- **Speed:** 170 to 244 seconds per company in these samples. Use a queue, workers, per-site rate limits and retries.
 - **Freshness:** a database of signals with first-seen, last-seen and expiry. Poll cheap sources (newsroom RSS, press
   wires) and compare page hashes before calling a model.
 - **Quality:** keep the quote check and skeptic, score prompt and model changes against a hand-labelled set, and track

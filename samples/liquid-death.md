@@ -1,77 +1,54 @@
 # Flowcode opportunities: Liquid Death
 
-The best near-term openings are live: goodwipes at Walmart (through January 2027), SIXT (while supplies last) and Pop-Tarts (retail from November 2026). The Country Club closure and the ended Xbox offer point to loyalty capture and repeatable purchase promotions. Brand-side teams named are suggested targets, not confirmed owners. The signals do not show whether any of these programs already use QR codes, so reps should check first. S6 is unchecked.
+The strongest openings are a live SIXT sampling campaign, a paused Country Club loyalty program, a confirmed plan to leave LiveRamp alongside a 2027 shift to retail media, and Walmart-exclusive wipes running through January 2027. The Gears of War promotion has ended, so it is only useful as a template for the next purchase reward. Flowcode should be pitched as a consented first-party data source, not as a LiveRamp replacement. The LiveRamp, BARK film and goodwipes phase-two items marked unchecked should be confirmed before outreach.
 
-Generated 2026-12-03T23:38+00:00
+Generated 2026-12-04T00:27+00:00
 
-## 1. Pop-Tarts orange: cross-sell from box to can (score 73)
+## 1. Turn SIXT free-can handouts into known customers by branch (score 67)
 
-**What's happening:** The limited-time Squeezed to Death Frosted Orange Pop-Tarts were set to reach participating retailers from November 2026 in 12- and 16-count boxes. The flavor is based on Liquid Death's Squeezed to Death Orange sparkling water and is the second Pop-Tarts collaboration.
+**What's happening:** SIXT renters at more than 20 participating branches get a free Liquid Death Energy for a limited time, with thousands of co-branded merch items also up for grabs. The offer was still promoted on Liquid Death's site when opened, and no end date is listed.
 
-**Why Flowcode fits:** The pastry carries Liquid Death's flavor, but the buyer is holding a Pop-Tarts box. A code can route that shopper to the matching sparkling water and capture consented first-party data.
+**Why Flowcode fits:** A branch-specific code and mobile page can capture an opt-in at the moment of sampling and report scans by branch.
 
-**Idea:** Run separate Flowcodes on retailer displays, social and the orange sparkling water, all opening a 'try the other half' page with a retailer finder for both products and an opt-in for the next collaboration. Source-level scans show which placement drives cross-sell interest.
+**Idea:** Add a key-tag or counter card code for each participating branch. The page offers entry for co-branded merch in exchange for an opt-in, then links to where to buy Liquid Death Energy.
 
-**Who to talk to:** Brand partnerships and shopper marketing at Liquid Death, with the Pop-Tarts brand team at Kellanova
-
-**Pod:** Retail & CPG | **Relationship:** no Flowcode relationship confirmed | **Window ends:** unknown
-
-**Next step:** Send Liquid Death partnerships a mock of the paired-product page. Ask which participating retailers still accept displays and whether Kellanova would approve a shared capture form.
-
-**Skeptic:** Retail sales began only in November 2026 and the pastry is built on an existing Liquid Death orange flavor, so the box-to-can cross-sell is specific and current. The social giveaway closed October 30, no end date is given, and display codes need Pop-Tarts' owner and retailer approval, which limits impact.
-
-**Score:** timing 16.0/20, fit 15.0/25, impact 12.0/20, evidence 15.0/15, recency 10.0/10, window 5.0/10
-
-**Found at:**
-- [Pop-Tarts second collaboration](https://bleedingcool.com/pop-culture/nerd-food/liquid-death-launches-second-collaboration-with-pop-tarts/) (2026-11-09, verified)
-- [Pop-Tarts x Liquid Death frosted orange pastry](https://massmarketretailers.com/liquid-death-frosted-squeezed-to-death-orange-pop-tarts/) (2026-10-30, verified)
-
-## 2. SIXT: turn the free can into a known contact (score 71)
-
-**What's happening:** SIXT renters get a free can of Liquid Death Energy while supplies last. It was reported on October 15, 2026 at more than 20 participating US branches and paired with a comedic video campaign. Liquid Death's site still promotes the offer, with no end date given.
-
-**Why Flowcode fits:** The free can is handed over at a physical branch, so a code there can tie the sample to an opted-in contact and show which branches generate engagement.
-
-**Idea:** Put a branch-specific co-branded Flowcode on a can hanger or key-tag card. It opens a mobile page with the campaign video, an email opt-in and a link to buy Liquid Death Energy. Scan analytics compare branches, and the dynamic destination can change when supplies run out.
-
-**Who to talk to:** Partnerships at Liquid Death, with SIXT marketing as co-buyer
+**Who to talk to:** Partnerships and energy brand marketing, with SIXT's partnership team
 
 **Pod:** Strategic Markets | **Relationship:** no Flowcode relationship confirmed | **Window ends:** unknown
 
-**Next step:** Ask Liquid Death partnerships whether the offer is still stocked and how the can is handed over, then propose a pilot at five of the participating branches with a mock key-tag card and a per-branch scan dashboard.
+**Next step:** Confirm the end date and remaining merch with Liquid Death's partnerships lead. Offer a counter-card mockup for a few branches and ask for an introduction to the SIXT contact.
 
-**Skeptic:** Liquid Death's SIXT page is still live and the October report confirms free cans at 20+ staffed branches, a handoff specific to this deal. No end date or current branch stock is confirmed, sixt.com/partners/liquiddeath returned 403, and printing for a supplies-limited sample is risky, so check that cans remain.
+**Skeptic:** Liquid Death's homepage still links to a live SIXT page, and physical handouts at participating branches are a specific moment to capture renters. I found no mention of a QR code, but SIXT's own partner page could not be opened; the offer is while supplies last, has no stated end date and needs SIXT's approval.
 
-**Score:** timing 12.0/20, fit 20.0/25, impact 12.0/20, evidence 15.0/15, recency 7.0/10, window 5.0/10
-
-**Found at:**
-- [SIXT 'My First Time' video campaign](https://bleedingcool.com/pop-culture/liquid-death-launches-my-first-time-was-in-a-sixt-campaign/) (2026-10-15, verified)
-- [SIXT rental partnership](https://liquiddeath.com/pages/sixt) (undated, verified)
-
-## 3. goodwipes at Walmart: a switchable code for the rest of the run (score 66)
-
-**What's happening:** The limited-edition sCREAM Soda wipes launched exclusively at more than 4,000 Walmart stores in August 2026 and are on sale through January 2027. A sweepstakes and a brand film launched on both brands' social channels on August 11.
-
-**Why Flowcode fits:** The product sits in stores while the film and sweepstakes launched on social. A dynamic code links the two, and its destination can change when the run ends in January without reprinting.
-
-**Idea:** Place a Flowcode on shelf signage, or a sticker if packaging is locked, opening the 'Buttler' film and a capture form where each brand has its own consent box. After January, redirect the same code to Liquid Death's next collaboration.
-
-**Who to talk to:** Shopper marketing and brand partnerships at Liquid Death, with goodwipes marketing
-
-**Pod:** Retail & CPG | **Relationship:** no Flowcode relationship confirmed | **Window ends:** 2027-01-31
-
-**Next step:** Reach out to Meredith Diehn at goodwipes, featured in the BuzzFeed piece, and Liquid Death's partnerships lead this week. Ask whether signage or stickers can still be added before January, and bring a mock of the pre- and post-January pages.
-
-**Skeptic:** The wipes are still stated as on sale through January 2027, but this is a marginal keep: the sweepstakes cited in the rationale ended August 31 and must be dropped from the pitch. About eight weeks is little time to get signage or stickers into 4,000 Walmart stores, so the same-code handoff to the next collaboration is the real value.
-
-**Score:** timing 8.0/20, fit 15.0/25, impact 8.0/20, evidence 15.0/15, recency 10.0/10, window 10.0/10
+**Score:** timing 8.0/20, fit 20.0/25, impact 12.0/20, evidence 15.0/15, recency 7.0/10, window 5.0/10
 
 **Found at:**
-- [goodwipes 'The Buttler' sweepstakes and social film](https://www.adsoftheworld.com/campaigns/the-buttler) (2026-08-11, unchecked)
-- [Walmart-exclusive goodwipes sCREAM Soda wipes](https://adsofbrands.net/en/news/liquid-death-and-goodwipes-launch-limited-edition-flushable-wipes-at-walmart/10568) (2026-08-12, verified)
-- [goodwipes sCREAM Soda wipes at Walmart](https://www.buzzfeed.com/business-news/goodwipes-meredith-diehn-liquid-death-scream-soda-wipes-launch) (2026-11-10 (article); on sale through January 2027, verified)
+- [SIXT car rental partnership](https://bleedingcool.com/pop-culture/liquid-death-launches-my-first-time-was-in-a-sixt-campaign/) (2026-10-15, verified)
+- [SIXT rental car sampling campaign](https://bleedingcool.com/pop-culture/liquid-death-launches-my-first-time-was-in-a-sixt-campaign) (2026-10-15, verified)
+
+## 2. Can-to-Country Club re-enrollment for the loyalty relaunch (score 60)
+
+**What's happening:** The FAQ says the Country Club loyalty program is offline for a 2026 overhaul and sends people to the email list for news of its return. Skulls earning guidance remains published, and no relaunch date is given.
+
+**Why Flowcode fits:** Dynamic codes let the destination change after printing, so a code can collect waitlist sign-ups now and become the enrollment page at relaunch. Landing pages capture the opt-in directly.
+
+**Idea:** Put a Country Club code on merch inserts and upcoming packaging that opens a waitlist page now. At relaunch, switch the same code to enrollment and compare sign-ups by item.
+
+**Who to talk to:** Loyalty, CRM and ecommerce
+
+**Pod:** Retail & CPG | **Relationship:** no Flowcode relationship confirmed | **Window ends:** unknown
+
+**Next step:** Identify the loyalty or CRM owner and ask for the relaunch date and platform. Bring a mock waitlist page showing the later switch to enrollment.
+
+**Skeptic:** The FAQ confirms Country Club is offline for a 2026 overhaul, so a code whose destination switches from waitlist to enrollment fits this gap. Risks: no relaunch date is published, the FAQ text may be stale, and printed packaging likely has long lead times, so merch inserts are the realistic start.
+
+**Score:** timing 12.0/20, fit 20.0/25, impact 12.0/20, evidence 7.5/15, recency 3.0/10, window 5.0/10
+
+**Found at:**
+- [Country Club loyalty program offline for overhaul](https://liquiddeath.com/pages/faq) (undated, verified)
 
 ## Rejected by the skeptic
 
-- **Country Club: keep fans while loyalty is closed:** The brand's own pages already meet the stated need: the closed page has an email sign-up, the FAQ points people there for the return, and Skulls remains documented. The sources show no upcoming event for the signage, and order inserts reach buyers whose contact details are already known.
-- **The next Xbox-style unlock: retailer-level purchase entry:** The Gears of War offer ended November 30, 2026, and no source shows a next gaming tie-in, so the pitch attaches to a hypothetical campaign. Separate QR codes per retailer for a future purchase promotion would also fit almost any packaged goods brand unchanged.
+- **First-party capture feed for the post-LiveRamp, retail-media-heavy 2027 plan:** Both facts hold up, but the pilot (unique codes by retailer and placement to an opt-in page) could go to any CPG brand unchanged. It also does not address the trigger: Liquid Death needs a data platform, and retail media on the big networks is largely on-screen inventory where a scan adds little.
+- **On-shelf code for the goodwipes Walmart run before it ends in January:** The Walmart run is real, but the packs and October video are already out, under two months remain, and Walmart-exclusive signage is likely hard to change over the holidays. What is left, video end-card codes to a product link and an opt-in, could be pitched to any collaboration unchanged.
+- **Scan-to-enter entry point for the next energy purchase reward:** The Gears offer ended November 30 and no source announces a next purchase reward. Its landing page already handled account linking, and Liquid Death's separate summer sweepstakes was listed with QR entry on branded advertising materials.

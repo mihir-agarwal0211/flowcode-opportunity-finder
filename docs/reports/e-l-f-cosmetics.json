@@ -1,131 +1,145 @@
 {
   "company": "e.l.f. Cosmetics",
   "slug": "e-l-f-cosmetics",
-  "summary": "Five opportunities, in priority order. The Best Buy and Target TV-section takeover is live now, so it is the most urgent. e.l.f. POP's full lineup is due in January 2027, and the TV opportunity fits marketing spend moving into the second half of fiscal 2027. Twitch livestreams and the Tottenham Hotspur Women partnership round out the list. S6, S8, S9, S13, S15, S17 and S18 are marked unchecked, so confirm any of those cited before outreach. The signals do not show whether e.l.f. already uses QR codes in any of these places, so reps should check first.",
+  "summary": "Five opportunities for e.l.f., ordered by fit and timing. Best lead for new work: the January 2027 e.l.f. POP lineup (S8). Live now: the Best Buy and Target TV-section takeover (S7) and Hote.l.f., which ends December 6 (S20). e.l.f. Beauty's November 4 call pointed to more marketing spend in the second half of its fiscal year (S6). Several cited signals are unchecked; confirm S5, S7, S12, S14, S22 and S24 at their source before quoting them to the client. S19 was excluded as unreliable.",
   "opportunities": [
     {
-      "title": "Turn five-days-a-week Twitch streams into Beauty Squad sign-ups",
-      "happening": "e.l.f. livestreams on Twitch five days a week and says it is exploring ways to make the platform more of an entertainment place to hang out. It also set a Guinness World Record with a 733-person 'Get Ready With Me' at TwitchCon. Beauty Squad offers points toward free products and gift cards.",
-      "why_flowcode": "A code overlay lets someone watching on a larger screen act on their phone without leaving the stream. One dynamic code can change destination by day, so a frequent schedule does not need a new asset for every show.",
-      "idea": "Run a persistent branded overlay for two weeks. Its destination changes by show to the products being used, a live poll link or Beauty Squad sign-up. Bring back the group 'Get Ready With Me' as a themed stream with a scan-to-shop look list.",
-      "team": "e.l.f. Social / Livestream / Loyalty",
+      "title": "Scent-discovery codes for the January e.l.f. POP lineup",
+      "happening": "e.l.f. POP launched with a limited-edition Troms\u00f8 holiday collection, starting on TikTok Shop US on October 4. The comprehensive lineup, with additional destination scents, is due in January 2027. e.l.f. Beauty also said marketing spend is weighted to the second half of its fiscal year.",
+      "why_flowcode": "Each scent has its own destination, so each can have its own code and landing page. A dynamic code's destination can change after printing, and scans by scent would give e.l.f. first-party interest data in a new category.",
+      "idea": "Put a branded code for each destination scent on samples, inserts, displays or packaging where timing allows. Each opens a mobile page with the destination story, a scent-finder quiz, a buy link and a Beauty Squad sign-up offering product samples, subject to e.l.f.'s approval. Compare scans and sign-ups by scent.",
+      "team": "e.l.f. POP brand marketing, with Beauty Squad loyalty/CRM",
       "pod": "Retail & CPG",
-      "next_step": "Watch three streams to note current calls to action and any existing codes. Then pitch the livestream lead a two-week overlay pilot with a destination plan by show and Beauty Squad sign-up as the goal.",
-      "email_subject": "Beauty Squad sign-ups from your Twitch streams",
-      "email_body": "Hi [Name],\n\nI'm [Your name] from Flowcode. e.l.f. streams on Twitch five days a week and has said it wants the platform to be more of an entertainment place to hang out. The 733-person Get Ready With Me at TwitchCon fits that well.\n\nNative Amazon cart shopping already covers buying products, so I'd suggest using an on-screen code for two other things: Beauty Squad sign-up and live polls.\n\nThe idea is a two-week branded overlay. Someone watching on a larger screen scans with their phone and stays with the stream. The code is dynamic, so its destination can change by show without a new asset each time. You could also bring back the group GRWM as a themed stream, with a scan-to-view look list.\n\nCould we take 20 minutes to talk through a two-week test?\n\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. Idea for e.l.f.'s Twitch streams: one on-screen code for Beauty Squad sign-up and live polls, with a destination that changes by show. Open to a 20-minute call about a two-week test?",
-      "linkedin": "Hi [Name], I'm with Flowcode. e.l.f. streams on Twitch five days a week, and one dynamic on-screen code could take viewers to Beauty Squad sign-up or a live poll, changing by show. Open to a 20-minute chat about a two-week test? [Your name]",
-      "id": "I4",
+      "next_step": "Identify the e.l.f. POP brand lead and send a mockup of one destination-scent page next week. Ask which January samples, inserts or displays are still open for artwork, rather than assuming packaging can change.",
+      "id": "I1",
       "sources": [
         {
-          "title": "High-frequency Twitch livestreaming strategy",
-          "what": "Glossy profiles e.l.f.'s five-days-a-week Twitch livestreaming. The brand says it is exploring making the platform more of an entertainment hangout.",
-          "date": "2026-11-30",
-          "url": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/",
-          "quote": "We are exploring and looking at ways we can make the platform more of an entertainment place where people can hang out.",
+          "title": "e.l.f. POP enters fragrance and body care; full line due January 2027",
+          "what": "e.l.f. launched e.l.f. POP with a limited-edition Troms\u00f8 holiday collection, starting on TikTok Shop US on October 4, 2026. The wider lineup with more destination scents is due in January 2027.",
+          "date": "2026-10-04 (full lineup January 2027)",
+          "url": "https://www.elfbeauty.com/articles/e-l-f-expands-into-fragrance-and-body-care-categories-with-launch-of-e-l-f-pop-debuting-limited-edition-holiday-spicy-bundt-nice-collection-inspired-by-tromso-norway",
+          "quote": "The comprehensive e.l.f. POP lineup, featuring additional destination scents, will be released in January 2027.",
+          "engine": "claude",
           "status": "verified",
-          "id": "S2"
+          "id": "S8"
         },
         {
-          "title": "Guinness record 'Get Ready With Me' at TwitchCon",
-          "what": "e.l.f. set a Guinness World Record with a 733-person group 'Get Ready With Me' at TwitchCon, an idea from Twitch's Brand Partnership Studio. The date given is the article's publication date.",
-          "date": "2026-11-14",
-          "url": "https://www.netinfluencer.com/e-l-f-cosmetics-breaks-guinness-world-record-with-733-person-get-ready-with-me-at-twitchcon/",
-          "quote": "The idea for a group \u201cGet Ready With Me\u201d came from Twitch\u2019s Brand Partnership Studio, the company said.",
-          "status": "verified",
-          "id": "S3"
+          "title": "e.l.f. Pop fragrance and body care range due January",
+          "what": "The new fragrance and body care platform debuted with the limited-edition Troms\u00f8 holiday range, made with Norwegian illustrator Esra R\u00f8ise and pop artist Skaar. A wider line of destination-inspired scents follows.",
+          "date": "2027-01 (upcoming; article dated 2026-10-06)",
+          "url": "https://us.fashionnetwork.com/news/Elf-beauty-expands-into-fragrance-and-body-care,1873319.html",
+          "quote": "A broader Elf Pop lineup featuring additional destination-inspired scents is slated to launch in January 2027.",
+          "engine": "tavily",
+          "status": "unchecked",
+          "id": "S22"
         },
         {
-          "title": "Beauty Squad loyalty program and email sign-up",
-          "what": "The Beauty Squad page promotes 10 points per $1, redeemable for free products and gift cards. It also carries an email sign-up for early access and exclusives, a holiday Mystery Box promotion and a free full-size product with $35+ purchase.",
+          "title": "Beauty Squad loyalty: points, tiers and sampling perks",
+          "what": "The current Beauty Squad page offers 10 points per $1 across three point tiers, with perks including free shipping and product samples. The page also carries a holiday Mystery Box promotion banner.",
           "date": "undated",
-          "url": "https://www.elfcosmetics.com/pages/elf-beauty-squad",
-          "quote": "Earn points toward free products, gift cards and more when you join Beauty Squad.",
+          "url": "https://www.elfcosmetics.com/pages/e.l.f.-beauty-squad",
+          "quote": "Unlock premium perks as you go, from free shipping on all orders to trying out new product samples we send your way.",
+          "engine": "claude",
           "status": "verified",
-          "id": "S14"
+          "id": "S17"
+        },
+        {
+          "title": "Marketing spend weighted to second half; Brazil 'Fofoca' campaign",
+          "what": "On its fiscal Q2 2027 call, e.l.f. Beauty (parent) said marketing and digital investment was 21% of net sales, below expectations, and kept the full-year view at the higher end of 23-25%, with more spend in the second half. It also cited the e.l.f. Fofoca campaign supporting the Brazil launch.",
+          "date": "2026-11-04",
+          "url": "https://www.webull.com/news/15867864753740800",
+          "quote": "we continue to expect marketing and digital investment at the higher end of our 23% to 25% of net sales range",
+          "engine": "claude",
+          "status": "verified",
+          "id": "S6"
         }
       ],
-      "skeptic_reason": "Glossy confirms the five-day schedule and the entertainment push, and the TwitchCon record gives the GRWM stream a specific hook. Native Amazon cart shopping already meets the product-shopping need, so the pitch should lead with Beauty Squad sign-up and polls.",
+      "skeptic_reason": "The January 2027 multi-scent lineup is confirmed on e.l.f.'s own page, and a code per destination scent fits that lineup specifically. January packaging is probably already printed, so pitch inserts, samples and displays; the page does not mention sampling or QR codes.",
       "findings": [
         {
           "kind": "other",
-          "claim": "Shopping without leaving the stream is already available natively on Twitch.",
-          "url": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/",
-          "quote": "Twitch users can add a featured product to their Amazon cart or buy it without leaving the stream.",
-          "status": "verified"
-        },
-        {
-          "kind": "other",
-          "claim": "The TwitchCon event used QR codes for record certificates, which is a live-event use rather than a stream overlay.",
-          "url": "https://www.netinfluencer.com/e-l-f-cosmetics-breaks-guinness-world-record-with-733-person-get-ready-with-me-at-twitchcon/",
-          "quote": "Every person in the room received a QR code to claim an individual record certificate, according to Kish.",
+          "claim": "The wider e.l.f. POP line with more scents is still upcoming, due January 2027.",
+          "url": "https://www.elfbeauty.com/articles/e-l-f-expands-into-fragrance-and-body-care-categories-with-launch-of-e-l-f-pop-debuting-limited-edition-holiday-spicy-bundt-nice-collection-inspired-by-tromso-norway",
+          "quote": "The comprehensive e.l.f. POP lineup, featuring additional destination scents, will be released in January 2027.",
           "status": "verified"
         }
       ],
       "verdict": "keep",
       "timing": 4,
-      "fit": 3,
+      "fit": 4,
       "impact": 3,
       "window_end": "unknown",
       "relationship": "no Flowcode relationship confirmed",
       "breakdown": {
         "timing": 16.0,
-        "fit": 15.0,
+        "fit": 20.0,
         "impact": 12.0,
         "evidence": 15.0,
         "recency": 10.0,
         "window": 5.0
       },
-      "score": 73,
-      "verified": true
+      "score": 78,
+      "verified": true,
+      "email_subject": "A code per scent for e.l.f. POP in January",
+      "email_body": "Hi [Name],\n\nI saw that the full e.l.f. POP lineup, with more destination scents, is due in January. Since each scent has its own destination, each could have its own code and mobile page.\n\nJanuary packaging is probably already printed, so I'd look at inserts, samples or displays, if those are part of your plan. Each code could open the destination story, a scent-finder quiz, a buy link and a Beauty Squad sign-up, with a product sample offer if you approve one. You could compare scans and sign-ups by scent, and change where a code points after it's printed.\n\nCould we take 15 minutes to see which January pieces are still open?\n\nBest,\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. With more e.l.f. POP scents due in January, a code per scent on inserts, samples or displays could show you scans and sign-ups by scent. Open to a 15-minute call on what's not yet printed?",
+      "linkedin": "Hi [Name], I'm with Flowcode. With more e.l.f. POP destination scents due in January, I have an idea: a code per scent on inserts, samples or displays, so you can compare scans and Beauty Squad sign-ups by scent. Open to a 15-minute chat?"
     },
     {
-      "title": "Put a scent story on e.l.f. POP packaging from January",
-      "happening": "e.l.f. entered fragrance and body care with e.l.f. POP. The holiday collection launched on TikTok Shop US on October 4, then e.l.f. sites and Amazon. A full lineup with additional destination scents is due in January 2027, and illustrator Esra R\u00f8ise's visuals run across the line.",
-      "why_flowcode": "The collection sells through TikTok Shop and Amazon as well as e.l.f.'s own sites. A code in the box gives e.l.f. a direct path to buyers who purchased elsewhere. The codes can be styled to suit the illustrated design.",
-      "idea": "Create a branded code for each destination scent, on an insert card first and on pack at the next print run. Each opens a mobile page on that destination, its artwork and other scents to try, plus Beauty Squad sign-up. Scan data would show which scents draw the most interest.",
-      "team": "e.l.f. POP Brand / Packaging / CRM",
-      "pod": "Retail & CPG",
-      "next_step": "Contact the e.l.f. POP brand or packaging lead to ask whether January artwork is locked. Offer an insert-card pilot for one scent, with a mock code and landing page built around the line's illustrated style.",
-      "email_subject": "A scan for each e.l.f. POP destination scent",
-      "email_body": "Hi [Name],\n\nI'm [Your name] from Flowcode. With the full e.l.f. POP lineup and more destination scents due in January, I had an idea for giving each scent its own story.\n\nEach one would get a branded code, styled to suit Esra R\u00f8ise's visuals. It would open a mobile page with the destination, its artwork, other scents to try and Beauty Squad sign-up. Scan data would show which scents draw the most interest.\n\nFirst-run packaging is probably locked, so an insert card is the realistic start, with on-pack codes considered for the next print run. I know receipt scan already gives Beauty Squad one route to people who buy at outside retailers. A code in the box would add a direct path for buyers from TikTok Shop and Amazon.\n\nCould we take 20 minutes to see whether an insert card is feasible?\n\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. For e.l.f. POP's January scents: an insert card with a code per destination, opening its story, artwork and Beauty Squad sign-up. Could we talk for 20 minutes about whether inserts are feasible?",
-      "linkedin": "Hi [Name], I'm with Flowcode. Idea for e.l.f. POP's January lineup: an insert-card code for each destination scent, opening its story, artwork and Beauty Squad sign-up. Could we take 20 minutes to see if inserts are feasible? [Your name]",
-      "id": "I2",
+      "title": "One fan sign-up program across e.l.f.'s women's sports calendar",
+      "happening": "e.l.f. is due to be beauty sponsor of the Wonder Women VIII wrestling tournament in Missouri in December, with more NWSL, PWHL and Billie Jean King Cup work to follow. It ran the Glow For Glory contest around the November NWSL championship and sponsors Tottenham Hotspur Women for 2026-27.",
+      "why_flowcode": "The sponsorships span several sports and venues. Distinct codes for each property feeding one reporting view would let e.l.f. compare scans and opt-ins across sponsorships.",
+      "idea": "Build one reusable fan page skinned for each property, reached by codes on signage, samples and giveaways. Pilot at Wonder Women VIII with a product-sample entry form, then adapt it for PWHL, Billie Jean King Cup and Spurs Women. Use age screening and consent suitable for young fans before any data capture.",
+      "team": "e.l.f. sports partnerships/sponsorship marketing",
+      "pod": "Sports",
+      "next_step": "Ask the e.l.f. sports partnerships lead for the exact Wonder Women VIII date and on-site footprint. Propose one code and one entry page as the pilot, then request the PWHL and Billie Jean King Cup activation calendar.",
+      "id": "I4",
       "sources": [
         {
-          "title": "e.l.f. POP: full fragrance and body care line due January 2027",
-          "what": "e.l.f. entered fragrance and body care with e.l.f. POP. The limited-edition holiday collection launched on TikTok Shop US on October 4, 2026, then e.l.f. sites and Amazon. Illustrator Esra R\u00f8ise's visuals run across the product line. A full lineup with more scents follows.",
-          "date": "2026-10-05 (full lineup January 2027)",
-          "url": "https://www.elfbeauty.com/articles/e-l-f-expands-into-fragrance-and-body-care-categories-with-launch-of-e-l-f-pop-debuting-limited-edition-holiday-spicy-bundt-nice-collection-inspired-by-tromso-norway",
-          "quote": "The comprehensive e.l.f. POP lineup, featuring additional destination scents, will be released in January 2027.",
+          "title": "Wrestling sponsorship and more women's sports work",
+          "what": "After its state fair activations (agencies: The Bait Shoppe and eGen), e.l.f. is due to sponsor the Wonder Women VIII wrestling tournament in Missouri, with more NWSL, PWHL and Billie Jean King Cup work to follow.",
+          "date": "2026-12 (upcoming; article dated 2026-11-12)",
+          "url": "https://www.eventmarketer.com/article/elf-beauty-state-fairs-strategy",
+          "quote": "e.l.f. will return to Missouri in December as the beauty sponsor of the Wonder Women VIII Tournament wrestling competition.",
+          "engine": "tavily",
           "status": "verified",
-          "id": "S7"
+          "id": "S21"
         },
         {
-          "title": "Beauty Squad loyalty program and email sign-up",
-          "what": "The Beauty Squad page promotes 10 points per $1, redeemable for free products and gift cards. It also carries an email sign-up for early access and exclusives, a holiday Mystery Box promotion and a free full-size product with $35+ purchase.",
-          "date": "undated",
-          "url": "https://www.elfcosmetics.com/pages/elf-beauty-squad",
-          "quote": "Earn points toward free products, gift cards and more when you join Beauty Squad.",
+          "title": "Glow For Glory contest and NWSL Championship Fan Fest",
+          "what": "e.l.f. ran its Glow For Glory youth contest with the NWSL (1,200+ entries; five finalists carrying the match ball from New York to Washington, D.C.) around the Nov 21 championship, with Fan Fest activities streamed on its Twitch channel.",
+          "date": "2026-11-17",
+          "url": "https://www.elfbeauty.com/articles/e-l-f-brands-expands-impact-through-glow-for-glory-contest-with-the-national-women-s-soccer-league-nwsl-",
+          "quote": "Finalists are selected to attend the NWSL Championship and compete to be crowned the Glow For Glory winner.",
+          "engine": "claude",
           "status": "verified",
+          "id": "S13"
+        },
+        {
+          "title": "Second season sponsoring Tottenham Hotspur Women",
+          "what": "e.l.f. continues its Tottenham Hotspur Women sponsorship for a second year, with experiences, creative content and community programs planned through the 2026-27 season.",
+          "date": "2026-10-13",
+          "url": "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/10-13-2026-203028619",
+          "quote": "e.l.f. sponsors Tottenham Hotspur Women for 2026-2027 season.",
+          "engine": "claude",
+          "status": "unchecked",
           "id": "S14"
         }
       ],
-      "skeptic_reason": "The e.l.f. release supports the January 2027 destination-scent lineup and sales through TikTok Shop and Amazon, and the scent-by-scent concept is specific to POP. First-run packaging is probably locked, so inserts are the realistic start; receipt scan already gives Beauty Squad one route to outside-retailer buyers.",
+      "skeptic_reason": "A named e.l.f. event is imminent and the several sports properties make cross-sponsorship reporting specific to this brand; Event Marketer says e.l.f. measures its state fair program partly by loyalty sign-ups. The Wonder Women VIII pilot is very tight (a search result puts it on December 11-12), and e.l.f.'s known QR use was at a state fair, a different placement.",
       "findings": [
         {
           "kind": "other",
-          "claim": "The full POP lineup with additional scents is still ahead.",
-          "url": "https://www.elfbeauty.com/articles/e-l-f-expands-into-fragrance-and-body-care-categories-with-launch-of-e-l-f-pop-debuting-limited-edition-holiday-spicy-bundt-nice-collection-inspired-by-tromso-norway",
-          "quote": "The comprehensive e.l.f. POP lineup, featuring additional destination scents, will be released in January 2027.",
+          "claim": "The Wonder Women VIII sponsorship is due in December.",
+          "url": "https://www.eventmarketer.com/article/elf-beauty-state-fairs-strategy",
+          "quote": "e.l.f. will return to Missouri in December as the beauty sponsor of the Wonder Women VIII Tournament wrestling competition",
           "status": "verified"
         },
         {
           "kind": "other",
-          "claim": "Beauty Squad already reaches buyers at other retailers through receipt scanning.",
-          "url": "https://www.elfcosmetics.com/pages/elf-beauty-squad",
-          "quote": "Shopping e.l.f. at your favorite retailer? Learn how to earn points with receipt scan here.",
+          "claim": "e.l.f. already used QR codes on state fair gondolas, a different placement from the sports sponsorships.",
+          "url": "https://www.eventmarketer.com/article/elf-beauty-state-fairs-strategy",
+          "quote": "In Minnesota, the company also wrapped a series of gondolas on the fair's famous Skyride in lip balm branding and QR codes.",
           "status": "verified"
         }
       ],
@@ -140,61 +154,74 @@
         "fit": 20.0,
         "impact": 12.0,
         "evidence": 15.0,
-        "recency": 7.0,
+        "recency": 10.0,
         "window": 5.0
       },
-      "score": 71,
-      "verified": true
+      "score": 74,
+      "verified": true,
+      "email_subject": "One fan sign-up page across e.l.f.'s women's sports",
+      "email_body": "Hi [Name],\n\ne.l.f.'s women's sports work spans Wonder Women VIII, NWSL, PWHL, Billie Jean King Cup and Tottenham Hotspur Women. A separate code for each, feeding one reporting view, would let you compare scans and opt-ins across sponsorships.\n\nThe idea is one reusable fan page, skinned for each property and reached from signage, samples or giveaways. It could include a product-sample entry form, with age screening and consent suitable for young fans before any data is captured.\n\nWonder Women VIII would be a natural pilot, but I know December is very tight. If it's too late, we could start with the next property on your calendar.\n\nCould we take 15 minutes to pick the right first event?\n\nBest,\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. One fan sign-up page with a code per sport could let e.l.f. compare opt-ins across its women's sports sponsorships. Wonder Women VIII is tight, so a later event may fit better. Open to 15 minutes to pick one?",
+      "linkedin": "Hi [Name], I'm with Flowcode. Idea for e.l.f.'s women's sports work: one fan page, a code per property, and one view of scans and opt-ins, with age screening built in. Wonder Women VIII may be too soon. Open to 15 minutes to pick a first event?"
     },
     {
-      "title": "Make the Best Buy and Target TV-section takeover scannable",
-      "happening": "e.l.f.'s 'Made to Stand Out' holiday campaign is taking over the TV sections of Best Buy and Target stores through the holiday gift-giving season. The Beauty Squad page also carries an email sign-up, a holiday Mystery Box promotion and a free full-size product with $35+ purchase.",
-      "why_flowcode": "A shopper standing in a TV aisle is away from the beauty shelf. A branded code on screen gives them somewhere to go from the spot. Separate codes by retailer would let e.l.f. compare scans at Best Buy and Target and capture first-party data from people who opt in.",
-      "idea": "Add a Flowcode end frame to the 60-second spot where it runs in store, with one code for Best Buy and one for Target. Each opens a mobile page with holiday gift picks and Beauty Squad sign-up. Because the codes are dynamic, the destination can change after the holidays without new creative.",
-      "team": "e.l.f. Brand Marketing / Retail Marketing",
+      "title": "Shoppable gift finder on the Best Buy and Target TV walls",
+      "happening": "The 'e.l.f. Made to Stand Out' holiday film extends to a takeover of TV sections in Best Buy and Target stores through the gift-giving season. SHADOW led concept, script development and casting. e.l.f.'s Black Friday page also prompted Beauty Squad and email sign-ups.",
+      "why_flowcode": "Shoppers see the film while standing in a store TV section, with a phone as the natural way to act on it. Separate codes by retailer would show e.l.f. which placement drives scans and sign-ups.",
+      "idea": "Add a branded on-screen code to the in-store film loop, with separate Best Buy and Target versions. Open a short gift finder: the Target version points to Target's e.l.f. range if e.l.f. confirms the products, the Best Buy version to elfcosmetics.com, and both offer Beauty Squad sign-up. If the loop is locked, use this as the plan for the next in-store film.",
+      "team": "e.l.f. integrated/shopper marketing, with SHADOW for creative",
       "pod": "Retail & CPG",
-      "next_step": "This week, visit one Best Buy and one Target to photograph the TV section and check for an existing code. Then send brand marketing a mock end frame and two-retailer scan plan, and ask whether the in-store file can still be swapped this season.",
-      "email_subject": "A scan for the Best Buy and Target TV sections",
-      "email_body": "Hi [Name],\n\nI'm [Your name] from Flowcode. I saw that Made to Stand Out is taking over the TV sections at Best Buy and Target through the gift season. A shopper in that aisle is away from the beauty shelf, so a code on screen would give them somewhere to go.\n\nThe idea is one branded code for Best Buy and one for Target. Each opens a mobile page with holiday gift picks and Beauty Squad sign-up. You could compare scans by retailer and collect first-party data from people who opt in.\n\nI don't know whether the 60-second spot itself plays in store, and little of the season is left to add an end frame. If it's too late this year, the same setup could be planned for a future in-store screen campaign.\n\nCould you tell me whether the in-store creative can still be changed this season?\n\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. Idea for e.l.f.'s Best Buy and Target TV-section takeover: a code per retailer, opening gift picks and Beauty Squad sign-up. I know time is short. Can the in-store creative still be changed this season?",
-      "linkedin": "Hi [Name], I'm with Flowcode. For e.l.f.'s TV-section takeover, separate on-screen codes at Best Buy and Target could open gift picks and Beauty Squad sign-up. I know time is short. Can the in-store creative still change this season? [Your name]",
-      "id": "I1",
+      "next_step": "Today, ask the e.l.f. integrated marketing lead whether the store loop can still be edited and who controls the files. Offer a ready-to-place code overlay, and bring in the Agency Development pod if SHADOW controls the edit.",
+      "id": "I2",
       "sources": [
         {
-          "title": "First holiday campaign: 'e.l.f. Made to Stand Out'",
-          "what": "A 60-second holiday spot debuted on e.l.f. digital and social platforms. e.l.f. is also taking over the TV sections of Best Buy and Target stores through the holiday gift-giving season.",
+          "title": "Holiday campaign takes over TV aisles at Best Buy and Target",
+          "what": "The 'e.l.f. Made to Stand Out' holiday campaign extends in-store, taking over the TV sections of Best Buy and Target stores through the gift-giving season.",
           "date": "2026-11-02",
-          "url": "https://finance.yahoo.com/media-advertising/articles/e-l-f-made-stand-050100437.html",
+          "url": "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/11-02-2026-050110403",
+          "quote": "into the shopping aisle in a takeover of the TV sections of Best Buy and Target stores throughout the holiday gift-giving season",
+          "engine": "claude",
+          "status": "unchecked",
+          "id": "S7"
+        },
+        {
+          "title": "First holiday campaign: 'e.l.f. Made to Stand Out'",
+          "what": "Handmade stop-motion 60-second holiday film running on e.l.f. digital and social platforms, extended by a takeover of TV sections in Best Buy and Target stores through the gift-giving season.",
+          "date": "2026-11-02",
+          "url": "https://www.elfbeauty.com/articles/-e-l-f-made-to-stand-out-e-l-f-creates-handcrafted-holiday-campaign-to-celebrate-self-expression-individuality-and-inclusivity",
           "quote": "The 60-second \"e.l.f. Made to Stand Out\" spot debuts November 2, 2026, across e.l.f. digital and social platforms.",
+          "engine": "claude",
           "status": "verified",
           "id": "S1"
         },
         {
-          "title": "Holiday campaign takes over TV sections at Best Buy and Target",
-          "what": "The 'e.l.f. Made to Stand Out' holiday campaign moves from digital and social into physical stores, taking over the TV sections of Best Buy and Target.",
+          "title": "Holiday film by SHADOW with retail TV takeover",
+          "what": "SHADOW led concept, script development and casting for the 'Made to Stand Out' holiday spot. It also takes over TV sections in Best Buy and Target stores during the gifting season.",
           "date": "2026-11-02",
-          "url": "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/11-02-2026-050110403",
-          "quote": "a takeover of the TV sections of Best Buy and Target stores throughout the holiday gift-giving season.",
+          "url": "https://www.adsoftheworld.com/campaigns/made-to-stand-out",
+          "quote": "The holiday magic will extend beyond the screen and into the shopping aisle in a takeover of the TV sections of Best Buy and Target stores",
+          "engine": "tavily",
           "status": "unchecked",
-          "id": "S8"
+          "id": "S24"
         },
         {
-          "title": "Beauty Squad loyalty program and email sign-up",
-          "what": "The Beauty Squad page promotes 10 points per $1, redeemable for free products and gift cards. It also carries an email sign-up for early access and exclusives, a holiday Mystery Box promotion and a free full-size product with $35+ purchase.",
-          "date": "undated",
-          "url": "https://www.elfcosmetics.com/pages/elf-beauty-squad",
-          "quote": "Earn points toward free products, gift cards and more when you join Beauty Squad.",
+          "title": "Black Friday 2026 drives loyalty and email sign-ups",
+          "what": "The Black Friday page (deals from Nov 16) prompts visitors to join the free Beauty Squad program and sign up by email for early access, and advertises free shipping for members.",
+          "date": "2026-11-16",
+          "url": "https://www.elfcosmetics.com/pages/black-friday-deals",
+          "quote": "Join Beauty Squad, our free loyalty program, and get the good stuff before everyone else:",
+          "engine": "claude",
           "status": "verified",
-          "id": "S14"
+          "id": "S18"
         }
       ],
-      "skeptic_reason": "The release confirms a Best Buy and Target TV-section takeover through the gift season, and I found no evidence of QR on those screens. It does not say the 60-second spot itself plays in store, and little of the season is left to add an end frame.",
+      "skeptic_reason": "The Best Buy and Target TV-section takeover is confirmed and runs through the gift-giving season, and I found no evidence either way on a code in the film. Only weeks remain and retailer-controlled loops are hard to edit, so it is mostly a plan for the next in-store film; e.l.f.'s Target in-store QR registration page (2023 campaign ID) shows precedent but not this placement.",
       "findings": [
         {
           "kind": "other",
-          "claim": "e.l.f. has a page titled Target Instore Beauty Squad Registration whose URL includes 'QR'. Its only QR text is the site's app-download prompt, so placement and current use are unconfirmed.",
-          "url": "https://www.elfcosmetics.com/pages/target-instore-QR-BSregistration",
-          "quote": "Scan the QR code with your iOS or Android smartphone to download the app",
+          "claim": "The takeover lasts through the holiday gift-giving season, so it is not over.",
+          "url": "https://www.elfbeauty.com/articles/-e-l-f-made-to-stand-out-e-l-f-creates-handcrafted-holiday-campaign-to-celebrate-self-expression-individuality-and-inclusivity",
+          "quote": "takeover of the TV sections of Best Buy and Target stores throughout the holiday gift-giving season",
           "status": "verified"
         }
       ],
@@ -209,155 +236,163 @@
         "fit": 20.0,
         "impact": 12.0,
         "evidence": 15.0,
-        "recency": 7.0,
-        "window": 5.0
-      },
-      "score": 67,
-      "verified": true
-    },
-    {
-      "title": "Connect Tottenham Hotspur Women fans with a matchday scan",
-      "happening": "e.l.f. Brands announced year two of its Tottenham Hotspur Women partnership in October, focused on keeping girls in sport. Around the November 21 NWSL Championship it also ran Fan Fest activities and the Glow For Glory contest, which drew over 1,200 entrants aged 13-18.",
-      "why_flowcode": "Codes on matchday signage and fan materials would give the partnership a measurable fan response, with scans separated by placement. Glow For Glory shows that e.l.f. already uses contests in women's soccer.",
-      "idea": "Pilot a matchday code on concourse signage, big screen and fan giveaways. It opens a page about keeping girls in the game, with a fan vote and an optional sign-up. Use a separate code for each placement. Because e.l.f.'s NWSL contest involved teens, keep the fan vote free of data capture and limit opt-in to adults.",
-      "team": "e.l.f. Brands Partnerships / Sports Marketing",
-      "pod": "Sports",
-      "next_step": "Contact the e.l.f. partnerships lead to learn which matchday assets the Tottenham Hotspur Women deal includes. Propose a one-match pilot with three placement codes, and agree age and privacy rules with their legal team first.",
-      "email_subject": "Matchday scan idea for Tottenham Hotspur Women",
-      "email_body": "Hi [Name],\n\nI'm [Your name] from Flowcode. Your Tottenham Hotspur Women partnership runs through the 2026/27 season with a focus on keeping girls in sport, and the club reported e.l.f. concourse stations at the October 24 derby. That looks like a natural setting for a small pilot.\n\nThe idea is separate codes for concourse signage, the big screen and fan giveaways. Each opens a page about keeping girls in the game, with a fan vote. You would see scans by placement.\n\nBecause younger fans may take part, we'd suggest keeping the vote free of data capture and offering the optional sign-up to adults only. That limits the data you collect, so the main measure would be fan response by placement.\n\nI haven't seen an upcoming activation named. Could we take 20 minutes to discuss whether a match this season would suit a pilot?\n\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. Idea for e.l.f. and Tottenham Hotspur Women: matchday codes by placement, opening a fan vote with no data capture and adult-only opt-in. Could we talk for 20 minutes about a pilot this season?",
-      "linkedin": "Hi [Name], I'm with Flowcode. Idea for e.l.f. and Tottenham Hotspur Women: matchday codes by placement, with a fan vote free of data capture and an adult-only opt-in. Open to 20 minutes on a pilot this season? [Your name]",
-      "id": "I5",
-      "sources": [
-        {
-          "title": "Second-year Tottenham Hotspur Women partnership",
-          "what": "e.l.f. Brands announced year two of its partnership with Tottenham Hotspur Women, focused on keeping girls in sport.",
-          "date": "2026-10-13",
-          "url": "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/10-13-2026-203028619",
-          "quote": "keeping girls in the game and opening doors from the locker room to the boardroom.",
-          "status": "unchecked",
-          "id": "S17"
-        },
-        {
-          "title": "NWSL Championship and Glow For Glory contest",
-          "what": "e.l.f. expanded its NWSL partnership around the November 21, 2026 Championship, with Fan Fest activities, a March to the Match procession and five finalists chosen from over 1,200 Glow For Glory entrants aged 13-18.",
-          "date": "2026-11-17",
-          "url": "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/11-17-2026-050129478",
-          "quote": "partnership with the NWSL celebrates the players, fans and communities shaping the future of soccer.",
-          "status": "unchecked",
-          "id": "S13"
-        }
-      ],
-      "skeptic_reason": "The partnership runs through the 2026/27 season and the club reported e.l.f. concourse stations at the October 24 derby, so a matchday pilot has a real setting. The NWSL contest is past context, no upcoming activation is named, and an adult-only opt-in limits the data value.",
-      "findings": [
-        {
-          "kind": "other",
-          "claim": "The club confirms renewal of the Spurs Women partnership with e.l.f. Brands.",
-          "url": "https://www.tottenhamhotspur.com/news/1177438/tottenham-hotspur-women-renews-partnership-with-elf-brands",
-          "quote": "Tottenham Hotspur Women is delighted to announce a renewal of our partnership with e.l.f. Brands",
-          "status": "verified"
-        },
-        {
-          "kind": "campaign_over",
-          "claim": "The Glow For Glory contest had already closed submissions and chosen finalists by November 17, so it is background only.",
-          "url": "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/11-17-2026-050129478",
-          "quote": "Following over 1,200 submissions from 13\u201318-year-old girls across the U.S., five finalists were selected.",
-          "status": "unchecked"
-        }
-      ],
-      "verdict": "keep",
-      "timing": 3,
-      "fit": 3,
-      "impact": 2,
-      "window_end": "unknown",
-      "relationship": "no Flowcode relationship confirmed",
-      "breakdown": {
-        "timing": 12.0,
-        "fit": 15.0,
-        "impact": 8.0,
-        "evidence": 0.0,
         "recency": 10.0,
         "window": 5.0
       },
-      "score": 50,
-      "verified": false
+      "score": 70,
+      "verified": true,
+      "email_subject": "A gift finder for e.l.f.'s next in-store film",
+      "email_body": "Hi [Name],\n\nThe \"e.l.f. Made to Stand Out\" takeover puts your film in front of shoppers in Best Buy and Target TV sections. A code on screen would give them a way to act on it from their phone.\n\nI'd suggest separate Best Buy and Target versions, each opening a short gift finder with Beauty Squad sign-up. Best Buy shoppers would go to elfcosmetics.com. Target shoppers could go to Target's e.l.f. range, if you confirm the products. You would see which retailer placement drives scans and sign-ups.\n\nWith only weeks left and retailer loops hard to edit, this is mostly a plan for your next in-store film. If a code is already part of the current one, I'd be glad to hear how it's set up.\n\nCould we take 15 minutes to talk through the next film?\n\nBest,\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. Saw e.l.f.'s film takeover at Best Buy and Target. For the next in-store film, an on-screen code per retailer could open a gift finder and show which placement drives sign-ups. Open to a 15-minute call?",
+      "linkedin": "Hi [Name], I'm with Flowcode. After e.l.f.'s Best Buy and Target TV takeover, an idea for the next in-store film: an on-screen code per retailer opening a gift finder, so you can compare scans and Beauty Squad sign-ups. Open to a 15-minute chat?"
     }
   ],
   "rejected": [
     {
-      "title": "Measure second-half TV and streaming spots by scan",
-      "happening": "e.l.f. Beauty said marketing spend timing is shifting into the second half of fiscal 2027, with full-year investment expected at the high end of its 23% to 25% of net sales range. In September, the 'Unglammy Valley' campaign for Soft Glam Satin Foundation ran across US TV commercials, streaming/OTT, YouTube and social.",
-      "why_flowcode": "On-screen codes would let e.l.f. compare response from TV, streaming and YouTube using the same measure, and change destinations while a campaign runs. That is useful when more of the year's spend is still to come.",
-      "idea": "In the next TV and streaming flight, use a distinct code for each channel on the same spot. Each opens a product page with a way to shop and an opt-in. Read scans by channel and creative during the flight to inform the next placement.",
-      "team": "e.l.f. Integrated Marketing / Media",
+      "title": "Hote.l.f. Miami: capture guests before doors close",
+      "happening": "e.l.f. Cosmetics, SKIN and Hair are taking over the Palm Tree Club & Hotel for Art Basel Miami, December 2-6, with product discovery and activations. It is under way today.",
+      "why_flowcode": "Three brands share one venue. A code for each product-discovery area could route guests to the right brand and show interest by area, and opt-ins would let e.l.f. follow up after the event.",
+      "idea": "For the closing days, offer codes on digital screens or simple signage at the Cosmetics, SKIN and Hair areas, each opening a brand page with product links and Beauty Squad sign-up. If it is too late on site, use Hote.l.f. as the model for a reusable check-in, sampling and follow-up kit for the next pop-up.",
+      "team": "e.l.f. experiential/brand activations",
       "pod": "Retail & CPG",
-      "next_step": "Find the integrated media lead and ask which second-half flights include TV or streaming. Bring a one-page test plan for one spot with separate TV, streaming and YouTube codes.",
+      "next_step": "Message the e.l.f. experiential lead today with one question: are codes already in use at Hote.l.f., and can any screen take one this weekend? Otherwise book a debrief for the week of December 7 on guest data capture.",
       "id": "I3",
       "sources": [
         {
-          "title": "Marketing spend shifting into second half of fiscal 2027",
-          "what": "On the Q2 FY27 earnings call, parent e.l.f. Beauty said marketing was 21% of net sales, below expectations because spending timing shifted. Spend moves into the second half, with full-year investment expected at the high end of its range.",
-          "date": "2026-11-04",
-          "url": "https://www.webull.com/news/15867864753740800",
-          "quote": "we continue to expect marketing and digital investment at the higher end of our 23% to 25% of net sales range",
+          "title": "Hote.l.f. takeover at Art Basel Miami",
+          "what": "e.l.f. Brands (Cosmetics, SKIN and Hair) takes over the Palm Tree Club & Hotel with product discovery and activations. It is under way as of 4 December.",
+          "date": "2026-12-02 to 2026-12-06",
+          "url": "https://cosmeticsbusiness.com/e-l-f-brands-to-open-hote-l-f-pop-up-with",
+          "quote": "Hote.l.f. will see the beauty brand take over the Palm Tree Club & Hotel for the 2026 edition of the art show",
+          "engine": "tavily",
           "status": "verified",
+          "id": "S20"
+        },
+        {
+          "title": "Beauty Squad loyalty: points, tiers and sampling perks",
+          "what": "The current Beauty Squad page offers 10 points per $1 across three point tiers, with perks including free shipping and product samples. The page also carries a holiday Mystery Box promotion banner.",
+          "date": "undated",
+          "url": "https://www.elfcosmetics.com/pages/e.l.f.-beauty-squad",
+          "quote": "Unlock premium perks as you go, from free shipping on all orders to trying out new product samples we send your way.",
+          "engine": "claude",
+          "status": "verified",
+          "id": "S17"
+        }
+      ],
+      "skeptic_reason": "The event is real and still open, but it ends December 6, two days from now, leaving no realistic time to sell, approve and install codes. What remains is a reusable check-in, sampling and follow-up kit for an unnamed next pop-up, which could be pitched to any brand.",
+      "findings": [],
+      "verdict": "reject"
+    },
+    {
+      "title": "Put a path to Target in the next e.l.f. Hair film",
+      "happening": "Tombras' 'What the h.e.l.f.?' haircare campaign added an astronaut spot after its Bigfoot debut, running on digital, social, YouTube and online video. e.l.f. Hair debuted with Target as exclusive US retail partner and six products.",
+      "why_flowcode": "The campaign is building a series of character films. A distinct code per film and placement would let e.l.f. compare response when online video is viewed on a large screen, where links are harder to tap.",
+      "idea": "Add a character-themed end-card code to big-screen online video versions: an astronaut helmet frame for this spot and a Bigfoot version for the debut. Each opens a page matching the viewer to one of the six products, then sends them to Target. Keep ordinary links for mobile placements.",
+      "team": "e.l.f. Hair brand marketing, with the Tombras account and creative team",
+      "pod": "Agency Development",
+      "next_step": "Send the Tombras e.l.f. account lead an Astronaut end-card mockup. Ask whether another installment is planned and whether any YouTube or online video is bought on TV screens.",
+      "id": "I5",
+      "sources": [
+        {
+          "title": "New 'What the h.e.l.f.?' haircare spot",
+          "what": "Latest installment of e.l.f.'s debut haircare campaign from Tombras, featuring an astronaut who refuses to wear a helmet, running on digital, social, YouTube and online video.",
+          "date": "2026-10",
+          "url": "https://www.adsoftheworld.com/campaigns/what-the-h-e-l-f-04922581-ba9e-482a-a29a-1773936fb892",
+          "quote": "The new spot launches this week across digital, social, YouTube and online video.",
+          "engine": "claude",
+          "status": "unchecked",
           "id": "S4"
         },
         {
-          "title": "'Unglammy Valley' campaign with US TV commercials and streaming",
-          "what": "Awareness campaign for Soft Glam Satin Foundation, running as a 360 push across US TV commercials, streaming/OTT, YouTube and social.",
-          "date": "2026-09-08",
-          "url": "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/09-08-2026-050110705",
-          "quote": "The campaign launches with a full 360 amplification across TVC in the US, streaming/OTT, YouTube and across social channels",
-          "status": "unchecked",
-          "id": "S6"
-        }
-      ],
-      "skeptic_reason": "A different code per channel on an unnamed 'next TV and streaming flight' could be pitched to any TV advertiser unchanged. The spend shift is parent-level, 'Unglammy Valley' launched in September, and neither source names an upcoming flight.",
-      "findings": [
-        {
-          "kind": "already_uses_qr",
-          "claim": "e.l.f. previously used a QR code in a Roku brand showcase following its Super Bowl campaign; this does not prove current use in spots.",
-          "url": "https://www.retailtouchpoints.com/features/exclusive-how-e-l-f-beauty-scored-big-after-the-super-bowl-with-roku/147514/",
-          "quote": "to a Brand Showcase featuring E.l.f. beauty products, with an option to visit the brand\u2019s website via a QR code.",
-          "status": "unchecked"
+          "title": "Tombras haircare campaign adds Astronaut film",
+          "what": "AdForum's Top 5 lists 'Astronaut', a digital film from The Tombras Group in the 'What the h.e.l.f.?' haircare campaign, following its debut Bigfoot film. The first broadcast date is paywalled; the date here is the AdForum list's.",
+          "date": "2026-11-18",
+          "url": "https://www.adforum.com/top5/beauty-and-health/109",
+          "quote": "In e.l.f. Cosmetics\u2019 latest haircare campaign from Tombras, an astronaut refuses to wear her helmet rather than hide her fabulous hair.",
+          "engine": "tavily",
+          "status": "verified",
+          "id": "S23"
         },
         {
+          "title": "e.l.f. Hair debuts with Target as exclusive US retail partner",
+          "what": "e.l.f. entered haircare with a six-product range, launching on TikTok Shop on June 16 and with Target on June 24, before reaching US Target stores on July 5, 2026.",
+          "date": "2026-06-15 (Target stores 2026-07-05)",
+          "url": "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/06-15-2026-210025445",
+          "quote": "Debuting with a curated assortment of six prestige-quality products, e.l.f. Hair marks e.l.f.'s newest category extension",
+          "engine": "claude",
+          "status": "unchecked",
+          "id": "S12"
+        }
+      ],
+      "skeptic_reason": "The sources show an astronaut spot launched in October on digital, social, YouTube and online video, but no big-screen buy and no announced next film, so the core premise is inferred. An end-card code also adds little where those placements can already carry tappable links.",
+      "findings": [
+        {
           "kind": "other",
-          "claim": "The source supports elevated parent-company marketing spend but not a specific upcoming TV flight.",
-          "url": "https://www.webull.com/news/15867864753740800",
-          "quote": "we continue to expect marketing and digital investment at the higher end of our 23% to 25% of net sales range",
-          "status": "verified"
+          "claim": "The spot's stated placements are online video and do not mention connected TV.",
+          "url": "https://www.adsoftheworld.com/campaigns/what-the-h-e-l-f-04922581-ba9e-482a-a29a-1773936fb892",
+          "quote": "The new spot launches this week across digital, social, YouTube and online video.",
+          "status": "unchecked"
         }
       ],
       "verdict": "reject"
     }
   ],
-  "generated": "2026-12-03T23:33+00:00",
+  "generated": "2026-12-04T00:27+00:00",
   "stats": {
-    "signals": 18,
-    "verified": 8,
+    "signals": 24,
+    "verified": 9,
     "rejected": 0,
-    "cost_usd_estimate": 1.56,
-    "seconds": 177
+    "tavily_signals": 6,
+    "tavily_verified": 3,
+    "cost_usd_estimate": 2.1,
+    "seconds": 174
   },
-  "new_since_last_run": [],
+  "new_since_last_run": [
+    "https://cosmeticsbusiness.com/e-l-f-brands-to-open-hote-l-f-pop-up-with",
+    "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/08-19-2026-050120287",
+    "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/10-09-2026-050120685",
+    "https://us.fashionnetwork.com/news/Elf-beauty-expands-into-fragrance-and-body-care,1873319.html",
+    "https://www.adforum.com/top5/beauty-and-health/109",
+    "https://www.adsoftheworld.com/campaigns/made-to-stand-out",
+    "https://www.adsoftheworld.com/campaigns/the-e-l-f-ing-magical-sisters",
+    "https://www.adsoftheworld.com/campaigns/what-the-h-e-l-f-04922581-ba9e-482a-a29a-1773936fb892",
+    "https://www.elfbeauty.com/articles/-e-l-f-made-to-stand-out-e-l-f-creates-handcrafted-holiday-campaign-to-celebrate-self-expression-individuality-and-inclusivity",
+    "https://www.elfbeauty.com/articles/e-l-f-brands-expands-impact-through-glow-for-glory-contest-with-the-national-women-s-soccer-league-nwsl-",
+    "https://www.elfcosmetics.com/pages/black-friday-deals",
+    "https://www.elfcosmetics.com/pages/e.l.f.-beauty-squad",
+    "https://www.eventmarketer.com/article/elf-beauty-state-fairs-strategy",
+    "https://www.instagram.com/p/DehLVR5DSGo"
+  ],
   "seen_urls": [
+    "https://cosmeticsbusiness.com/e-l-f-brands-to-open-hote-l-f-pop-up-with",
     "https://finance.yahoo.com/media-advertising/articles/e-l-f-made-stand-050100437.html",
     "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/06-15-2026-210025445",
     "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/08-03-2026-180015540",
+    "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/08-19-2026-050120287",
     "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/09-08-2026-050110705",
     "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/09-15-2026-133028040",
     "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/10-08-2026-164122563",
+    "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/10-09-2026-050120685",
     "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/10-13-2026-203028619",
     "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/10-20-2026-050119048",
     "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/11-02-2026-050110403",
     "https://investor.elfbeauty.com/stock-and-financial/press-releases/landing-news/2026/11-17-2026-050129478",
+    "https://us.fashionnetwork.com/news/Elf-beauty-expands-into-fragrance-and-body-care,1873319.html",
+    "https://www.adforum.com/top5/beauty-and-health/109",
+    "https://www.adsoftheworld.com/campaigns/made-to-stand-out",
+    "https://www.adsoftheworld.com/campaigns/the-e-l-f-ing-magical-sisters",
+    "https://www.adsoftheworld.com/campaigns/what-the-h-e-l-f-04922581-ba9e-482a-a29a-1773936fb892",
+    "https://www.elfbeauty.com/articles/-e-l-f-made-to-stand-out-e-l-f-creates-handcrafted-holiday-campaign-to-celebrate-self-expression-individuality-and-inclusivity",
+    "https://www.elfbeauty.com/articles/e-l-f-brands-expands-impact-through-glow-for-glory-contest-with-the-national-women-s-soccer-league-nwsl-",
     "https://www.elfbeauty.com/articles/e-l-f-cosmetics-conjures-up-the-e-l-f-ing-magical-sisters-a-spooky-season-campaign-highlighting-soft-glam-cream-blush-bronzer-sticks",
     "https://www.elfbeauty.com/articles/e-l-f-expands-into-fragrance-and-body-care-categories-with-launch-of-e-l-f-pop-debuting-limited-edition-holiday-spicy-bundt-nice-collection-inspired-by-tromso-norway",
     "https://www.elfcosmetics.com/blogs/the-elf-word/makeup-advent-calendars",
+    "https://www.elfcosmetics.com/pages/black-friday-deals",
+    "https://www.elfcosmetics.com/pages/e.l.f.-beauty-squad",
     "https://www.elfcosmetics.com/pages/elf-beauty-squad",
+    "https://www.eventmarketer.com/article/elf-beauty-state-fairs-strategy",
     "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/",
+    "https://www.instagram.com/p/DehLVR5DSGo",
     "https://www.netinfluencer.com/e-l-f-cosmetics-breaks-guinness-world-record-with-733-person-get-ready-with-me-at-twitchcon/",
     "https://www.webull.com/news/15867864753740800"
   ]
