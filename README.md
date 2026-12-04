@@ -56,6 +56,10 @@ top 5, and compare against simple baselines such as newest-first. Then refit wei
 - One run at a time, JSON files, job status in memory. Uses the Claude CLI for build speed; production would call the API.
 - Tavily vs Claude search, same prompt and quote check, campaigns lane, two companies (one run each): Claude 9 of 12
   quotes verified, 12 dated, $0.61; Tavily 7 of 11, 8 dated, $1.03, faster. For Delta, 5 of Tavily's 6 signals were new.
+- Tavily is now an optional fourth researcher (`USE_TAVILY=1`, needs the Tavily connector and a `DENY_TOOLS` block list
+  of your other connectors). If it fails, the run continues without it. One full Delta run with it: 24 sources, 22
+  verified, 4 of 6 Tavily quotes verified, 3 of 4 kept ideas cite a Tavily source, $2.26, 212 seconds. The saved samples
+  and the cost figures above were made without it; expect roughly 50% more per company with it on.
 
 ## Running it for thousands of companies
 - **Cost:** the six samples were estimated at $1.17 to $1.78 each (average about $1.50, six runs), so roughly $1,500
