@@ -44,6 +44,15 @@ def work(job, company):
     finally:
         BUSY.release()
 
+def work_people(job, company, o):
+    try:
+        JOBS[job].update(done=True, people=agent.find_people(company, o))
+    except Exception as e:
+        print("people search failed:", type(e).__name__)
+        JOBS[job].update(done=True, error="Search failed. Please try again.")
+    finally:
+        BUSY.release()
+
 class Handler(BaseHTTPRequestHandler):
     timeout = 30
 
@@ -75,12 +84,16 @@ class Handler(BaseHTTPRequestHandler):
         self.send({"error": "Not found"}, 404)
 
     def do_POST(self):
-        if self.path != "/api/run" or self.headers.get("Content-Type") != "application/json":
+        if self.path not in ("/api/run", "/api/people") or self.headers.get("Content-Type") != "application/json":
             return self.send({"error": "Not found"}, 404)
         try:
             body = json.loads(self.rfile.read(min(int(self.headers.get("Content-Length", 0)), 2000)))
             company = str(body["company"]).strip()
-        except (ValueError, KeyError, TypeError):
+            idea = None
+            if self.path == "/api/people":  # company is the report slug here
+                report = json.loads((agent.OUT / (re.sub(r"[^a-z0-9-]", "", company) + ".json")).read_text())
+                company, idea = report["company"], next(o for o in report["opportunities"] if o["title"] == body["title"])
+        except (ValueError, KeyError, TypeError, OSError, StopIteration):
             return self.send({"error": "Bad request"}, 400)
         if CODE and not hmac.compare_digest(str(body.get("code", "")).encode(), CODE.encode()):
             with LOGIN:  # one wrong guess per second, across all visitors
@@ -90,14 +103,17 @@ class Handler(BaseHTTPRequestHandler):
             return self.send({"error": "Enter a company"}, 400)
         if not BUSY.acquire(blocking=False):
             return self.send({"error": "Another research run is in progress"}, 429)
-        today = datetime.date.today().isoformat()
-        if RUNS.get(today, 0) >= DAILY_CAP:
+        today = datetime.date.today().isoformat() + (" people" if idea else "")
+        if RUNS.get(today, 0) >= DAILY_CAP * (3 if idea else 1):
             BUSY.release()
             return self.send({"error": "Daily research limit reached"}, 429)
         RUNS[today] = RUNS.get(today, 0) + 1
         job = uuid.uuid4().hex[:12]
         JOBS[job] = {"step": "Starting", "done": False}
-        threading.Thread(target=work, args=(job, company), daemon=True).start()
+        if idea:
+            threading.Thread(target=work_people, args=(job, company, idea), daemon=True).start()
+        else:
+            threading.Thread(target=work, args=(job, company), daemon=True).start()
         self.send({"job": job})
 
 if __name__ == "__main__":
