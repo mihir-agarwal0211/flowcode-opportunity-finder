@@ -74,7 +74,7 @@ footer{border-top:1.5px solid var(--line);padding:20px 0 40px;font-size:15px;col
 <div class="wrap">
 <div class="work"><section class="side"><div class="head"><h2>Work these first</h2><div class="tools"><label>Pod <select id="pod"><option value="">All</option></select></label><a class="btn" href="/feed.csv" download="work-these-first.csv">Download CSV</a></div></div>
 <ol id="feed"></ol><div id="saved"></div></section><main id="out" tabindex="-1"></main></div>
-<footer>Nothing is sent automatically. Emails appear only if published on a public page. Drafts open in your own apps. A verified quote means the text is on the page, so check sources before acting.</footer></div>
+<footer>Nothing is sent automatically. Emails come from a public page, Apollo or Hunter, and show which. Drafts open in your own apps. A verified quote means the text is on the page, so check sources before acting.</footer></div>
 <script>
 const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';
 const MAX={timing:20,fit:25,impact:20,evidence:15,recency:10,window:10};
@@ -127,7 +127,10 @@ function people(slug,title,dr){const box=el('div','',{className:'ppl'}),b=el('bu
     if(d.error)return end(d.error);if(!d.people){localStorage.removeItem(key);return end('')}had=true;b.textContent='Search again';end(d.people.length?'Check each role is still current before writing.':'No named person found on a public page.');
     box.querySelector('ul')?.remove();const ul=el('ul');for(const p of d.people){const li=el('li'),ok=p.status==='verified',use=el('button','Use in drafts',{type:'button',className:'btn'});
       li.append(el('b',p.name),el('span',p.role),el('small',p.why),el('a','Source ('+p.date+')',{href:web(p.url),target:'_blank',rel:'noopener'}),el('span',ok?'✓ name and quote on page':'? check manually',{className:ok?'y':'q'}),
-        p.email?el('a',p.email,{href:'mailto:'+p.email}):el('small','No work email published'),use);
+        use);const got=q=>{p.email=q.email;li.insertBefore(el('a',q.email,{href:'mailto:'+q.email}),use);li.insertBefore(el('small',`From ${q.by}: ${q.sure}${q.title?'. Listed title: '+q.title:''}`),use);if(dr.dataset.person===p.name)dr.dataset.to=p.email};
+      if(p.email)li.insertBefore(el('a',p.email,{href:'mailto:'+p.email}),use);else if(p.lookup)got(p.lookup);else{const f=el('button','Find email (Apollo)',{type:'button',className:'btn'}),n=el('small','No work email published');li.insertBefore(n,use);li.insertBefore(f,use);
+        f.onclick=async()=>{f.disabled=true;n.textContent='Looking up.';try{const q=await (await fetch('/api/email',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:slug,title,name:p.name,code:$('code').value})})).json();
+          if(q.email){n.remove();f.remove();got(q)}else{n.textContent=q.error||'Not found. '+(q.note||'');f.disabled=false}}catch{n.textContent='Could not reach the server.';f.disabled=false}}}
       use.onclick=()=>{const who=dr.dataset.person?.split(' ')[0]||'[Name]',first=p.name.split(' ')[0];for(const t of dr.querySelectorAll('textarea'))t.value=t.value.split(who).join(first);
         dr.dataset.person=p.name;dr.dataset.to=p.email;use.textContent='Added to drafts'};ul.append(li)}box.append(ul)};b.onclick=()=>go(false);if(localStorage.getItem(key)){if($('code').value)go(true);else m.textContent='Enter the access code and press the button to see your earlier search.'}return box}
 

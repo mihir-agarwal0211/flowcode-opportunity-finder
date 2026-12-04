@@ -40,7 +40,7 @@ REVIEW = obj(reviews={"type": "array", "items": obj(
         claim=S, url=S, quote=S)})})
 
 PEOPLE = obj(people={"type": "array", "items": obj(
-    name=S, role=S, why=S, date=S, url=S, quote=S, email=S, email_url=S)})
+    name=S, role=S, employer=S, why=S, date=S, url=S, quote=S, email=S, email_url=S)})
 
 def claude(prompt, schema, model, web=False):
     """One headless Claude Code call. Web tools only; no shell, files, plugins or MCP."""
@@ -170,7 +170,7 @@ def find_people(company, o):
     data, _ = claude(
         f"Today is {datetime.date.today()}. Find up to 3 people at {company} (or the agency or partner named below) whose "
         "published job makes them a likely owner of this initiative. Use at most 8 searches on public professional pages: "
-        "press releases, company and news pages, speaker pages. For each: full name, role as published, why they fit in "
+        "press releases, company and news pages, speaker pages. For each: full name, role as published, employer name only, why they fit in "
         "one sentence, date of the page (or 'undated'), the page URL, and an 8-30 word quote copied exactly from that "
         "page that contains their full name. Give email only if that work address is printed on a public page you "
         "opened, with that page as email_url; otherwise leave both empty. Never guess or construct an address from a "
@@ -192,6 +192,42 @@ def find_people(company, o):
         p["email"] = mail if ok else ""
         out.append(p)
     return out
+
+# Keys are removed from the environment so the Claude subprocesses never inherit them.
+APOLLO_KEY, HUNTER_KEY = os.environ.pop("APOLLO_API_KEY", ""), os.environ.pop("HUNTER_API_KEY", "")
+
+def api(url, headers, body=None):
+    req = urllib.request.Request(url, data=json.dumps(body).encode() if body else None, headers={
+        "Content-Type": "application/json", "Accept": "application/json", "User-Agent": "opportunity-finder", **headers})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read())
+
+def find_email(name, employer):
+    """Apollo, then Hunter. Returns the address, who supplied it and how sure they are. Never builds one itself."""
+    first, last, notes = name.split()[0], name.split()[-1], []
+    if APOLLO_KEY:
+        try:
+            p = api("https://api.apollo.io/api/v1/people/match", {"X-Api-Key": APOLLO_KEY},
+                    {"name": name, "organization_name": employer}).get("person") or {}
+            org = norm((p.get("organization") or {}).get("name") or "")
+            same = norm(p.get("name") or "") == norm(name) and org and (org in norm(employer) or norm(employer) in org)
+            mail = p.get("email") or ""
+            if same and "@" in mail and "not_unlocked" not in mail:
+                return {"email": mail, "by": "Apollo", "sure": str(p.get("email_status") or "unknown"), "title": p.get("title") or ""}
+            notes.append("Apollo: no matching person with an email")
+        except Exception as e:
+            notes.append(f"Apollo: {getattr(e, 'code', type(e).__name__)}")
+    if HUNTER_KEY:
+        try:
+            d = api("https://api.hunter.io/v2/email-finder?" + urllib.parse.urlencode(
+                {"company": employer, "first_name": first, "last_name": last}), {"Authorization": "Bearer " + HUNTER_KEY}).get("data") or {}
+            if d.get("email"):
+                status = (d.get("verification") or {}).get("status") or "unverified"
+                return {"email": d["email"], "by": "Hunter", "sure": f"{status}, score {d.get('score')}", "title": d.get("position") or ""}
+            notes.append("Hunter: none found")
+        except Exception as e:
+            notes.append(f"Hunter: {getattr(e, 'code', type(e).__name__)}")
+    return {"email": "", "note": "; ".join(notes) or "No email service connected"}
 
 def parse_date(text):
     m = re.search(r"(\d{4})-(\d{2})(?:-(\d{2}))?", text or "")

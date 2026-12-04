@@ -9,6 +9,7 @@ JOBS, BUSY = {}, threading.Lock()
 DAILY_CAP = int(os.getenv("DAILY_CAP", "10"))  # runs per day, so a leaked code cannot drain the plan
 RUNS, LOGIN = {}, threading.Lock()
 PRIVATE = agent.ROOT / "private"  # git-ignored: named people found on request, readable only with the access code
+EMAIL = threading.Lock()
 FINDING = {}  # (slug, title) -> job id, so a page refresh can rejoin a search
 
 def people_cache(key=None, people=None):
@@ -101,13 +102,13 @@ class Handler(BaseHTTPRequestHandler):
         self.send({"error": "Not found"}, 404)
 
     def do_POST(self):
-        if self.path not in ("/api/run", "/api/people") or self.headers.get("Content-Type") != "application/json":
+        if self.path not in ("/api/run", "/api/people", "/api/email") or self.headers.get("Content-Type") != "application/json":
             return self.send({"error": "Not found"}, 404)
         try:
             body = json.loads(self.rfile.read(min(int(self.headers.get("Content-Length", 0)), 2000)))
             company = str(body["company"]).strip()
             idea = None
-            if self.path == "/api/people":  # company is the report slug here
+            if self.path != "/api/run":  # company is the report slug here
                 report = json.loads((agent.OUT / (re.sub(r"[^a-z0-9-]", "", company) + ".json")).read_text())
                 key = report["slug"] + "|" + str(body["title"])
                 company, idea = report["company"], next(o for o in report["opportunities"] if o["title"] == body["title"])
@@ -119,6 +120,23 @@ class Handler(BaseHTTPRequestHandler):
             return self.send({"error": "Wrong access code"}, 403)
         if not company:
             return self.send({"error": "Enter a company"}, 400)
+        if self.path == "/api/email":  # only for a person this app already found; saved so a click is paid for once
+            with EMAIL:
+                people = people_cache().get(key) or []
+                p = next((x for x in people if x["name"] == body.get("name")), None)
+                if not p:
+                    return self.send({"error": "Find the person first"}, 400)
+                if "lookup" not in p:
+                    day = datetime.date.today().isoformat() + " email"
+                    if RUNS.get(day, 0) >= 20:
+                        return self.send({"error": "Daily email lookup limit reached"}, 429)
+                    RUNS[day] = RUNS.get(day, 0) + 1
+                    found = agent.find_email(p["name"], p.get("employer") or company)
+                    if not found["email"]:
+                        return self.send(found)
+                    p["lookup"] = found
+                    people_cache(key, people)
+                return self.send(p["lookup"])
         if idea:
             if key in FINDING:
                 return self.send({"job": FINDING[key]})
