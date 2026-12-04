@@ -26,7 +26,7 @@ After new research, `python3 build_site.py` refreshes the website files in `docs
 
 ## How it works
 1. **Research:** three parallel agents (campaigns; products and retail; events and partnerships), plus an optional
-   Tavily agent, return dated signals, each with a URL and an exact quote.
+   Tavily agent (below), return dated signals, each with a URL and an exact quote.
 2. **Verify:** plain code fetches each page and looks for the quote. Missing from a readable page: dropped.
    Page blocked: kept, labelled "unchecked".
 3. **Ideas:** a model with no web access may use only those signals, and assigns a sales pod.
@@ -38,6 +38,23 @@ After new research, `python3 build_site.py` refreshes the website files in `docs
 
 In the Delta run the skeptic found Flowcode pages showing Delta already works with Flowcode, so those ideas were
 relabelled as expansion. It rejected 11 of 30 ideas across the six samples, all run with Tavily on. Verdicts vary between runs: Sephora had 0 of 5 rejected in one run and 2 of 5 in the next two.
+
+### Tavily: a second search engine (optional, on in the live app)
+A fourth researcher runs alongside the other three and looks for what ordinary news misses: casting calls, agency news,
+trade press, regional launches. Its signals go through the same quote check. If it fails, the run continues without it.
+Set `USE_TAVILY=1` with the Tavily connector in Claude Code, and list your other connectors in `DENY_TOOLS`; without that
+block list it does not run. Only Tavily's search and extract tools are allowed.
+
+### Find the right person and their email (live app, access code)
+1. **Person:** for one idea, an agent searches public professional pages for up to three likely owners. Code drops anyone
+   whose quote does not contain their name, or is missing from a readable page. Unreadable pages say "check manually".
+2. **Email:** shown if code finds that exact address on a public page. Otherwise a button asks Apollo (`APOLLO_API_KEY`)
+   and accepts a result only if name and company match, then Hunter if `HUNTER_API_KEY` is set. The live app runs Apollo
+   only. The provider and its confidence are shown.
+3. **Use in drafts:** fills in the name and recipient. A person presses send.
+
+People and emails stay in a git-ignored private file on the server, behind the access code. Daily limits: 10 research
+runs, 30 people searches, 20 email lookups. Keys stay on the server and are not passed to the Claude calls.
 
 ## Ranking
 Out of 100: timing 20, fit 25, impact 20, evidence 15, recency 10, window 10. The breakdown is shown per idea.
@@ -55,16 +72,11 @@ top 5, and compare against simple baselines such as newest-first. Then refit wei
 - One run at a time, JSON files, job status in memory. Uses the Claude CLI for build speed; production would call the API.
 - Tavily vs Claude search, same prompt and quote check, campaigns lane, two companies (one run each): Claude 9 of 12
   quotes verified, 12 dated, $0.61; Tavily 7 of 11, 8 dated, $1.03, faster. For Delta, 5 of Tavily's 6 signals were new.
-- "Find the right person" (live app, access code) looks for named people on public pages for one idea. A name is shown
-  only with a quote containing it; an email only if code finds that exact address on a public page.
-  Results are kept in a git-ignored private file on the server, shown only with the access code, never in this repo.
-  If no address is published, a button asks Apollo, then Hunter (`APOLLO_API_KEY`, `HUNTER_API_KEY`, 20 a day; the live app runs Apollo only). Hunter may
-  infer addresses, so its confidence is shown. Roles can be out of date, so check.
+- Found people can have changed jobs, and a match does not prove they own the project. Apollo and Hunter results can be
+  wrong, so confidence is shown and a rep checks first.
 - Two companies with similar names can be confused, and reports are saved by name. Entering the website helps; next is a
   confirm-the-company step and saving by website.
-- Tavily is an optional fourth researcher (`USE_TAVILY=1`, needs the Tavily connector and a `DENY_TOOLS` block list
-  of your other connectors). If it fails, the run continues without it. One full Delta run with it: 24 sources, 22
-  verified, 4 of 6 Tavily quotes verified, 3 of 4 kept ideas cite a Tavily source, $2.26, 212 seconds.
+- One full Delta run with Tavily on: 24 sources, 22 verified, 4 of 6 Tavily quotes verified, $2.26, 212 seconds.
 
 ## Running it for thousands of companies
 - **Cost:** the six samples were estimated at $2.01 to $2.49 each (average about $2.18, six runs, Tavily on; earlier runs without it averaged about $1.50), so roughly $2,200
