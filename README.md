@@ -49,7 +49,7 @@ top 5, and compare against simple baselines such as newest-first. Then refit wei
 - A matched quote proves the text is on the page, not that the summary or idea is right.
 - Not finding a QR code or a Flowcode relationship is not proof there is none. A CRM lookup should replace that check.
 - Pods come from a public hiring post; account rules are unknown to me.
-- Bot-blocking sites come back "unchecked" (10 of 18 signals in the e.l.f. run).
+- Bot-blocking sites come back "unchecked" (15 of 24 signals in the e.l.f. run).
 - Outreach is not auto-sent: no verified contacts, consent or opt-out handling yet. Next step is approve-and-send after
   a rep edits. Automated LinkedIn messages risk account restrictions.
 - One run at a time, JSON files, job status in memory. Uses the Claude CLI for build speed; production would call the API.
