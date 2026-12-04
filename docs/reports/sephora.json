@@ -1,52 +1,36 @@
 {
   "company": "Sephora",
   "slug": "sephora",
-  "summary": "Five Sephora opportunities, most urgent first: the Toronto gifting suite (ends Dec 23) and the Liberty Village opening (Dec 11) need outreach now. The monthly TikTok Shop drops and Olive Young are pitches into ongoing programs, and Sephora at M&S is a planning-stage pitch for spring 2027. Finished activity (the Savings Event, SEPHORiA London, The Grove stunt, the POV Beauty takeover) was not used as a lead. The GUT holiday credit (S2) is unchecked and the Dec 4 member sale (S13) rests on a third-party blog, so neither is relied on.",
+  "summary": "Sephora's strongest openings for Flowcode are its 100-location M&S rollout (the best forward-looking one, with search coverage pointing to spring 2027), the US Olive Young K-beauty assortment, the TV and streaming holiday work from Gut New York, SEPHORiA events, and the Rouge friend-sharing perk. The 2026 Savings Event, SEPHORiA London and SEPHORiA Shanghai are over, so those ideas target future editions. The M&S press release (S7) and the Gut New York item (S2) are marked unchecked; confirm both before outreach.",
   "opportunities": [
     {
-      "title": "Adviser-to-online handoff for Sephora at M&S",
-      "happening": "Sephora at M&S launches in selected UK M&S stores and on M&S.com from spring 2027, with specialist advisers in the shop-in-shops and an aim of around 100 sites over time.",
-      "why_flowcode": "The launch spans staffed shop-in-shops and M&S.com. Codes assigned per site and adviser station can link a consultation to an online page and give both partners shared scan reporting as sites are added.",
-      "idea": "Give each adviser station a co-branded code that opens a page where the shopper saves recommended products, opts in for follow-up and continues to M&S.com. Use launch-site codes on local signage for opening sign-ups, from one template both brands approve and extend to each new site.",
-      "team": "Sephora UK partnership marketing with M&S beauty",
+      "title": "M&S shop-in-shops: one dynamic code per location",
+      "happening": "M&S and Sephora announced a partnership to bring Sephora to 100 UK high streets and retail parks. Search coverage puts the start in spring 2027. This signal is unchecked.",
+      "why_flowcode": "Dynamic codes let one fixture design serve every site while the destination changes by location or launch phase. Scan analytics would let Sephora compare sites, and landing pages could capture first-party data inside a partner's store.",
+      "idea": "Put a Sephora-branded code on M&S window and fixture signage, unique to each site. Before opening it leads to a 'tell me when my store opens' sign-up; on opening day the same code switches to that site's brand list and launch offer.",
+      "team": "Sephora UK retail marketing and partnership team",
       "pod": "Retail & CPG",
-      "next_step": "Contact the Sephora UK partnership marketing lead before the spring 2027 launch to ask who owns customer data in the shop-in-shops, then present a first-wave adviser-code pilot with site-level reporting.",
-      "id": "I5",
+      "next_step": "Open the M&S press release to confirm scope and timing, identify the Sephora UK lead on the partnership, and pitch a pre-opening pilot at the first wave of sites with a mocked-up window code.",
+      "id": "I1",
       "sources": [
         {
-          "title": "Sephora at M&S shop-in-shops",
-          "what": "Sephora will launch shop-in-shops with specialist advisers in M&S stores, plus an M&S.com offer, from spring 2027, with plans to reach 100 UK locations.",
-          "date": "2026-09-29 (launch spring 2027)",
-          "url": "https://www.theindustry.fashion/marks-spencer-expands-beauty-offer-with-new-sephora-partnership/",
-          "quote": "The shop-in-shop partnership will bring Sephora's prestige beauty offer to M&S stores",
-          "status": "verified",
-          "id": "S10"
-        },
-        {
-          "title": "Sephora at M&S partnership, launching spring 2027",
-          "what": "Sephora and Marks & Spencer announced a UK partnership on September 29, 2026, launching in selected M&S stores and online from spring 2027, with an aim of around 100 sites over time.",
+          "title": "Sephora shop-in-shops coming to 100 M&S locations",
+          "what": "M&S and Sephora announced a partnership to bring Sephora to 100 UK high streets and retail parks; search coverage puts the start in spring 2027.",
           "date": "2026-09-29",
-          "url": "https://www.cosmeticsbusiness.com/sephora-partners-with-marks-and-spencer-on-new-uk-beauty-destination",
-          "quote": "Sephora at M&S will launch into selected M&S stores across the UK and on the supermarket\u2019s website from spring 2027",
-          "status": "verified",
-          "id": "S14"
+          "url": "https://corporate.marksandspencer.com/newsroom/press-releases/ms-and-sephora-partner-bring-new-beauty-destination-high-streets-across-uk",
+          "quote": "M&S will bring Sephora to 100 high streets and retail parks across the UK.",
+          "status": "unchecked",
+          "id": "S7"
         }
       ],
-      "skeptic_reason": "The spring 2027 launch, in-store specialist teams and roughly 100-site aim are supported, leaving planning time, and M&S.com's broader range gives the adviser handoff a real purpose. Adviser-station codes are a familiar tactic and two brands must agree on data ownership, so fit is good rather than exceptional.",
+      "skeptic_reason": "M&S's own release confirms 100 locations and a spring 2027 start in selected stores, so pre-opening codes are still ahead of schedule and the per-site switch fits the phased rollout. Caveats: M&S controls the windows and may own the customer data, and I found no evidence either way on QR plans.",
       "findings": [
         {
           "kind": "other",
-          "claim": "Online range is broader than stores, supporting the adviser-to-online handoff.",
-          "url": "https://www.cosmeticsbusiness.com/sephora-partners-with-marks-and-spencer-on-new-uk-beauty-destination",
-          "quote": "the UK supermarket's website will offer a broader online range with home delivery",
-          "status": "verified"
-        },
-        {
-          "kind": "other",
-          "claim": "The launch has not happened yet; it starts spring 2027.",
-          "url": "https://www.cosmeticsbusiness.com/sephora-partners-with-marks-and-spencer-on-new-uk-beauty-destination",
-          "quote": "Sephora at M&S will launch into selected M&S stores across the UK and on the supermarket's website from spring 2027",
-          "status": "verified"
+          "claim": "The shop-in-shops have not opened yet; the start is spring 2027 in selected stores and online.",
+          "url": "https://corporate.marksandspencer.com/newsroom/press-releases/ms-and-sephora-partner-bring-new-beauty-destination-high-streets-across-uk",
+          "quote": "in selected M&S stores and on M&S.com from spring 2027.",
+          "status": "unchecked"
         }
       ],
       "verdict": "keep",
@@ -59,225 +43,65 @@
         "timing": 16.0,
         "fit": 20.0,
         "impact": 16.0,
-        "evidence": 15.0,
+        "evidence": 0.0,
         "recency": 7.0,
         "window": 5.0
       },
-      "score": 79,
-      "verified": true,
-      "email_subject": "Adviser-to-online handoff for Sephora at M&S",
-      "email_body": "Hi [Name],\n\nI saw that Sephora at M&S launches in selected UK stores and on M&S.com from spring 2027, with specialist advisers and an aim of around 100 sites over time.\n\nOne idea while you are still planning: give each adviser station a co-branded Flowcode. After a consultation, the shopper scans to save the recommended products, opts in for follow-up and continues to M&S.com. Local signage at launch sites could carry its own code for opening sign-ups.\n\nAdviser codes are a familiar tactic. The useful part here is one template both brands approve and extend to new sites, with shared scan reporting by site and station. Data ownership between Sephora and M&S would need to be agreed first, so I would start there.\n\nCould we take 20 minutes to walk through a sample adviser-station flow?\n\nBest,\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. Idea for Sephora at M&S in spring 2027: a code at each adviser station so shoppers save recommended products and continue to M&S.com. Open to a 20-minute call to see a sample flow?",
-      "linkedin": "Hi [Name], with Sephora at M&S due from spring 2027, I have an idea: co-branded codes at adviser stations that let shoppers save recommendations and continue to M&S.com, with data ownership agreed up front. Open to a 20-minute call? [Your name], Flowcode"
+      "score": 64,
+      "verified": false,
+      "email_subject": "One code per M&S location",
+      "email_body": "Hi [Name],\n\nM&S's release says Sephora is coming to 100 of its locations, starting in selected stores in spring 2027. A phased rollout like that leaves time to build interest at each site before it opens.\n\nOne idea: a Sephora-branded Flowcode on window and fixture signage, unique to each site. Before opening, it leads to a \"tell me when my store opens\" sign-up. On opening day, the same code switches to that site's brand list and launch offer. The signage design stays the same, and scan analytics let you compare sites.\n\nM&S may control the windows and own the customer data, so both would need to be agreed with them first. You may also already have QR plans in place.\n\nCould we take 20 minutes to see whether this would work at one of the first sites?\n\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] from Flowcode. Idea for Sephora at M&S: one code per site that takes opening alerts, then switches to the brand list on launch day. Signage and data would need M&S's agreement. Open to a 20-minute call?",
+      "linkedin": "Hi [Name], I'm with Flowcode. For Sephora's M&S rollout: one code per site that collects opening-alert sign-ups, then switches to that site's brand list on launch day. M&S would need to agree on signage and data. Open to a 20-minute call? [Your name]"
     },
     {
-      "title": "Extended-aisle codes for the Liberty Village small-format opening",
-      "happening": "Sephora Canada opens a 2,000 sq ft store in Toronto's Liberty Village on Dec 11, its first small-format store in Ontario after one in Kitsilano, Vancouver. It carries a curated assortment for dense urban neighbourhoods.",
-      "why_flowcode": "A curated assortment means shoppers may want products that are not on the shelf. Shelf codes can route them to the wider range, and scan analytics by fixture and category would show what this neighbourhood looks for.",
-      "idea": "Place category codes on makeup, skin care, hair care and fragrance fixtures, each opening a mobile page of items not stocked in the store. Add a window code for opening-week neighbourhood sign-ups. Run the same set in Kitsilano to compare demand between the two small-format stores.",
-      "team": "Sephora Canada store development and omnichannel marketing",
+      "title": "Olive Young K-beauty: shelf codes by brand and store",
+      "happening": "Sephora announced 19 Olive Young-curated Korean beauty brands for more than 500 US stores from August 20, with a dedicated space at the Times Square flagship.",
+      "why_flowcode": "Shoppers may be meeting 19 curated brands together for the first time. Branded shelf codes can open mobile education pages, and scan analytics can show interest by brand and store.",
+      "idea": "Add a code to each brand's shelf display that opens a short mobile page with a routine builder and an opt-in to save the routine. Start at the Times Square space, then use separate codes across a group of other stores to compare scans by brand.",
+      "team": "Sephora US merchandising and in-store marketing",
       "pod": "Retail & CPG",
-      "next_step": "Before Dec 11, email the Sephora Canada omnichannel lead a one-page plan for four category codes plus a window code, and propose a post-opening pilot across Liberty Village and Kitsilano.",
+      "next_step": "Find the Sephora US lead for the Olive Young assortment and send a mocked-up shelf code and routine page for one brand, proposing a Times Square pilot.",
       "id": "I2",
       "sources": [
         {
-          "title": "Sephora Canada's first Ontario small-format store",
-          "what": "A 2,000 sq ft store opens in Toronto's Liberty Village on Dec. 11, following a small-format store in Kitsilano, Vancouver. It carries a curated assortment aimed at dense urban neighbourhoods.",
-          "date": "2026-12-02 (opens 2026-12-11)",
-          "url": "https://retail-insider.com/retail-insider/2026/12/sephora-canada-to-open-first-ontario-small-format-store-in-torontos-liberty-village/",
-          "quote": "a curated selection of beauty products across makeup, skin care, hair care and fragrance",
+          "title": "Olive Young K-beauty assortment enters US stores",
+          "what": "Announced August 4 with launch from August 20: an Olive Young-curated K-beauty assortment at Sephora US, including a dedicated space at the Times Square flagship.",
+          "date": "2026-08-04",
+          "url": "https://newsroom.sephora.com/?p=6301",
+          "quote": "The U.S. debut will launch with a dedicated OLIVE YOUNG K-beauty space at SEPHORA's Times Square flagship in New York City.",
           "status": "verified",
-          "id": "S7"
-        }
-      ],
-      "skeptic_reason": "The Dec 11 opening, 2,000 sq ft size and curated assortment are supported, and comparing unmet demand across two small-format stores is specific to Sephora Canada. Eight days is too short for opening-day fixtures, so pitch it as a post-opening pilot; the claim that shoppers want unstocked items is inference.",
-      "findings": [
-        {
-          "kind": "already_uses_qr",
-          "claim": "A partner brand, not Sephora itself, put QR codes on its displays in Sephora stores in 2020; the purpose was product education, so this does not show the need is already met.",
-          "url": "https://www.glossy.co/beauty/qr-codes-make-inroads-in-u-s-with-shift-to-contactless/",
-          "quote": "In December 2020, Supergoop added QR codes to displays of its new Daily Dose Vitamin C + SPF 40 sunscreen in Sephora stores.",
-          "status": "verified"
-        }
-      ],
-      "verdict": "keep",
-      "timing": 3,
-      "fit": 3,
-      "impact": 3,
-      "window_end": "unknown",
-      "relationship": "no Flowcode relationship confirmed",
-      "breakdown": {
-        "timing": 12.0,
-        "fit": 15.0,
-        "impact": 12.0,
-        "evidence": 7.5,
-        "recency": 10.0,
-        "window": 5.0
-      },
-      "score": 62,
-      "verified": true,
-      "email_subject": "Post-opening pilot idea for Liberty Village",
-      "email_body": "Hi [Name],\n\nI saw that Sephora Canada opens its 2,000 sq ft Liberty Village store on Dec 11, its first small-format store in Ontario after Kitsilano.\n\nWith opening day so close, I am suggesting a pilot for after the store has settled in. Category codes on the makeup, skin care, hair care and fragrance fixtures would each open a mobile page of items not stocked in the store. A window code could collect neighbourhood sign-ups.\n\nWe do not know yet how much shoppers will want items beyond the curated assortment. That is what the pilot would test: scans by fixture and category would give you a read on interest, and running the same set in Kitsilano would let you compare the two stores.\n\nWould you be open to a 20-minute call to scope a two-store pilot?\n\nBest,\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. Idea for after Liberty Village opens: category shelf codes linking to items not stocked in store, with the same set in Kitsilano to compare interest. Open to a 20-minute call to scope a pilot?",
-      "linkedin": "Hi [Name], an idea for after Liberty Village opens Dec 11: category shelf codes that link to items not stocked in store, run in Kitsilano too, to test and compare interest. Open to a 20-minute call to scope a pilot? [Your name], Flowcode"
-    },
-    {
-      "title": "Between-drop audience capture for Sephora Drop Shop",
-      "happening": "Sephora is piloting Drop Shop on TikTok Shop in the US from Sept 19, with exclusive monthly drops from partner brands and monthly livestreamed events.",
-      "why_flowcode": "The drops happen on TikTok Shop, so a page outside the platform gives Sephora a way to collect its own opt-ins ahead of each event. One dynamic code can be re-pointed for every monthly drop without reprinting.",
-      "idea": "Use a standing 'Next Drop' code on US store signage and in email. Before each event it opens a countdown page with SMS or email reminder opt-in, during the live it routes to the stream, and afterwards it opens sign-up for the next drop. Give each partner brand its own code to compare interest by brand and placement.",
-      "team": "Sephora US social commerce and CRM",
-      "pod": "Retail & CPG",
-      "next_step": "Ask the Sephora US social commerce lead for the January drop date and partner brand, then demo a three-state Next Drop page (before, live, after) built around that event.",
-      "id": "I3",
-      "sources": [
-        {
-          "title": "Monthly Sephora Drop Shop livestreams on TikTok Shop",
-          "what": "Sephora is piloting a US TikTok Shop format from September 19, with product drops sold first through its TikTok Shop and monthly livestreamed events.",
-          "date": "2026-09-19",
-          "url": "https://www.digitalcommerce360.com/2026/09/04/sephora-plans-exclusive-drops-for-tiktok-shop/",
-          "quote": "launching a new \u201cSephora Drop Shop\u201d experience that turns product launches into monthly livestreamed events",
-          "status": "verified",
-          "id": "S4"
+          "id": "S9"
         },
         {
-          "title": "Sephora Drop Shop on TikTok Shop",
-          "what": "Announced September 2, 2026, Sephora's debut on TikTok Shop is a US pilot from September 19 with exclusive monthly drops from partner brands.",
-          "date": "2026-09-19",
-          "url": "https://newsroom.sephora.com/sephora-launches-on-tiktok-shop-bringing-a-new-beauty-shopping-experience-to-u-s-customers-with-its-sephora-drop-shop/",
-          "quote": "and inspiring way to discover and shop a unique Sephora-curated selection of beauty products, directly through the platform.",
-          "status": "verified",
-          "id": "S18"
-        }
-      ],
-      "skeptic_reason": "The monthly US pilot is supported and no end date was found, and one re-pointable code suits the recurring format. It is a weak keep: no source I found confirms drops continuing in Nov or Dec, the pilot length is undisclosed, and store signage diverting shoppers to TikTok-first products may be a hard sell.",
-      "findings": [
-        {
-          "kind": "other",
-          "claim": "The pilot's length is undisclosed, so it is not shown to be over, nor confirmed to be continuing.",
-          "url": "https://ppc.land/sephora-brings-drop-shop-to-tiktok-shop-starting-september-19/",
-          "quote": "Sephora's announcement does not specify how long that pilot phase will run.",
-          "status": "verified"
-        }
-      ],
-      "verdict": "keep",
-      "timing": 2,
-      "fit": 3,
-      "impact": 3,
-      "window_end": "unknown",
-      "relationship": "no Flowcode relationship confirmed",
-      "breakdown": {
-        "timing": 8.0,
-        "fit": 15.0,
-        "impact": 12.0,
-        "evidence": 15.0,
-        "recency": 7.0,
-        "window": 5.0
-      },
-      "score": 62,
-      "verified": true,
-      "email_subject": "Reminder sign-ups between Drop Shop events",
-      "email_body": "Hi [Name],\n\nI saw that Sephora began piloting Drop Shop on TikTok Shop in the US on Sept 19, with exclusive monthly drops and livestreamed events. I do not know how long the pilot runs, so this applies only if more drops are planned.\n\nThe idea is a single \"Next Drop\" Flowcode. Before an event it opens a countdown page with SMS or email reminder opt-in. During the live it routes to the stream, and afterwards it opens sign-up for the next drop. The same code can be re-pointed each month without reprinting, and Sephora collects the opt-ins on its own page.\n\nStore signage that sends shoppers to TikTok may not be the right fit, so email could be the first test. If that works, each partner brand could have its own code to compare interest.\n\nIf more drops are planned, could we take 20 minutes to look at a one-drop test?\n\nBest,\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. If more Drop Shop events are planned, one re-pointable code could collect reminder opt-ins before each drop and route to the live, starting in email. Open to a 20-minute call on a one-drop test?",
-      "linkedin": "Hi [Name], if more Sephora Drop Shop events are planned, one re-pointable code could collect reminder opt-ins before each drop, then route to the live. Email could be the first test. Open to a 20-minute call? [Your name], Flowcode"
-    },
-    {
-      "title": "Scannable gift tags and embroidery queue for the CF Toronto Eaton Centre gifting suite",
-      "happening": "Sephora Canada's limited-time Holiday Gifting Suite at CF Toronto Eaton Centre runs Nov 26 to Dec 23, with its first holiday-branded lifestyle merchandise, live embroidery, and free gift wrapping on qualifying purchases of $125 or more.",
-      "why_flowcode": "Live embroidery and gift wrapping create two natural scan moments: one while the shopper waits, and one when the recipient opens the gift. Dynamic codes let the tag destination change after Dec 23, so wrapped gifts still lead somewhere useful.",
-      "idea": "Put a branded code at the embroidery station that opens a mobile page for choosing personalization and opting in to a ready alert. Add a code to each gift-wrap tag that opens a recipient page with a sender's note and an email opt-in. Report station and tag scans separately.",
-      "team": "Sephora Canada experiential and retail marketing",
-      "pod": "Retail & CPG",
-      "next_step": "This week, send the Sephora Canada retail marketing lead a mock-up of the wrap tag and embroidery-station page, and offer a tag-only pilot for the remaining days to Dec 23. If there is no time to print, ask for a call in January about using it at the next gifting suite.",
-      "id": "I1",
-      "sources": [
-        {
-          "title": "Holiday Gifting Suite at CF Toronto Eaton Centre",
-          "what": "Limited-time suite (Nov 26 to Dec 23) with Sephora Canada's first holiday-branded lifestyle merchandise, live embroidery, and free gift wrapping on qualifying purchases of $125 or more.",
-          "date": "2026-11-26",
-          "url": "https://www.cantechletter.com/newswires/sephora-canada-is-bringing-a-new-holiday-beauty-experience-to-cf-toronto-eaton-centre/",
-          "quote": "At the heart of the experience is Sephora Canada's first-ever holiday-branded lifestyle merchandise collection",
-          "status": "verified",
-          "id": "S8"
-        }
-      ],
-      "skeptic_reason": "The suite is live until Dec 23 and the source supports the dates, embroidery and wrapping, with no QR use mentioned in what I opened. Weak on timing and impact: one site, under three weeks left, at most two embroidered characters, and the source says nothing about waiting or queues, so the recipient tag is the stronger half.",
-      "findings": [
-        {
-          "kind": "other",
-          "claim": "The suite is still running but closes Dec 23.",
-          "url": "https://www.cantechletter.com/newswires/sephora-canada-is-bringing-a-new-holiday-beauty-experience-to-cf-toronto-eaton-centre/",
-          "quote": "The Sephora Holiday Gifting Suite will welcome visitors from Thursday, November 26 through Wednesday, December 23, 2026.",
-          "status": "verified"
-        },
-        {
-          "kind": "other",
-          "claim": "Not every personalization service runs for the suite's full hours, limiting station scans.",
-          "url": "https://www.cantechletter.com/newswires/sephora-canada-is-bringing-a-new-holiday-beauty-experience-to-cf-toronto-eaton-centre/",
-          "quote": "Please note that not all personalization services will operate for the full Gifting Suite hours.",
-          "status": "verified"
-        }
-      ],
-      "verdict": "keep",
-      "timing": 2,
-      "fit": 3,
-      "impact": 2,
-      "window_end": "2026-12-23",
-      "relationship": "no Flowcode relationship confirmed",
-      "breakdown": {
-        "timing": 8.0,
-        "fit": 15.0,
-        "impact": 8.0,
-        "evidence": 7.5,
-        "recency": 10.0,
-        "window": 10.0
-      },
-      "score": 58,
-      "verified": true,
-      "email_subject": "Gift tag code for the Eaton Centre gifting suite",
-      "email_body": "Hi [Name],\n\nI saw that Sephora Canada's Holiday Gifting Suite at CF Toronto Eaton Centre runs through Dec 23, with live embroidery and free gift wrapping on qualifying purchases of $125 or more.\n\nOne small idea: add a Flowcode to the gift-wrap tags. The recipient scans it to see a sender's note and can opt in to email. The code is dynamic, so the destination can change after Dec 23 and the tag still leads somewhere useful.\n\nWith one site and under three weeks left, I would keep this to a simple tag test. If embroidery customers have to wait, a station code with a ready alert could be an optional add-on, reported separately.\n\nCould we take 15 minutes this week to decide whether a tag test is practical before Dec 23?\n\nBest,\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. Idea for the Eaton Centre gifting suite: a code on gift-wrap tags that opens a sender's note and email opt-in, and can be re-pointed after Dec 23. Open to a 15-minute call this week on a small test?",
-      "linkedin": "Hi [Name], a small idea for the Eaton Centre gifting suite: a gift-wrap tag code that opens a sender's note and email opt-in, and can be re-pointed after Dec 23. Open to a 15-minute call this week on a test? [Your name], Flowcode"
-    },
-    {
-      "title": "Brand discovery guide for Olive Young K-beauty in stores",
-      "happening": "Sephora and CJ Olive Young announced the Aug 20 US launch of 19 curated K-beauty brands in more than 500 stores and online, including a dedicated Times Square space. The US is the first market of their global partnership.",
-      "why_flowcode": "Nineteen curated brands across more than 500 stores is a discovery and measurement challenge. Codes by brand and store would let both partners see which brands shoppers stop to explore, with one centrally managed set of destinations.",
-      "idea": "Put a fixture code on the Olive Young displays that opens a routine finder across the 19 brands, with an opt-in to save the routine. Use distinct codes in the Times Square space to compare its scans with the wider store footprint, and reuse the template in later partnership markets.",
-      "team": "Sephora US merchandising and Olive Young partnership marketing",
-      "pod": "Retail & CPG",
-      "next_step": "Request a meeting with the Sephora lead on the Olive Young partnership and bring a working routine-finder page, proposing a Times Square plus selected-stores test.",
-      "id": "I4",
-      "sources": [
-        {
-          "title": "Olive Young K-beauty partnership US debut",
-          "what": "Sephora and CJ Olive Young announced the US launch, from August 20, of 19 curated K-beauty brands in more than 500 stores and online, including a dedicated Times Square space; first market of their global partnership.",
-          "date": "2026-08-20",
+          "title": "Olive Young K-beauty partnership in the U.S.",
+          "what": "Sephora announced that 19 Olive Young-curated Korean beauty brands would launch in more than 500 U.S. Sephora stores beginning August 20, 2026.",
+          "date": "2026-08-04",
           "url": "https://newsroom.sephora.com/sephora-introduces-olive-young-curated-k-beauty-to-u-s-consumers-beginning-august-20/",
-          "quote": "Beginning August 20, an assortment of 19 OLIVE YOUNG-curated Korean beauty brands will launch",
+          "quote": "an assortment of 19 OLIVE YOUNG-curated Korean beauty brands will launch in more than 500 SEPHORA stores",
           "status": "verified",
           "id": "S17"
         }
       ],
-      "skeptic_reason": "The 19-brand, 500+ store launch and dedicated Times Square space are supported, with more markets planned and no end date found. However, displays are reported as grouped by skin concern rather than brand, so codes and reporting should be by concern; the routine finder overlaps that merchandising and the launch is over three months old.",
+      "skeptic_reason": "The assortment is in hundreds of US stores and reportedly refreshes twice a year, so it is not over. Rework it: Asiae reports the display is arranged by skin concern rather than brand, so use codes per concern; Olive Young's Singapore pop-up used QR codes, but that does not show US shelves have them.",
       "findings": [
         {
           "kind": "other",
-          "claim": "Products are grouped by skin concern, undercutting the brand-by-brand fixture premise.",
-          "url": "https://view.asiae.co.kr/en/article/2026082202512377463",
-          "quote": "Instead of arranging products by brand, they are grouped according to skin concerns and benefits",
-          "status": "verified"
-        },
-        {
-          "kind": "other",
-          "claim": "The partnership is ongoing, with expansion to further markets in 2027.",
+          "claim": "Supports the rollout to more than 500 stores.",
           "url": "https://newsroom.sephora.com/sephora-introduces-olive-young-curated-k-beauty-to-u-s-consumers-beginning-august-20/",
-          "quote": "and more later this year, with further expansion planned for the Middle East, the UK and Australia in 2027",
+          "quote": "will launch in more than 500 SEPHORA stores nationwide and on Sephora.com",
           "status": "verified"
         },
         {
           "kind": "already_uses_qr",
-          "claim": "A partner brand, not Sephora or Olive Young, used QR codes on its own Sephora displays in 2020; this is not evidence of codes on the Olive Young displays.",
+          "claim": "The October 2026 Olive Young pop-up linked to Sephora Singapore used QR for a survey; this is a different market and placement.",
+          "url": "https://thesmartlocal.com/?p=402625",
+          "quote": "Just scan the QR code on your activity pamphlet and complete a short survey.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "A brand, Supergoop, put QR codes on its displays in Sephora stores in 2020. The article says Flowcode created Supergoop's QR campaigns; this does not show Sephora is a customer.",
           "url": "https://www.glossy.co/beauty/qr-codes-make-inroads-in-u-s-with-shift-to-contactless/",
           "quote": "In December 2020, Supergoop added QR codes to displays of its new Daily Dose Vitamin C + SPF 40 sunscreen in Sephora stores.",
           "status": "verified"
@@ -286,51 +110,242 @@
       "verdict": "keep",
       "timing": 3,
       "fit": 3,
-      "impact": 4,
+      "impact": 3,
       "window_end": "unknown",
       "relationship": "no Flowcode relationship confirmed",
       "breakdown": {
         "timing": 12.0,
         "fit": 15.0,
-        "impact": 16.0,
-        "evidence": 7.5,
+        "impact": 12.0,
+        "evidence": 15.0,
         "recency": 3.0,
         "window": 5.0
       },
-      "score": 58,
+      "score": 62,
       "verified": true,
-      "email_subject": "Olive Young displays: codes by skin concern",
-      "email_body": "Hi [Name],\n\nI have been following the Sephora and Olive Young launch: 19 curated K-beauty brands in more than 500 US stores and online, plus a dedicated Times Square space.\n\nI understand the displays are grouped by skin concern. One way to build on that is a Flowcode for each concern, opening a short mobile guide to relevant products across the brands, with an opt-in to save a routine. It would extend the merchandising you already have.\n\nCodes by concern and store would show both partners where shoppers stop to explore. Separate codes in Times Square would let you compare it with the wider footprint. As the launch is already a few months in, I would start with a small group of stores, and the template could carry over to later markets.\n\nWould you be open to a 20-minute call to see a sample guide for one skin concern?\n\nBest,\n[Your name]\nFlowcode",
-      "sms": "Hi [Name], [Your name] from Flowcode. Idea for the Olive Young displays: a code per skin concern that opens a short product guide, with scans compared between Times Square and other stores. Open to a 20-minute call to see a sample?",
-      "linkedin": "Hi [Name], an idea for Sephora's Olive Young displays: a code per skin concern that opens a short guide and saves a routine, with Times Square scans reported separately. Open to a 20-minute call to see a sample? [Your name], Flowcode"
+      "email_subject": "Codes by skin concern for Olive Young",
+      "email_body": "Hi [Name],\n\nSephora's Olive Young assortment brought 19 Korean beauty brands to more than 500 US stores, and some shoppers may be seeing these brands together for the first time. Asiae reports the display is arranged by skin concern, so that could be a natural place to help them choose.\n\nOne idea: put a Flowcode on each skin-concern section. It opens a short mobile page with a routine builder across the brands and an opt-in to save the routine. You could start at Times Square, then use separate codes in a group of other stores to compare scans by concern and store. If the assortment refreshes, the pages can be updated without reprinting the codes.\n\nI don't know whether the US shelves already carry codes. If they do, the question is what those codes can tell you by concern and store.\n\nWould you be open to a 20-minute call about a Times Square test?\n\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] from Flowcode. Idea for the Olive Young display: a code per skin concern that opens a routine builder shoppers can save, with scans by store. Start at Times Square. Open to a 20-minute call?",
+      "linkedin": "Hi [Name], I'm with Flowcode. Idea for Sephora's Olive Young display: one code per skin concern, opening a routine builder shoppers can save. Scans would show interest by concern and store. Open to a 20-minute call about a Times Square test? [Your name]"
+    },
+    {
+      "title": "Post-campaign pitch: shoppable codes in TV and streaming holiday ads",
+      "happening": "The 'We All Sephora' campaign with Seth Rogen launched October 29 on TV, streaming and social in the US and Canada, with Rogen as a novice gift shopper. Gut New York is reported as the agency; separate coverage says it replaces TBWA\\Chiat\\Day LA.",
+      "why_flowcode": "An on-screen code gives a TV viewer a direct path to a mobile page, and unique codes can separate scans by channel and spot.",
+      "idea": "Extend the novice-gifter idea: an on-screen 'Help me shop like Seth' code opens a three-question gift finder with an option to save the list by email. Use separate codes for TV, streaming and any storefront takeover like the one at The Grove.",
+      "team": "Gut New York account and creative team, with Sephora US brand marketing",
+      "pod": "Agency Development",
+      "next_step": "Confirm Gut New York's role, then ask its Sephora account lead for a January campaign debrief. Bring a storyboard showing a code end-frame and gift finder for the next campaign brief.",
+      "id": "I3",
+      "sources": [
+        {
+          "title": "'We All Sephora' holiday campaign with Seth Rogen on TV, streaming and social",
+          "what": "Sephora's US and Canada holiday campaign stars Seth Rogen as a novice gift shopper and runs across TV, streaming and social. It was teased with a 'Sethphora' storefront takeover at The Grove in Los Angeles.",
+          "date": "2026-10-29",
+          "url": "https://lamag.com/beauty/sephoras-new-holiday-campaign-casts-unexpected-star-with-seth-rogen/",
+          "quote": "The campaign will roll out officially on Oct. 29 across television ads, streaming and social media.",
+          "status": "verified",
+          "id": "S1"
+        },
+        {
+          "title": "GUT New York takes on holiday creative",
+          "what": "Gut New York is the agency behind the holiday campaign. Separate DesignRush coverage, also opened, says it replaces TBWA\\Chiat\\Day LA, which handled Sephora's holiday ads from 2023 to 2025.",
+          "date": "2026-10-28",
+          "url": "https://www.retaildive.com/news/sephora-casts-seth-rogen-holiday-ads/873013/",
+          "quote": "Agency Gut New York is behind \"We All Sephora,\" which is running in the U.S. and Canada.",
+          "status": "unchecked",
+          "id": "S2"
+        }
+      ],
+      "skeptic_reason": "CHECK FIRST, objection not verified: The ads launched October 29 and the Grove takeover was a brief teaser, so new TV creative is not realistic about three weeks before Christmas; the idea itself concedes it is post-campaign, and no opened source shows the Rogen concept returning or gives an end date. Rogen's curated picks are already shoppable on Sephora's site and app, which partly covers the need.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "A curated shoppable gift list already exists on Sephora's site and app.",
+          "url": "https://lamag.com/beauty/sephoras-new-holiday-campaign-casts-unexpected-star-with-seth-rogen/",
+          "quote": "clients can shop for Seth\u2019s curated holiday picks on Sephora.com and the Sephora App.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "keep",
+      "timing": 1,
+      "fit": 3,
+      "impact": 3,
+      "window_end": "unknown",
+      "relationship": "no Flowcode relationship confirmed",
+      "breakdown": {
+        "timing": 4.0,
+        "fit": 15.0,
+        "impact": 12.0,
+        "evidence": 7.5,
+        "recency": 7.0,
+        "window": 5.0
+      },
+      "score": 50,
+      "verified": true,
+      "email_subject": "An idea for after 'We All Sephora'",
+      "email_body": "Hi [Name],\n\nSeth Rogen as a novice gift shopper in \"We All Sephora\" is a familiar problem: someone who wants to buy a good gift and doesn't know where to start. I know this season's ads are already running, so this is for future planning, not a change to current creative.\n\nRogen's picks are already shoppable on your site and app. What an on-screen Flowcode could add is a direct path from the spot itself: a scan opens a three-question gift finder, with an option to save the list by email. Separate codes for TV and streaming would let you tell scans apart by channel and spot.\n\nI haven't seen whether the Rogen concept will return, but the same approach could work with another gifting campaign.\n\nCould we set up 20 minutes in the new year, once the holiday season is behind you?\n\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] from Flowcode. For a future Sephora gifting campaign: an on-screen code to a 3-question gift finder, with separate codes for TV and streaming. Not for this season's ads. Open to 20 minutes in the new year?",
+      "linkedin": "Hi [Name], I'm with Flowcode. 'We All Sephora' prompted an idea for a future gifting campaign: on-screen codes to a 3-question gift finder, with scans split by TV and streaming. Not for this season's ads. Open to 20 minutes in the new year? [Your name]"
     }
   ],
-  "rejected": [],
-  "generated": "2026-12-03T23:56+00:00",
+  "rejected": [
+    {
+      "title": "SEPHORiA: booth-level codes for the next edition",
+      "happening": "Sephora scheduled its first UK SEPHORiA, a two-day ticketed festival at 180 Studios in London, for October 16\u201317 with more than 40 brands and workshops. SEPHORiA Shanghai ended October 25 with more than 4,000 visitors.",
+      "why_flowcode": "Event codes can connect individual booth and workshop visits to opt-in profiles and give brands scan reporting by booth.",
+      "idea": "Build a scan-to-collect beauty passport: each attendee scans at brand booths and workshops to build a saved shopping list, opting in on the first scan. After the event, booth codes redirect to each brand's shopping page, and participating brands receive their scan report.",
+      "team": "Sephora Europe events and brand partnerships",
+      "pod": "Retail & CPG",
+      "next_step": "Ask the SEPHORiA Europe events lead whether a next edition is planned and how booth engagement was tracked in London. Bring a passport demo using five sample booths.",
+      "id": "I4",
+      "sources": [
+        {
+          "title": "SEPHORiA experiential event comes to London",
+          "what": "Sephora scheduled the first London edition of its SEPHORiA beauty festival at 180 Studios, with more than 40 brands, workshops and product discovery.",
+          "date": "2026-10-16 to 2026-10-17",
+          "url": "https://londoncult.co.uk/en/forty-brands-future-ready-technology-and-rising-stars-the-sephoria-festival/",
+          "quote": "SEPHORiA Europe will take place in London for the first time on 16\u201317 October 2026",
+          "status": "verified",
+          "id": "S6"
+        },
+        {
+          "title": "SEPHORiA Shanghai festival",
+          "what": "Sephora held its 2026 SEPHORiA beauty festival at Zhangyuan in Shanghai, ending October 25, with more than 4,000 visitors.",
+          "date": "2026-10-27",
+          "url": "https://jingdaily.com/intels/2026-10/27/sephora-s-sephoria-festival-draws-4-000-in-shanghai",
+          "quote": "concluded its 2026 Sephoria beauty festival at Shanghai's Zhangyuan on October 25, attracting more than 4,000 visitors",
+          "status": "verified",
+          "id": "S15"
+        },
+        {
+          "title": "SEPHORiA London, first UK edition",
+          "what": "Sephora announced the first UK SEPHORiA, a two-day ticketed festival at 180 Studios in London, scheduled for October 2026.",
+          "date": "2026-06-25",
+          "url": "https://theindustry.beauty/sephoria-beauty-festival-london-uk-2026/",
+          "quote": "with a two-day ticketed event taking place at 180 Studios in London",
+          "status": "verified",
+          "id": "S16"
+        }
+      ],
+      "skeptic_reason": "Both cited festivals ended in October 2026 and my search found no announced 2027 edition, so there is no current event to pitch. A booth passport also suits any multi-brand festival, and Sephora already ran a scan-and-collect QR game at a 2022 Kohl's activation, though that was not SEPHORiA.",
+      "findings": [
+        {
+          "kind": "campaign_over",
+          "claim": "The London edition's dates have passed.",
+          "url": "https://londoncult.co.uk/en/forty-brands-future-ready-technology-and-rising-stars-the-sephoria-festival/",
+          "quote": "SEPHORiA Europe will take place in London for the first time on 16\u201317 October 2026",
+          "status": "verified"
+        },
+        {
+          "kind": "already_uses_qr",
+          "claim": "Sephora used QR-driven interactive product displays at a 2022 Kohl's activation, a comparable but different event.",
+          "url": "https://www.bizbash.com/event-tech/industry-innovators-2022-sephora",
+          "quote": "The outdoor maze featured different QR code-generated experiences that allowed attendees to interact with product displays",
+          "status": "verified"
+        }
+      ],
+      "verdict": "reject"
+    },
+    {
+      "title": "Rouge friend-sharing: personal scan-to-share passes",
+      "happening": "The Holiday Savings Event ran October 30 to November 9. New this year, Rouge members could share a one-time 20% discount with up to five friends.",
+      "why_flowcode": "Sharing between members and friends suits a scannable code, with a landing page that captures the invited friend's details and scan analytics on sharing.",
+      "idea": "For the next Savings Event, give each Rouge member a branded share code in email and on their phone. A friend scans it, lands on an invitation page, joins Beauty Insider and receives the discount, subject to Sephora's own one-time-code and eligibility controls.",
+      "team": "Sephora Beauty Insider loyalty and CRM",
+      "pod": "Retail & CPG",
+      "next_step": "Ask the Beauty Insider loyalty lead how friends received and redeemed this year's perk, and scope how share codes would connect to Sephora's promotion system before proposing a small Rouge test.",
+      "id": "I5",
+      "sources": [
+        {
+          "title": "Holiday Savings Event promotion alongside the TV campaign",
+          "what": "Sephora timed its Savings Event, with tiered Beauty Insider discounts, to start one day after the Seth Rogen commercial launched.",
+          "date": "2026-10-30 to 2026-11-09",
+          "url": "https://www.swaggermagazine.com/beauty-grooming/seth-rogen-stars-in-sephoras-new-holiday-commercial-as-its-biggest-savings-event-kicks-off/amp/",
+          "quote": "Sephora\u2019s Savings Event begins October 30 and runs through November 9, 2026",
+          "status": "verified",
+          "id": "S5"
+        },
+        {
+          "title": "Holiday Savings Event adds Rouge friend sharing",
+          "what": "The Beauty Insider tiered sale (10/15/20% off, ended November 9) added a loyalty referral perk: Rouge members could share a one-time 20% discount with up to five friends. The date given is the page's last-updated date.",
+          "date": "2026-11-03",
+          "url": "https://www.refinery29.com/en-us/sephora-holiday-savings-event-sale-products",
+          "quote": "new this year, Rouge members can share the love (aka the sale's top discount) with up to five friends",
+          "status": "verified",
+          "id": "S14"
+        }
+      ],
+      "skeptic_reason": "The event ended November 9, and no opened source says five-friend sharing will return at the next one. Sephora already gives friends a one-time coupon, and a code on the member's own phone or email adds little over a link; the sources do not explain how coupons are sent.",
+      "findings": [
+        {
+          "kind": "campaign_over",
+          "claim": "The Savings Event has ended.",
+          "url": "https://www.nbcnews.com/select/shopping/sephora-savings-event-fall-2026-rcna606554",
+          "quote": "The fall Sephora Savings Event begins on Friday, Oct. 30 and runs until Monday, Nov. 9.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "Sephora already had its own single-use friend coupon mechanic.",
+          "url": "https://www.refinery29.com/en-us/sephora-holiday-savings-event-sale-products",
+          "quote": "each of whom will receive a one-time-use coupon for 20% off.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "reject"
+    }
+  ],
+  "generated": "2026-12-04T00:11+00:00",
   "stats": {
     "signals": 18,
-    "verified": 16,
+    "verified": 14,
     "rejected": 1,
-    "cost_usd_estimate": 1.51,
-    "seconds": 186
+    "cost_usd_estimate": 1.78,
+    "seconds": 194
   },
-  "new_since_last_run": [],
+  "new_since_last_run": [
+    "https://beautymatter.com/articles/retail-watch-who-moved-where-in-september-2026",
+    "https://corporate.marksandspencer.com/newsroom/press-releases/ms-and-sephora-partner-bring-new-beauty-destination-high-streets-across-uk",
+    "https://fashionunited.uk/press/retail/sephora-opens-doors-to-first-uk-boutique-store-concept-on-londons-iconic-carnaby-street/2026072389401",
+    "https://jingdaily.com/intels/2026-10/27/sephora-s-sephoria-festival-draws-4-000-in-shanghai",
+    "https://lamag.com/beauty/sephoras-new-holiday-campaign-casts-unexpected-star-with-seth-rogen/",
+    "https://londoncult.co.uk/en/forty-brands-future-ready-technology-and-rising-stars-the-sephoria-festival/",
+    "https://newsroom.sephora.com/?p=6301",
+    "https://theindustry.beauty/sephoria-beauty-festival-london-uk-2026/",
+    "https://www.pblmagazine.co.uk/industry-news/f1sray81fg29cp0aii7p0lt8014533",
+    "https://www.refinery29.com/en-us/sephora-holiday-savings-event-sale-products",
+    "https://www.retaildive.com/news/sephora-casts-seth-rogen-holiday-ads/873013/",
+    "https://www.retaildive.com/news/sephora-pilot-tiktok-shop-experience/829420/"
+  ],
   "seen_urls": [
     "https://beauty-talk.club/posts/2330-sephora-collection-holiday-gift-sets",
     "https://beautydealsbff.com/coming-soon-sephora-20-off-gifts-for-all-event/",
+    "https://beautymatter.com/articles/retail-watch-who-moved-where-in-september-2026",
+    "https://corporate.marksandspencer.com/newsroom/press-releases/ms-and-sephora-partner-bring-new-beauty-destination-high-streets-across-uk",
     "https://cosmeticsbusiness.com/rhode-sephora-europe-launch-helps-e-l-f-beauty-sales-soar-q2",
     "https://cosmeticsbusiness.com/sephora-unveils-seth-rogen-as-2026-holiday-campaign-star",
+    "https://fashionunited.uk/press/retail/sephora-opens-doors-to-first-uk-boutique-store-concept-on-londons-iconic-carnaby-street/2026072389401",
+    "https://jingdaily.com/intels/2026-10/27/sephora-s-sephoria-festival-draws-4-000-in-shanghai",
+    "https://lamag.com/beauty/sephoras-new-holiday-campaign-casts-unexpected-star-with-seth-rogen/",
+    "https://londoncult.co.uk/en/forty-brands-future-ready-technology-and-rising-stars-the-sephoria-festival/",
     "https://news.designrush.com/sephora-seth-rogen-holiday-push-gut-new-york",
+    "https://newsroom.sephora.com/?p=6301",
     "https://newsroom.sephora.com/sephora-introduces-olive-young-curated-k-beauty-to-u-s-consumers-beginning-august-20/",
     "https://newsroom.sephora.com/sephora-launches-on-tiktok-shop-bringing-a-new-beauty-shopping-experience-to-u-s-customers-with-its-sephora-drop-shop/",
     "https://newsroom.sephora.com/sephora-partners-with-seth-rogen-to-celebrate-the-beauty-gifter-in-everyone-this-holiday-season/",
     "https://retail-insider.com/retail-insider/2026/12/sephora-canada-to-open-first-ontario-small-format-store-in-torontos-liberty-village/",
     "https://sites.weezevent.com/sephoria-london/",
     "https://theindustry.beauty/sephora-plans-10-new-uk-stores-as-retail-expansion-accelerates/",
+    "https://theindustry.beauty/sephoria-beauty-festival-london-uk-2026/",
     "https://www.bizbash.com/experiential-marketing/how-pov-beauty-turned-its-sephora-launch-into-an-86-day-experiential-campaign",
     "https://www.cantechletter.com/newswires/sephora-canada-is-bringing-a-new-holiday-beauty-experience-to-cf-toronto-eaton-centre/",
     "https://www.cosmeticsbusiness.com/sephora-partners-with-marks-and-spencer-on-new-uk-beauty-destination",
     "https://www.digitalcommerce360.com/2026/09/04/sephora-plans-exclusive-drops-for-tiktok-shop/",
+    "https://www.pblmagazine.co.uk/industry-news/f1sray81fg29cp0aii7p0lt8014533",
+    "https://www.refinery29.com/en-us/sephora-holiday-savings-event-sale-products",
+    "https://www.retaildive.com/news/sephora-casts-seth-rogen-holiday-ads/873013/",
+    "https://www.retaildive.com/news/sephora-pilot-tiktok-shop-experience/829420/",
     "https://www.swaggermagazine.com/beauty-grooming/seth-rogen-stars-in-sephoras-new-holiday-commercial-as-its-biggest-savings-event-kicks-off/amp/",
     "https://www.theindustry.fashion/marks-spencer-expands-beauty-offer-with-new-sephora-partnership/"
   ]

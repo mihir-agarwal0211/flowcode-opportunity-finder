@@ -61,6 +61,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.send((agent.ROOT / "static/index.html").read_bytes(), kind="text/html; charset=utf-8")
         if self.path == "/api/reports":
             return self.send(sorted(p.stem for p in (agent.OUT).glob("*.json")))
+        if self.path == "/api/version":  # changes when a report is added, replaced or removed
+            return self.send({p.stem: str(p.stat().st_mtime_ns) for p in agent.OUT.glob("*.json")})
         if self.path == "/api/feed":
             return self.send(feed())
         if self.path == "/feed.csv":

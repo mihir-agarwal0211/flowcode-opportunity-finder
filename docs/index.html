@@ -20,10 +20,16 @@ h1{font-size:clamp(42px,5.6vw,80px);line-height:.98;letter-spacing:-.03em;font-w
 .go{background:var(--cobalt);color:#fff;border:0;border-radius:40px;padding:16px 28px;font-weight:700;font-size:17px;cursor:pointer;text-decoration:none;display:inline-block;transition:transform .14s var(--out),background-color .2s}
 #f .go{grid-column:1/-1}.go:hover{background:#1546b8}.go:active,.btn:active,.send:active{transform:scale(.98)}.go:disabled{opacity:.6;cursor:default}
 #status{min-height:1.5em;margin:12px 0 0}#status.err{background:#fff;color:var(--warn);padding:8px 12px;border-radius:8px;display:inline-block}
-.code{margin:0}.mods{display:grid;gap:5px;grid-template-columns:repeat(15,1fr);max-width:500px;margin-left:auto;position:relative}
-.mods i{aspect-ratio:1;border-radius:3px;border:2px solid #8a8a8a}.mods i.v{background:#f5f5f5;border-color:#f5f5f5}.mods i.x{border-style:dashed;opacity:.7}.mods i{transition:opacity .25s}.mods.dim i{opacity:.22}.mods.dim i.me{opacity:1}.mods.dim i.me.v{background:#e3ff42;border-color:#e3ff42}
-.mods i{animation:print .4s var(--out) both;animation-delay:calc(var(--n)*9ms)}@keyframes print{from{opacity:0;transform:scale(.2)}}
-.code figcaption{max-width:500px;margin:14px 0 0 auto;font-size:15px;color:#d6d6d6;min-height:3em}.code figcaption b{color:#fff}
+.code{margin:0}.mods{max-width:560px;max-height:372px;overflow-y:auto;margin-left:auto;display:grid;gap:3px;list-style:none;padding:0}
+.mods button{display:grid;grid-template-columns:minmax(84px,128px) minmax(0,1fr) 46px;gap:12px;align-items:center;width:100%;border:0;background:none;color:#f5f5f5;text-align:left;padding:5px 6px;border-radius:8px;cursor:pointer;font-size:15px;transition:opacity .25s,background-color .2s}.mods button:hover{background:#393939}.mods button:focus-visible{outline-offset:-3px}
+.mods .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mods .ct{text-align:right;font-size:14px;color:#d6d6d6}
+.sq{display:grid;grid-template-columns:repeat(var(--cols,18),minmax(0,18px));gap:3px}.sq i{aspect-ratio:1;border-radius:3px;border:2px solid #8a8a8a;transition:background-color .3s,border-color .3s}.sq i.v{background:#f5f5f5;border-color:#f5f5f5}.sq i.x{border-style:dashed;opacity:.7}
+.mods.many button{padding:2px 6px;font-size:14px}.mods.many .sq{grid-template-columns:repeat(var(--cols,18),minmax(0,12px))}.mods.many .sq i{border-width:1.5px;border-radius:2px}
+.mods.dim button{opacity:.4}.mods.dim button.me{opacity:1}.mods button.me i.v{background:#e3ff42;border-color:#e3ff42}
+.sq i.add{animation:print .4s var(--out) both;animation-delay:calc(var(--n)*14ms)}@keyframes print{from{opacity:0;transform:scale(.2)}}
+.key{display:flex;gap:6px 18px;flex-wrap:wrap;max-width:560px;margin:10px 0 0 auto;font-size:14px;color:#d6d6d6}.key span{display:flex;gap:7px;align-items:center}.key i{width:12px;height:12px;border-radius:2px;border:2px solid #8a8a8a}.key .v{background:#f5f5f5;border-color:#f5f5f5}.key .x{border-style:dashed;border-width:1.5px;opacity:.7}
+#note{background:#eef2fc;border-radius:12px;padding:12px 16px;margin:0 0 18px}#note .btn{margin-left:10px;text-transform:none}
+.code figcaption{max-width:560px;margin:14px 0 0 auto;font-size:15px;color:#d6d6d6;min-height:3em}.code figcaption b{color:#fff}
 .pipe{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0}
 .pipe li{border-top:4px solid #5a5a5a;padding:12px 18px 0 0;color:#c8c8c8;transition:border-color .3s,color .3s}.pipe b{display:block;font-size:18px;font-weight:500;color:#fff}.pipe small{display:block;font-size:14px}.pipe .st{font-size:14px}
 .pipe .ok{border-color:#f5f5f5}.pipe .now{border-color:#e3ff42;color:#fff}.pipe .now .st{color:#e3ff42;font-weight:700}.pipe .bad{border-color:#fcb3ad;color:#fcb3ad}
@@ -53,7 +59,8 @@ article{border-top:4px solid var(--ink);padding:24px 0 34px;margin-top:30px;scro
 textarea{width:100%;min-height:190px;border:1.5px solid var(--line);border-radius:10px;padding:14px;background:#fff;resize:vertical}.send{margin-top:8px;background:var(--cobalt);color:#fff;border:0;border-radius:40px;padding:12px 22px;font-weight:700;cursor:pointer;transition:transform .14s var(--out),background-color .2s}.send:hover{background:var(--ink)}
 details.rej{border-top:4px solid var(--line);padding:20px 0;margin-top:20px}details.rej summary{cursor:pointer;font-size:22px;font-weight:800}details.rej p{max-width:72ch}
 footer{border-top:1.5px solid var(--line);padding:20px 0 40px;font-size:15px;color:var(--mute)}
-@media(max-width:900px){.wrap{padding:0 18px}.split{grid-template-columns:1fr;gap:30px;margin-top:28px}.mods,.code figcaption{margin-left:0}.pipe{grid-template-columns:1fr;gap:10px}.pipe small{display:none}.pipe li{display:flex;gap:12px;align-items:baseline;border-top:0;border-left:4px solid #5a5a5a;padding:2px 0 2px 12px}.pipe .st{order:2}.work{grid-template-columns:1fr}.side{position:static;max-height:none}.cols{grid-template-columns:1fr;gap:8px}.facts{grid-template-columns:repeat(3,auto)}#out>h2{font-size:36px}#f{grid-template-columns:1fr}.go{width:100%;text-align:center}.top h3{font-size:23px}}
+@media(max-width:600px){.mods button{grid-template-columns:100px minmax(0,1fr) 42px;gap:8px}.sq{gap:2px}.sq i,.mods.many .sq i{border-width:1px;border-radius:1px}}
+@media(max-width:900px){.wrap{padding:0 18px}.split{grid-template-columns:1fr;gap:30px;margin-top:28px}.mods,.key,.code figcaption{margin-left:0}.pipe{grid-template-columns:1fr;gap:10px}.pipe small{display:none}.pipe li{display:flex;gap:12px;align-items:baseline;border-top:0;border-left:4px solid #5a5a5a;padding:2px 0 2px 12px}.pipe .st{order:2}.work{grid-template-columns:1fr}.side{position:static;max-height:none}.cols{grid-template-columns:1fr;gap:8px}.facts{grid-template-columns:repeat(3,auto)}#out>h2{font-size:36px}#f{grid-template-columns:1fr}.go{width:100%;text-align:center}.top h3{font-size:23px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <a class="skip" href="#out">Skip to report</a><header class="hero"><div class="wrap">
@@ -62,7 +69,7 @@ footer{border-top:1.5px solid var(--line);padding:20px 0 40px;font-size:15px;col
 <p class="lede">Where Flowcode could help, with sources. Saved results from real runs. Log in to research a new company.</p>
 <form id="f" hidden><label class="co">Company<input id="company" placeholder="e.g. Sephora or sephora.com…" name="company" spellcheck="false" required maxlength="100" autocomplete="off"></label><label class="cd">Access code<input id="code" type="password" autocomplete="current-password"></label><button class="go" id="go">Research</button></form>
 <a id="login" class="go" href="https://flowcode.mihiragarwal.com/">Log in to run research</a>
-<p id="status" role="status"></p></div><figure class="code"><div class="mods" id="mods" aria-hidden="true"></div><figcaption id="modcap"></figcaption></figure></div><ol class="pipe" id="pipe" hidden></ol><ul class="log" id="log"></ul>
+<p id="status" role="status"></p></div><figure class="code"><ul class="mods" id="mods" aria-label="Sources checked, by company"></ul><div class="key" aria-hidden="true"><span><i class="v"></i>quote confirmed</span><span><i></i>not confirmed</span><span><i class="x"></i>dropped</span></div><figcaption id="modcap"></figcaption></figure></div><ol class="pipe" id="pipe" hidden></ol><ul class="log" id="log"></ul>
 </div></header>
 <div class="wrap">
 <div class="work"><section class="side"><div class="head"><h2>Work these first</h2><div class="tools"><label>Pod <select id="pod"><option value="">All</option></select></label><a class="btn" href="feed.csv" download="work-these-first.csv">Download CSV</a></div></div>
@@ -116,7 +123,7 @@ async function show(slug,title,quiet){mark(slug,title);
   const rej=r.rejected||[];
   for(const [n,l] of [[st.signals,'signals found'],[st.verified,'quotes verified'],[r.opportunities.length,'ideas kept'],[rej.length,'ideas rejected'],
     [st.cost_usd_estimate==null?'n/a':'$'+st.cost_usd_estimate.toFixed(2),'estimated cost'],[st.seconds?st.seconds+'s':'n/a','run time']]){const d=el('div');d.append(el('b',String(n)),el('span',l));facts.append(d)}
-  out.replaceChildren(head,el('p',r.summary,{className:'sum'}),facts,el('small',`${st.rejected} sources dropped because the quote was missing. Generated ${r.generated}`));
+  open=slug;out.replaceChildren(head,el('p',r.summary,{className:'sum'}),facts,el('small',`${st.rejected} sources dropped because the quote was missing. Generated ${r.generated}`));
   let target=head;
   for(const o of r.opportunities){
     const a=el('article'),top=el('div','',{className:'top'}),tt=el('div'),cols=el('div','',{className:'cols'}),L=el('div'),R=el('div');
@@ -133,25 +140,49 @@ async function show(slug,title,quiet){mark(slug,title);
     for(const o of rej){const p=el('p');p.append(el('b',o.title+': '),o.skeptic_reason);d.append(p)}out.append(d)}
   if(quiet)return;if(target===head)head.focus({preventScroll:true});target.scrollIntoView({block:'start'})}
 
-let rows=[],cur=[],totals=null;
-/* Hero code: one square per source signal in the saved reports, filled if its quote was verified. */
+let rows=[],cur=[],open='',lit='',feedOk=false,syncing=null,again=false;
+const reports=new Map(),live=!$('f').hidden; // slug -> {v:version, r:report}; the published copy is read-only, so it never polls
 function mark(slug,title){cur=[slug,title];for(const b of document.querySelectorAll('#feed button'))b.setAttribute('aria-current',b.dataset.key===slug+'|'+title)}
-async function squares(slugs){const m=$('mods'),all=await Promise.all(slugs.map(async slug=>(await fetch('reports/'+slug+'.json')).json()));m.replaceChildren();let n=0;
-  for(const r of all){const s=r.stats;for(let i=0;i<s.signals;i++){const e=el('i','',{className:(i<s.verified?'v':i>=s.signals-s.rejected?'x':'')});e.dataset.s=r.slug;e.style.setProperty('--n',n++);m.append(e)}}
-  totals=all.map(r=>({slug:r.slug,name:r.company,...r.stats,kept:r.opportunities.length,rej:(r.rejected||[]).length}));glow()}
-function glow(slug){const m=$('mods'),c=$('modcap');if(!totals)return;m.classList.toggle('dim',!!slug);for(const e of m.children)e.classList.toggle('me',e.dataset.s===slug);
-  const ts=slug?totals.filter(t=>t.slug===slug):totals,sum=k=>ts.reduce((a,t)=>a+t[k],0);
-  c.replaceChildren(el('b',slug?(ts[0]||{}).name+': ':`${totals.length} companies: `),`${sum('signals')} sources found, ${sum('verified')} with the quote confirmed on the page. ${sum('rej')} of ${sum('kept')+sum('rej')} ideas rejected.`)}
-function drawFeed(){const f=$('feed');f.replaceChildren();
+async function json(res){if(!res.ok)throw Error(res.status);return res.json()}
+/* Source chart: one row per company, one square per source, filled if its quote was verified. Rows are updated in place. */
+function chart(){const m=$('mods'),have=new Map([...m.children].map(e=>[e.dataset.s,e])),list=[...reports.values()].map(x=>x.r).sort((a,b)=>a.company.localeCompare(b.company));
+  for(const [s,e] of have)if(!reports.has(s))e.remove();
+  m.style.setProperty('--cols',Math.max(1,...list.map(r=>r.stats.signals)));m.classList.toggle('many',list.length>10);
+  list.forEach((r,at)=>{const st=r.stats;let li=have.get(r.slug);
+    if(!li){li=el('li');li.dataset.s=r.slug;const b=el('button','',{type:'button',onclick:()=>show(r.slug)});b.append(el('span','',{className:'nm'}),el('span','',{className:'sq'}),el('span','',{className:'ct'}));
+      b.onmouseenter=b.onfocus=()=>glow(r.slug);b.onmouseleave=b.onblur=()=>glow();li.append(b)}
+    const b=li.firstChild,[nm,sq,ct]=b.children;nm.textContent=r.company;nm.title=r.company;ct.textContent=st.verified+'/'+st.signals;
+    b.setAttribute('aria-label',`${r.company}: ${st.verified} of ${st.signals} quotes confirmed. Open report.`);
+    while(sq.children.length>st.signals)sq.lastChild.remove();
+    for(let i=0;i<st.signals;i++){let e=sq.children[i];if(!e){e=el('i','',{className:'add'});e.style.setProperty('--n',i);e.onanimationend=()=>e.classList.remove('add');sq.append(e)}
+      e.classList.toggle('v',i<st.verified);e.classList.toggle('x',i>=st.signals-st.rejected)}
+    if(m.children[at]!==li)m.insertBefore(li,m.children[at]||null)});glow(reports.has(lit)?lit:'')}
+function glow(slug){lit=slug||'';const m=$('mods'),c=$('modcap'),all=[...reports.values()].map(x=>x.r);if(!all.length){c.textContent='No saved reports yet.';return}
+  m.classList.toggle('dim',!!slug);for(const e of m.children)e.firstChild.classList.toggle('me',e.dataset.s===slug);
+  const rs=slug?all.filter(r=>r.slug===slug):all,sum=f=>rs.reduce((a,r)=>a+f(r),0),rej=sum(r=>(r.rejected||[]).length);
+  c.replaceChildren(el('b',slug?(rs[0]||{}).company+': ':all.length+(all.length===1?' company: ':' companies: ')),`${sum(r=>r.stats.signals)} sources found, ${sum(r=>r.stats.verified)} with the quote confirmed on the page. ${rej} of ${sum(r=>r.opportunities.length)+rej} ideas rejected.`)}
+function note(text,slug){const n=$('note')||el('p','',{id:'note'});n.setAttribute('role','status');n.replaceChildren(text);
+  if(slug)n.append(el('button','Show the new version',{type:'button',className:'btn',onclick:()=>show(slug)}));$('out').prepend(n)}
+/* Load whatever changed on the server. A failed report keeps its old row and is retried next time. */
+function sync(){if(syncing){again=true;return syncing}
+  return syncing=(async()=>{try{do{again=false;await pull()}while(again)}catch(e){console.warn('refresh failed',e)}finally{syncing=null}})()}
+async function pull(){const names=await json(await fetch('reports.json')),ver=live?await json(await fetch('/api/version')):{};let changed=false;
+  const gone=[...reports.keys()].filter(s=>!names.includes(s)),want=names.filter(s=>!reports.has(s)||reports.get(s).v!==ver[s]);
+  for(const s of gone){reports.delete(s);changed=true;if(s===open)note('This report was removed from the server.')}
+  await Promise.all(want.map(async slug=>{try{const r=await json(await fetch('reports/'+slug+'.json')),old=reports.has(slug);reports.set(slug,{v:ver[slug],r});changed=true;
+    if(old&&slug===open)note('This company was researched again.',slug)}catch(e){console.warn('report not loaded yet:',slug)}}));
+  if(changed){chart();saved(names)}
+  if(changed||!feedOk){feedOk=false;await loadFeed();feedOk=true}}
+function drawFeed(){const f=$('feed'),focus=f.contains(document.activeElement)&&document.activeElement.dataset.key;f.replaceChildren();
   for(const r of rows.filter(r=>!$('pod').value||r.pod===$('pod').value)){const li=el('li'),b=el('button','',{type:'button',onclick:()=>show(r.slug,r.title)}),key=r.slug+'|'+r.title,m=el('span');
     m.append(el('span',r.account,{className:'acct'}),el('span',r.title,{className:'t'}),el('span','Next: '+r.next_step,{className:'n'}));
-    b.append(ring(r.score),m,chips(r.pod,isCust(r.relationship)?r.relationship:'',r.window_ends,[...(r.new?[['new','new']]:[]),...(r.verified?[]:[['check sources','warn']])]));b.dataset.key=key;b.onmouseenter=b.onfocus=()=>glow(r.slug);b.onmouseleave=b.onblur=()=>glow();li.append(b);f.append(li)}mark(...cur)
+    b.append(ring(r.score),m,chips(r.pod,isCust(r.relationship)?r.relationship:'',r.window_ends,[...(r.new?[['new','new']]:[]),...(r.verified?[]:[['check sources','warn']])]));b.dataset.key=key;b.onmouseenter=b.onfocus=()=>glow(r.slug);b.onmouseleave=b.onblur=()=>glow();li.append(b);f.append(li);if(key===focus)b.focus({preventScroll:true})}mark(...cur)
   if(!f.children.length)f.append(el('li','No reviewed opportunities yet.'))}
-async function loadFeed(){rows=await (await fetch('feed.json')).json();const s=$('pod'),v=s.value;
-  s.replaceChildren(el('option','All',{value:''}),...[...new Set(rows.map(r=>r.pod))].sort().map(p=>el('option',p,{value:p})));s.value=v;drawFeed()}
+async function loadFeed(){rows=await json(await fetch('feed.json'));const s=$('pod'),v=s.value;
+  s.replaceChildren(el('option','All',{value:''}),...[...new Set(rows.map(r=>r.pod))].sort().map(p=>el('option',p,{value:p})));s.value=v;if(s.selectedIndex<0)s.value='';drawFeed()}
 $('pod').onchange=drawFeed;
-async function list(){const s=$('saved');s.replaceChildren('Saved reports: ');
-  const names=await (await fetch('reports.json')).json();squares(names);for(const n of names)s.append(el('button',n.replace(/-/g,' '),{type:'button',className:'btn',onclick:()=>show(n)}))}
+function saved(names){const s=$('saved'),f=s.contains(document.activeElement)&&document.activeElement.dataset.n;s.replaceChildren('Saved reports: ');
+  for(const n of names){const b=el('button',n.replace(/-/g,' '),{type:'button',className:'btn',onclick:()=>show(n)});b.dataset.n=n;s.append(b);if(n===f)b.focus({preventScroll:true})}}
 $('f').onsubmit=async e=>{e.preventDefault();const go=$('go');go.disabled=true;say('');
   const stop=(m,bad)=>{go.disabled=false;say(m,bad)};let d;
   try{const res=await fetch('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:$('company').value,code:$('code').value})});d=await res.json()}
@@ -163,6 +194,7 @@ $('f').onsubmit=async e=>{e.preventDefault();const go=$('go');go.disabled=true;s
     if(!j.done){step(j.step,t0);return say(`${clock(t0)} elapsed. This takes a few minutes.`)}
     clearInterval(poll);
     if(j.error){pipe(at,'error');return stop(j.error,true)}
-    step(j.step,t0);pipe(at,'done');stop('Done in '+clock(t0));list();loadFeed();show(j.slug)},1500)};
-pipe(-1,'idle');list();loadFeed().then(()=>rows[0]&&show(rows[0].slug,rows[0].title,true));
+    step(j.step,t0);pipe(at,'done');stop('Done in '+clock(t0));open='';await sync();show(j.slug)},1500)};
+pipe(-1,'idle');sync().then(()=>rows[0]&&!open&&show(rows[0].slug,rows[0].title,true));
+if(live){setInterval(()=>{if(!document.hidden)sync()},15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()})}
 </script></html>

@@ -1,0 +1,284 @@
+{
+  "company": "Pret",
+  "slug": "pret",
+  "summary": "Five openings for Pret, in priority order. Three are time-bound: the UK Club Pret price rise on 11 January 2027, the US catering reward (December spend, redeemable by February 28, 2027) and the Christmas Sandwich campaign (until the end of December, while stocks last). Heathrow T5 and Pick your Pair are longer-lead pilots. The signals name no Pret contacts, agencies or existing QR vendors, so team names are suggested functions to verify. Approach carefully on tone: Anima, an animal welfare group, launched a reported \u00a31m London campaign against Pret in June (S6).",
+  "opportunities": [
+    {
+      "title": "UK Club Pret: in-shop retention path around the 11 January price rise",
+      "happening": "The UK Club Pret subscription rises from \u00a35 to \u00a36.95 a month on Monday 11 January 2027. The benefit of up to five half-price barista drinks a day is unchanged.",
+      "why_flowcode": "Subscribers may reconsider at the point of use. A dynamic code on cups or counter cards can keep one printed asset while its landing page changes before and after 11 January, and scan analytics can show which shops and placements draw interest.",
+      "idea": "Put a 'What your Club Pret gets you' code on cup sleeves and till-side cards. Before 11 January the page explains the new price and the unchanged benefit. Afterwards the same code switches to a join page or a one-question reason-for-leaving form with opt-in capture.",
+      "team": "UK Club Pret subscription / CRM team (to verify)",
+      "pod": "Retail & CPG",
+      "next_step": "By 9 December, email the UK Club Pret or CRM lead a mocked-up cup-sleeve code with before and after landing pages, and request a 20-minute call to scope a small shop pilot ready before 11 January.",
+      "id": "I1",
+      "sources": [
+        {
+          "title": "Club Pret subscription price to rise to \u00a36.95",
+          "what": "The UK monthly Club Pret coffee subscription will rise from \u00a35 to \u00a36.95 from 11 January. Pret attributes it to rising hospitality costs; the five-drinks-a-day offer is unchanged.",
+          "date": "2026-12-01",
+          "url": "https://britbrief.co.uk/business/consumers/pret-a-manger-hikes-coffee-subscription-to-695.html",
+          "quote": "Pret a Manger has confirmed that the monthly price of its Club Pret coffee subscription will rise from \u00a35 to \u00a36.95",
+          "status": "verified",
+          "id": "S8"
+        },
+        {
+          "title": "UK Club Pret price rise to \u00a36.95",
+          "what": "The UK Club Pret subscription rises from \u00a35 to \u00a36.95 a month; the benefit of up to five half-price barista drinks a day stays the same.",
+          "date": "2027-01-11 (reported 2026-12-01)",
+          "url": "https://www.aol.co.uk/articles/pret-manger-confirms-huge-increase-151914000.html",
+          "quote": "we now need to increase the price of Club Pret to \u00a36.95 a month from Monday January 11.",
+          "status": "verified",
+          "id": "S13"
+        }
+      ],
+      "skeptic_reason": "The AOL page confirms a dated, Pret-specific price rise on 11 January with the benefit unchanged, so a code whose page switches on that date has a real reason to exist. Club Pret already uses in-app QR codes, but for till redemption; I found no confirmed in-shop retention code. Cup sleeves would be hard to print in five weeks, so lead with till cards.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "The UK price rise and its date are confirmed and still ahead.",
+          "url": "https://www.aol.co.uk/articles/pret-manger-confirms-huge-increase-151914000.html",
+          "quote": "we now need to increase the price of Club Pret to \u00a36.95 a month from Monday January 11.",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "The benefit is unchanged, which supports the proposed message.",
+          "url": "https://www.aol.co.uk/articles/pret-manger-confirms-huge-increase-151914000.html",
+          "quote": "The Club Pret offer of five barista-made drinks a day will remain the same.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "keep",
+      "timing": 4,
+      "fit": 4,
+      "impact": 3,
+      "window_end": "2027-01-11",
+      "relationship": "no Flowcode relationship confirmed",
+      "breakdown": {
+        "timing": 16.0,
+        "fit": 20.0,
+        "impact": 12.0,
+        "evidence": 15.0,
+        "recency": 10.0,
+        "window": 10.0
+      },
+      "score": 83,
+      "verified": true,
+      "email_subject": "Club Pret till cards for 11 January",
+      "email_body": "Hi [Name],\n\nClub Pret goes from \u00a35 to \u00a36.95 a month on Monday 11 January, with the benefit unchanged at up to five half-price barista drinks a day. Some subscribers may reconsider while they're standing at the till.\n\nOne idea: a till card with a \"What your Club Pret gets you\" code. Until the 11th, it opens a page explaining the new price and the unchanged benefit. From then on, the same printed code opens a join page or a one-question reason-for-leaving form with opt-in capture. Scan analytics can show which shops and placements draw interest.\n\nI know Club Pret already uses in-app QR codes for redemption at the till. This would be a separate code, clearly labelled so the two don't get confused. With about five weeks left, I'd start with till cards and leave cup sleeves for later.\n\nIf you already have an in-shop plan for the change, I'd be glad to know.\n\nCould we do 15 minutes next week to see if a small till-card test is workable?\n\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. Idea for Club Pret's 11 Jan price change: a till-card code that explains the unchanged benefit, then switches to a join or feedback page without a reprint. Open to 15 minutes next week?",
+      "linkedin": "Hi [Name], I'm with Flowcode. With Club Pret moving to \u00a36.95 on 11 January, I have an idea for a till card: one code explaining the unchanged benefit, then switching to a join or feedback page. Open to 15 minutes next week? [Your name]"
+    },
+    {
+      "title": "Christmas Sandwich: on-pack impact story for The Pret Foundation",
+      "happening": "Pret's UK Christmas menu runs from 3 November to the end of December while stocks last. Every Christmas Sandwich sold supports The Pret Foundation's homelessness work.",
+      "why_flowcode": "Each sandwich is already a physical touchpoint for the cause. A code on a removable sticker or shop poster could take buyers to a mobile impact page and capture opted-in supporters without replacing the main packaging.",
+      "idea": "Use late-December shelf cards or stickers reading 'See where your sandwich helps', leading to a Foundation story and supporter sign-up. In January, redirect the same code to a thank-you page and, once Pret supplies it, the campaign outcome.",
+      "team": "UK brand marketing and The Pret Foundation (to verify)",
+      "pod": "Retail & CPG",
+      "next_step": "By 8 December, pitch the brand and Foundation leads a shelf-card-only pilot for the remaining weeks. If timing is too tight, ask to scope on-pack codes for Christmas 2027.",
+      "id": "I3",
+      "sources": [
+        {
+          "title": "Christmas Sandwich campaign for The Pret Foundation",
+          "what": "The UK Christmas menu runs from 3 November until the end of December while stocks last, with every Christmas Sandwich sold supporting The Pret Foundation's homelessness work.",
+          "date": "2026-11-03 to end of December 2026",
+          "url": "https://www.pret.co.uk/en-GB/pr-jolly-good-food-pret-a-manger-unveils-its-2026-christmas-menu",
+          "quote": "with every Christmas Sandwich sold supporting The Pret Foundation, we're proud to bring a little more generosity to the season.",
+          "status": "verified",
+          "id": "S16"
+        }
+      ],
+      "skeptic_reason": "The Christmas Sandwich campaign is live and tied to the Foundation, and Pret's 2024 window codes show it accepts scan-to-learn for this cause. That is neither this placement nor proof of 2026 use, but ask what is running now. Keep only narrowly: under four weeks remain, so posters or shelf cards are more realistic than pack stickers.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "The 2026 menu ends in late December or sooner if stock runs out.",
+          "url": "https://www.pret.co.uk/en-GB/pr-jolly-good-food-pret-a-manger-unveils-its-2026-christmas-menu",
+          "quote": "from November 3rd until the end of December, while stocks last.",
+          "status": "verified"
+        },
+        {
+          "kind": "already_uses_qr",
+          "claim": "In 2024 Pret used window QR codes to tell the Foundation story; whether this continues in 2026 is not established.",
+          "url": "https://pret.com/en-GB/pr-pret-shares-the-joy-with-first-ever-christmas-window-displays",
+          "quote": "At all five of Pret's Christmas window displays, passersby and customers can scan QR codes in the windows",
+          "status": "verified"
+        }
+      ],
+      "verdict": "keep",
+      "timing": 2,
+      "fit": 3,
+      "impact": 2,
+      "window_end": "2026-12-31",
+      "relationship": "no Flowcode relationship confirmed",
+      "breakdown": {
+        "timing": 8.0,
+        "fit": 15.0,
+        "impact": 8.0,
+        "evidence": 7.5,
+        "recency": 7.0,
+        "window": 10.0
+      },
+      "score": 56,
+      "verified": true,
+      "email_subject": "A shelf-card code for the Christmas Sandwich",
+      "email_body": "Hi [Name],\n\nEvery Christmas Sandwich sold supports The Pret Foundation's homelessness work. A code near the shelf could let buyers see where that support goes.\n\nThe idea is a shelf card or shop poster reading \"See where your sandwich helps\". It would open a mobile page with a Foundation story and an opt-in supporter sign-up. In January, the same code could redirect to a thank-you page, and to the campaign outcome once Pret supplies it.\n\nPret used window codes for the cause in 2024, and I don't know what you're running this year. With under four weeks left, I'd keep this to a few shelf cards or posters and leave packaging alone.\n\nAre you using a scannable code for the Christmas Sandwich campaign this year? If not, I can send a one-page outline.\n\n[Your name]\nFlowcode",
+      "sms": "Hi [Name], [Your name] at Flowcode. Is Pret using a scannable code for the Christmas Sandwich and The Pret Foundation this year? If not, I have a simple shelf-card idea for late December that could become a thank-you page in January.",
+      "linkedin": "Hi [Name], I'm with Flowcode. Is Pret running a code for the Christmas Sandwich and The Pret Foundation this year? If not, I have a shelf-card idea: scan to see where your sandwich helps, then a thank-you page in January. [Your name]"
+    }
+  ],
+  "rejected": [
+    {
+      "title": "US catering: turn the Club Pret reward into tracked redemption",
+      "happening": "US customers spending more than $500 on eligible catering orders in December get three months of Club Pret free, redeemable by February 28, 2027. The reward goes to each 'Qualifying Contact'.",
+      "why_flowcode": "The redemption window continues after the spend period, so a code delivered with the order can link a physical catering drop to redemption. An opt-in landing page could also capture interest from other people eating the order.",
+      "idea": "Add two distinct codes to catering packaging: a reward-reminder page for the qualifying contact, and a separate 'order catering for your own team' lead form for other attendees. The second makes no reward claim. Report scans by order drop.",
+      "team": "US catering / B2B marketing team (to verify)",
+      "pod": "Retail & CPG",
+      "next_step": "By 8 December, send the US catering lead a two-code box-label mockup. Propose December labels if print timing allows, or a redemption reminder insert for January and February orders.",
+      "id": "I2",
+      "sources": [
+        {
+          "title": "US December catering reward: free Club Pret",
+          "what": "US customers spending more than $500 on eligible catering orders in December receive three months of Club Pret free, redeemable by February 28, 2027.",
+          "date": "2026-12-01 to 2026-12-31",
+          "url": "https://www.pret.com/en-US/us-legal",
+          "quote": "Each Qualifying Contact will receive three (3) months of Club Pret at no charge",
+          "status": "verified",
+          "id": "S14"
+        }
+      ],
+      "skeptic_reason": "The offer is live, but Pret emails a single-use promo code to the qualifying contact after December ends, so a packaging scan does not trigger or track redemption as the idea claims. What remains, an 'order catering for your team' lead form, fits any caterer unchanged.",
+      "findings": [
+        {
+          "kind": "other",
+          "claim": "The reward is delivered by email with its own single-use code.",
+          "url": "https://www.pret.com/en-US/us-legal",
+          "quote": "Pret will send the Qualifying Contact an email containing a single-use promotional code",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "Rewards are issued only after the spend period, so December packaging cannot deliver them.",
+          "url": "https://www.pret.com/en-US/us-legal",
+          "quote": "The Reward will be issued following the end of the Promotion Period",
+          "status": "verified"
+        }
+      ],
+      "verdict": "reject"
+    },
+    {
+      "title": "Pick your Pair: connect in-shop choice with Meta activity",
+      "happening": "Pret launched its \u00a34.99 Pick your Pair deal nationwide in the UK on 8 September alongside Warm Ciabattas. A tracker's 5 October read found ads headlined 'Pick your pair!', though its counts are inconsistent and the data is two months old.",
+      "why_flowcode": "Social promotion and physical shop choice are separate touchpoints. Distinct dynamic codes and links into one mobile page would give Pret comparable scan and click data by placement, plus an opted-in audience.",
+      "idea": "Build a mobile 'find your pair' selector for the mix-and-match range. Reach it from window and shelf codes in shops and from a separate tracked link in social. Offer opt-in to save a pair, and compare placements.",
+      "team": "UK performance marketing and shop marketing (to verify)",
+      "pod": "Retail & CPG",
+      "next_step": "Check the Meta Ad Library to confirm whether Pick your Pair ads are still live and in which market. Then send the UK performance marketing lead a selector mockup and a pilot outline covering one window and one shelf placement.",
+      "id": "I4",
+      "sources": [
+        {
+          "title": "Paid social push on Meta, led by video and 'Pick your pair!'",
+          "what": "A third-party tracker counted 42 live Meta ads on 5 October 2026. The ads marked running in its table were headlined 'Pick your pair!' and started 16-28 September. Creative was 44% video. The tracker's live counts are not fully consistent (42 stated, about 30 marked running in the table), and the data is two months old.",
+          "date": "2026-10-05",
+          "url": "https://www.sprites.ai/pret-a-manger-ads",
+          "quote": "Pret A Manger has 730 ads in the Meta Ad Library, and 42 were running when we read it on October 5, 2026.",
+          "status": "verified",
+          "id": "S1"
+        },
+        {
+          "title": "\u00a34.99 Pick your Pair deal and Warm Ciabattas",
+          "what": "After a smaller summer trial, Pret launched its \u00a34.99 mix-and-match lunch deal nationwide in the UK alongside an autumn menu with a new Warm Ciabattas range.",
+          "date": "2026-09-08",
+          "url": "https://www.pret.co.uk/en-GB/pr-pret-a-manger-introduces-new-pick-your-pair-lunch-deal-and-welcomes-autumn-menu",
+          "quote": "giving customers the opportunity to mix-and-match new and favourite mains for just \u00a34.99",
+          "status": "verified",
+          "id": "S9"
+        }
+      ],
+      "skeptic_reason": "The deal was still being extended in November, but the Meta activity this idea connects to rests on ads started in September and an inconsistent October reading, so its current state is unsupported. Pret's shop QR signs already open a filterable online menu, leaving little need for a selector when the shelf is in front of the customer.",
+      "findings": [
+        {
+          "kind": "already_uses_qr",
+          "claim": "Pret shops already carry QR signs to an online menu, close to the proposed selector.",
+          "url": "https://www.pret.co.uk/en-GB/allergenguide-ingredient-labelling",
+          "quote": "You will also see QR code signs in our shops which link through to our online menu,",
+          "status": "verified"
+        },
+        {
+          "kind": "other",
+          "claim": "The deal itself was extended with festive products in November, so it is not shown to be over.",
+          "url": "https://www.grocerygazette.co.uk/2026/11/03/pret-a-manger-unveils-christmas-menu-with-new-hot-baguette-and-chocolate-orange-drinks/",
+          "quote": "Pret has also added festive products to its \u00a34.99 Pick Your Pair meal deal, which launched earlier this year.",
+          "status": "verified"
+        }
+      ],
+      "verdict": "reject"
+    },
+    {
+      "title": "Heathrow T5 arrivals: pilot table and queue codes at the flagship",
+      "happening": "Pret opened a 104-seat flagship in the Heathrow Terminal 5 arrivals hall, its ninth Heathrow shop. Staff there use mobile handheld tills.",
+      "why_flowcode": "Seated areas give arriving travellers time to scan, and a dynamic page can change by placement or time of day. First-party capture could create a follow-up route for people who are leaving the airport.",
+      "idea": "Place different codes at tables, the queue and the exit. Table codes lead to feedback, queue codes to a mobile menu, and exit codes to a 'find your next Pret' page with opt-in. Compare scans by placement before considering the other Heathrow shops.",
+      "team": "UK travel-location operations and shop marketing (to verify)",
+      "pod": "Retail & CPG",
+      "next_step": "Walk or photo-audit the T5 shop for existing QR use and signage positions, then send the travel-location lead a three-placement pilot plan and ask about airport signage approvals.",
+      "id": "I5",
+      "sources": [
+        {
+          "title": "Flagship shop opens at Heathrow Terminal 5",
+          "what": "Pret opened its ninth Heathrow shop, a 104-seat flagship in the Terminal 5 arrivals hall where staff use mobile handheld tills.",
+          "date": "2026-07-27",
+          "url": "https://www.pret.co.uk/en-GB/pr-now-arriving-pret-at-heathrow-terminal-5",
+          "quote": "The opening reflects the business\u2019 continued investment in travel locations across the UK.",
+          "status": "verified",
+          "id": "S10"
+        }
+      ],
+      "skeptic_reason": "Table feedback, queue menu and exit store-finder codes would suit any airport cafe, and a July opening gives no reason to act in December. Pret also says QR signs are placed around all its shops, so the queue-to-menu part is largely met.",
+      "findings": [
+        {
+          "kind": "already_uses_qr",
+          "claim": "Pret describes QR signs, linked to its Allergen Guide, throughout all its shops.",
+          "url": "https://pret.co.uk/en-GB/allergenguide-five-point-allergy-plan",
+          "quote": "we therefore decided to remove the tablets and replace them with QR code signs placed prominently around all our shops.",
+          "status": "verified"
+        },
+        {
+          "kind": "already_uses_qr",
+          "claim": "Shop QR signs already lead to a mobile menu, overlapping the proposed queue code.",
+          "url": "https://www.pret.co.uk/en-GB/allergenguide-ingredient-labelling",
+          "quote": "You will also see QR code signs in our shops which link through to our online menu,",
+          "status": "verified"
+        }
+      ],
+      "verdict": "reject"
+    }
+  ],
+  "generated": "2026-12-04T00:16+00:00",
+  "stats": {
+    "signals": 17,
+    "verified": 17,
+    "rejected": 0,
+    "cost_usd_estimate": 1.49,
+    "seconds": 159
+  },
+  "new_since_last_run": [],
+  "seen_urls": [
+    "https://britbrief.co.uk/business/consumers/pret-a-manger-hikes-coffee-subscription-to-695.html",
+    "https://finance.yahoo.com/small-business/articles/pret-manger-expands-partnership-city-195414332.html",
+    "https://www.aol.co.uk/articles/pret-manger-confirms-huge-increase-151914000.html",
+    "https://www.pret.co.uk/en-GB/pr-jolly-good-food-pret-a-manger-unveils-its-2026-christmas-menu",
+    "https://www.pret.co.uk/en-GB/pr-now-arriving-pret-at-heathrow-terminal-5",
+    "https://www.pret.co.uk/en-GB/pr-pret-a-manger-introduces-new-pick-your-pair-lunch-deal-and-welcomes-autumn-menu",
+    "https://www.pret.co.uk/en-GB/pr-pret-a-manger-off-to-strong-start-in-2026",
+    "https://www.pret.com/en-US/us-legal",
+    "https://www.prnewswire.com/news-releases/pret-a-manger-turns-its-union-square-shop-into-a-club-for-one-night-only-302901949.html",
+    "https://www.sprites.ai/pret-a-manger-ads",
+    "https://www.thegrocer.co.uk/news/animal-welfare-campaigners-target-pret-a-manger-over-delayed-frankenchicken-pledge/719971.article",
+    "https://www.thegrocer.co.uk/news/pret-a-manger-launches-dubai-style-drinks-and-dessert-range/721114.article",
+    "https://www.webull.ca/news-detail/15469277421519872"
+  ]
+}
