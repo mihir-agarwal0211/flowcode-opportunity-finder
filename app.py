@@ -56,6 +56,7 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_GET(self):
+        self.path = self.path.split("?")[0]
         if self.path == "/":
             return self.send((agent.ROOT / "static/index.html").read_bytes(), kind="text/html; charset=utf-8")
         if self.path == "/api/reports":
