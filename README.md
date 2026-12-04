@@ -25,8 +25,8 @@ Set `RUN_CODE` (and `HOST=0.0.0.0`) to share it; new research then requires the 
 After new research, `python3 build_site.py` refreshes the website files in `docs/`.
 
 ## How it works
-1. **Research:** three parallel agents (campaigns; products and retail; events and partnerships) return dated signals,
-   each with a URL and an exact quote.
+1. **Research:** three parallel agents (campaigns; products and retail; events and partnerships), plus an optional
+   Tavily agent, return dated signals, each with a URL and an exact quote.
 2. **Verify:** plain code fetches each page and looks for the quote. Missing from a readable page: dropped.
    Page blocked: kept, labelled "unchecked".
 3. **Ideas:** a model with no web access may use only those signals, and assigns a sales pod.
@@ -37,7 +37,7 @@ After new research, `python3 build_site.py` refreshes the website files in `docs
 6. **Draft:** outreach is written only for survivors, and existing customers get a partner message, not a cold pitch.
 
 In the Delta run the skeptic found Flowcode pages showing Delta already works with Flowcode, so those ideas were
-relabelled as expansion. It rejected 11 of 30 ideas across the six samples, all run with Tavily on. Verdicts vary between runs: Sephora went from 0 of 5 rejected to 2 of 5 on a rerun.
+relabelled as expansion. It rejected 11 of 30 ideas across the six samples, all run with Tavily on. Verdicts vary between runs: Sephora had 0 of 5 rejected in one run and 2 of 5 in the next two.
 
 ## Ranking
 Out of 100: timing 20, fit 25, impact 20, evidence 15, recency 10, window 10. The breakdown is shown per idea.
@@ -56,11 +56,13 @@ top 5, and compare against simple baselines such as newest-first. Then refit wei
 - Tavily vs Claude search, same prompt and quote check, campaigns lane, two companies (one run each): Claude 9 of 12
   quotes verified, 12 dated, $0.61; Tavily 7 of 11, 8 dated, $1.03, faster. For Delta, 5 of Tavily's 6 signals were new.
 - "Find the right person" (live app, access code) looks for named people on public pages for one idea. A name is shown
-  only with a quote containing it; an email only if code finds that exact address on a public page, never guessed.
+  only with a quote containing it; an email only if code finds that exact address on a public page.
   Results are kept in a git-ignored private file on the server, shown only with the access code, never in this repo.
   If no address is published, a button asks Apollo, then Hunter (`APOLLO_API_KEY`, `HUNTER_API_KEY`, 20 a day; the live app runs Apollo only). Hunter may
   infer addresses, so its confidence is shown. Roles can be out of date, so check.
-- Tavily is now an optional fourth researcher (`USE_TAVILY=1`, needs the Tavily connector and a `DENY_TOOLS` block list
+- Two companies with similar names can be confused, and reports are saved by name. Entering the website helps; next is a
+  confirm-the-company step and saving by website.
+- Tavily is an optional fourth researcher (`USE_TAVILY=1`, needs the Tavily connector and a `DENY_TOOLS` block list
   of your other connectors). If it fails, the run continues without it. One full Delta run with it: 24 sources, 22
   verified, 4 of 6 Tavily quotes verified, 3 of 4 kept ideas cite a Tavily source, $2.26, 212 seconds.
 
